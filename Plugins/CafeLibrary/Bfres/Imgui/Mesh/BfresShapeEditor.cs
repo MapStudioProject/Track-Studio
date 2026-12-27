@@ -44,7 +44,7 @@ namespace CafeLibrary
             {
                 if (ImGui.BeginCombo("Material", fshp.Material.Name))
                 {
-                    foreach (FMAT mat in fshp.ModelWrapper.Materials)
+                    foreach (FMAT mat in fshp.ModelWrapper.Materials.OrderBy(m => m.Name))
                     {
                         bool select = mat == fshp.Material;
                         if (ImGui.Selectable(mat.Name, select)) {
@@ -82,7 +82,7 @@ namespace CafeLibrary
                 var bone = fshp.ModelWrapper.Skeleton.Bones[fshp.Shape.BoneIndex];
                 if (ImGui.BeginCombo("Bone", bone.Name))
                 {
-                    foreach (var bn in fshp.ModelWrapper.Skeleton.Bones)
+                    foreach (var bn in fshp.ModelWrapper.Skeleton.Bones.OrderBy(m => m.Name))
                     {
                         bool select = bn == bone;
                         if (ImGui.Selectable(bn.Name, select))

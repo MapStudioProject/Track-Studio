@@ -524,7 +524,6 @@ namespace CafeLibrary
                         if (!ok)
                             return;
 
-                        modelDlg.OnApply(materials);
                         //Import the bfres model data
                         Model = BfresModelImporter.ImportModel(ResFile, Model, ioscene, filePath, settings);
                         ImportModel(Model, materials, settings);
@@ -533,7 +532,6 @@ namespace CafeLibrary
                 }
                 else
                 {
-                    modelDlg.OnApply(materials);
                     //Import the bfres model data
                     Model = BfresModelImporter.ImportModel(ResFile, Model, ioscene, filePath, settings);
                     ImportModel(Model, materials, settings);
@@ -649,11 +647,14 @@ namespace CafeLibrary
                     }
                 }
 
-                // Assign the material to the current mesh settings
+                // If this is a new material, we might need to do some .zip preset handling later.
                 meshSetting.isNewMaterial = isNewMat;
 
-                if (mat != null) // should never happen
+                if (mat != null) // should always be the case
                 {
+                    // Use combined UVs if used by the material
+                    meshSetting.CombineUVs = mat.ShaderAssign != null &&
+                                      mat.ShaderAssign.AttribAssigns.ContainsValue("_g3d_02_u0_u1");
                     if (!model.Materials.ContainsKey(mat.Name))
                     {
                         // Material wasn't present yet, add it! Do not replace the material; meshes we've already handled might reference its index

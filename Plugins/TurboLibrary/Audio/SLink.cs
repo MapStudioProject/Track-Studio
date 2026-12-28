@@ -62,7 +62,7 @@ namespace TurboLibrary
                 uint sectionCount = reader.ReadUInt32(); //guess. Always 1
                 uint sectionSize = reader.ReadUInt32();
                 Name = ReadString(reader);
-                Console.WriteLine(Name);
+                Console.WriteLine($"SLink {Name}");
 
                 uint numSlots = reader.ReadUInt32();
                 uint numActionSlots = reader.ReadUInt32();

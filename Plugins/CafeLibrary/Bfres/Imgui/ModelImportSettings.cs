@@ -55,6 +55,7 @@ namespace CafeLibrary
             public string MaterialName;
             public string ImportedMaterial;
             public BfresLibrary.Material MaterialInstance;
+            public bool isNewMaterial = true;
 
             public bool CombineUVs;
 

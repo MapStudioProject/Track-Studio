@@ -286,6 +286,10 @@ namespace CafeLibrary
                 //Add UI
                 MaterialFolder.AddChild(fmat.UINode);
             }
+
+            // Sort materials by name (UI-only)
+            MaterialFolder.Sort(MaterialFolder.Children, (m, n) => m.Header.CompareTo(n.Header));
+
             foreach (var shape in Model.Shapes.Values) {
                 var fshp = new FSHP(ResFile, (FSKL)Skeleton, Model, shape, Materials);
                 //Add to model
@@ -480,6 +484,9 @@ namespace CafeLibrary
         {
             ProcessLoading.Instance.IsLoading = true;
             var materials = this.Model.Materials.Values.ToList();
+            //Console.WriteLine($"Existing materials pre-import:");
+            //materials.ForEach(m => Console.WriteLine($"\t> {m.Name}"));
+            //Console.WriteLine("----------");
             var settings = BfresWrapper.ImportSettings;
             settings.Replacing = replacing;
             settings.EnableSubMesh = use_sub_mesh;
@@ -517,7 +524,6 @@ namespace CafeLibrary
                         if (!ok)
                             return;
 
-                        modelDlg.OnApply(materials);
                         //Import the bfres model data
                         Model = BfresModelImporter.ImportModel(ResFile, Model, ioscene, filePath, settings);
                         ImportModel(Model, materials, settings);
@@ -526,7 +532,6 @@ namespace CafeLibrary
                 }
                 else
                 {
-                    modelDlg.OnApply(materials);
                     //Import the bfres model data
                     Model = BfresModelImporter.ImportModel(ResFile, Model, ioscene, filePath, settings);
                     ImportModel(Model, materials, settings);
@@ -563,42 +568,101 @@ namespace CafeLibrary
             //Determine what materials to import from mesh settings
             var importedMaterials = model.Materials.Values.ToList();
 
+            //Console.WriteLine($"Materials in imported file:");
+            //importedMaterials.ForEach(m => Console.WriteLine($"\t> {m.Name}"));
+            //Console.WriteLine("----------");
+
             model.Materials.Clear();
+
             foreach (var meshSetting in settings.Meshes)
             {
+                Material mat = null;
                 //Original target material from the current material list
-                var mat = materials.FirstOrDefault(x => x.Name == meshSetting.MaterialName);
-                var shape = model.Shapes[meshSetting.Name];
-                var importedMat = importedMaterials[shape.MaterialIndex];
-                var name = importedMat.Name;
+                Material prevMat = materials.FirstOrDefault(x => x.Name == meshSetting.MaterialName);
+                bool isNewMat = false;
+                
+                Shape shape = model.Shapes[meshSetting.Name];
+                Material importedMat = importedMaterials[shape.MaterialIndex];
+                
+                string prevName = string.IsNullOrEmpty(meshSetting.MaterialName) ? "-" : meshSetting.MaterialName;
+                Console.WriteLine($"Handling mesh {meshSetting.Name} > Material {importedMat.Name} (prevMat: {prevName})");
+                //Console.WriteLine($"\t{meshSetting.MaterialRawFile}");
 
-                //Import material.
-                if (File.Exists(meshSetting.MaterialRawFile))
+                if (prevMat != null)
+                {
+                    // Mesh was already present before this import
+                    if (prevMat.Name == importedMat.Name)
+                    {
+                        // All good; its material was unchanged. Retain all previous material settings
+                        Console.WriteLine($"\t{meshSetting.Name} > {prevMat.Name} (unmodified)");
+                        mat = prevMat;
+                    } else
+                    {
+                        // Uh oh, its material was modified
+                        // Fetch the NEW material with the same name as the old one, if any
+                        Material prevMatInImport = importedMaterials.FirstOrDefault(m => m.Name == prevMat.Name);
+                        if (prevMatInImport != null)
+                        {
+                            // The previously assigned material still exists in the import, so it's still used by other meshes.
+                            // The material for this mesh must've been reassigned
+                            Console.WriteLine($"\t{meshSetting.Name} > {prevMat.Name} changed to {importedMat.Name} (previous material is still used by other meshes)");
+                            // NB: no set; we handle later whether we should use another existing material or the imported one
+                        } else  {
+                            // The previously assigned material no longer exists in the import! No other mesh uses it. This must mean the material is renamed
+                            // Keep all settings but simply change its name to what is present in the import file.
+                            Console.WriteLine($"\t{meshSetting.Name} > Renamed {prevMat.Name} to {importedMat.Name}");
+                            mat = prevMat;
+                            mat.Name = importedMat.Name;
+                        }
+                    }
+                }
+
+                if (mat == null)
+                {
+                    // Previous material assigned to mesh should not be used, fall back to the importedMaterial. This will always happen for new meshes.
+                    Material matPreImport = materials.FirstOrDefault(m => m.Name == importedMat.Name);
+                    if (matPreImport != null)
+                    {
+                        // All good; material already existed before. Retain all previous material settings.
+                        // This is a new mesh whose material was already used by other meshes, or a mesh whose material was reassigned.
+                        Console.WriteLine($"\t{meshSetting.Name} > {matPreImport.Name} (unmodified)");
+                        mat = matPreImport;
+                    } else {
+                        // A completely new material, not used before. Only now do we use the imported material.
+                        Console.WriteLine($"\t{meshSetting.Name} > {importedMat.Name} (new)");
+                        mat = importedMat;
+                        isNewMat = true;
+                    }
+                }
+
+                // Import material.
+                if (isNewMat && File.Exists(meshSetting.MaterialRawFile))
                 {
                     // If a zip (preset) it will be imported later
                     if (!meshSetting.MaterialRawFile.EndsWith(".zip"))
                     {
                         mat = new Material();
                         mat.Import(meshSetting.MaterialRawFile, ResFile);
-                        mat.Name = name;
+                        mat.Name = importedMat.Name;
                     }
                 }
-                //Assign the material to the current mesh settings
-                meshSetting.MaterialInstance = mat;
-                //Mat is the original default material. Use an imported material if none is found
-                if (mat == null)
-                    mat = importedMat;
 
-                if (mat != null && !model.Materials.ContainsValue(mat))
+                // If this is a new material, we might need to do some .zip preset handling later.
+                meshSetting.isNewMaterial = isNewMat;
+
+                if (mat != null) // should always be the case
                 {
-                    if (model.Materials.ContainsKey(mat.Name))
-                        model.Materials.RemoveKey(mat.Name);
-
-                    model.Materials.Add(mat.Name, mat);
-                }
-                //Assign the material to the mesh settings
-                if (mat != null && model.Materials.ContainsValue(mat))
-                    model.Shapes[meshSetting.Name].MaterialIndex = (ushort)model.Materials.IndexOf(mat);
+                    // Use combined UVs if used by the material
+                    meshSetting.CombineUVs = mat.ShaderAssign != null &&
+                                      mat.ShaderAssign.AttribAssigns.ContainsValue("_g3d_02_u0_u1");
+                    if (!model.Materials.ContainsKey(mat.Name))
+                    {
+                        // Material wasn't present yet, add it! Do not replace the material; meshes we've already handled might reference its index
+                        model.Materials.Add(mat.Name, mat);
+                    }
+                    //Console.WriteLine($"\tMaterial {mat.Name} MaterialIdx = {model.Materials.IndexOf(mat.Name)}");
+                    model.Shapes[meshSetting.Name].MaterialIndex = (ushort)model.Materials.IndexOf(mat.Name);
+                }                
             }
 
             //Reload with the new model data
@@ -607,8 +671,8 @@ namespace CafeLibrary
             //Import material presets after the model is reloaded
             foreach (var meshSetting in settings.Meshes)
             {
-                //Don't assign a preset if a material is already present
-                if (meshSetting.MaterialInstance != null)
+                // Don't assign a preset if a material is already present
+                if (!meshSetting.isNewMaterial)
                     continue;
 
                 var mesh = (FSHP)this.Meshes.FirstOrDefault(x => x.Name == meshSetting.Name);
@@ -2192,6 +2256,8 @@ namespace CafeLibrary
             ParentSkeleton = skeleton;
             BoneIndex = shape.BoneIndex;
             VertexBuffer = model.VertexBuffers[shape.VertexBufferIndex];
+            if (shape.MaterialIndex < 0 || shape.MaterialIndex >= materials.Count)
+                DialogHandler.ShowException(new Exception($"Error loading mesh {shape.Name}. Attempted to load invalid materialIdx {shape.MaterialIndex} ({materials.Count} materials total)\n"));
             Material = (FMAT)materials[shape.MaterialIndex];
             VertexSkinCount = shape.VertexSkinCount;
             UINode = new NodeBase(shape.Name);

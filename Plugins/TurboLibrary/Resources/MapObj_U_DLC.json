@@ -3,1182 +3,1719 @@
         "name": "DL_StarDossun",
         "description": "",
         "aliases": ["Thwomp"],
-        "usages": ["SNES Rainbow Road"],
+        "usages": ["SNES Rainbow Road (7)"],
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 180.0,
+            "samples": [0.0, 60.0, 120.0, 180.0, 230.0, 350.0]
+        },
+        "param_1": {
+            "default": 300.0,
+            "samples": [68.0, 300.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 230.0, 300.0, 800.0]
+        },
+        "param_3": {
+            "default": 10.0,
+            "samples": [10.0, 11.0, 20.0, 21.0, 30.0, 40.0, 41.0]
+        }
     },
     "1137": {
         "name": "DL_CmnAnimalA",
         "description": "",
         "aliases": ["Spectator"],
-        "usages": ["U Animal Crossing"],
+        "usages": ["U Animal Crossing (Autumn) (5)", "U Animal Crossing (Spring) (5)", "U Animal Crossing (Summer) (5)", "U Animal Crossing (Winter) (5)"],
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0]
+        }
     },
     "1138": {
         "name": "DL_CmnAnimalB",
         "description": "",
         "aliases": ["Spectator"],
-        "usages": ["U Animal Crossing"],
+        "usages": ["U Animal Crossing (Autumn) (5)", "U Animal Crossing (Spring) (5)", "U Animal Crossing (Summer) (5)", "U Animal Crossing (Winter) (5)"],
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0]
+        }
     },
     "1139": {
         "name": "DL_CmnAnimalC",
         "description": "",
         "aliases": ["Spectator"],
-        "usages": ["U Animal Crossing"],
+        "usages": ["U Animal Crossing (Autumn) (5)", "U Animal Crossing (Spring) (5)", "U Animal Crossing (Summer) (5)", "U Animal Crossing (Winter) (5)"],
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0]
+        }
     },
     "1140": {
         "name": "DL_CmnAnimalD",
         "description": "",
         "aliases": ["Spectator"],
-        "usages": ["U Animal Crossing"],
+        "usages": ["U Animal Crossing (Autumn) (5)", "U Animal Crossing (Spring) (5)", "U Animal Crossing (Summer) (5)", "U Animal Crossing (Winter) (5)"],
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0]
+        }
     },
     "1144": {
         "name": "DL_CmnSoldier",
         "description": "",
         "aliases": ["Spectator"],
-        "usages": ["U Animal Crossing"],
-        "versionU": "Animal",
+        "usages": ["U Hyrule Circuit (19)"],
+        "versionU": "Zelda"
     },
     "1145": {
         "name": "DL_IceToad",
         "description": "",
-        "usages": ["U Ice Ice Outpost"],
-        "versionU": "Animal",
+        "usages": ["3DS Rosalina's Ice World (12)", "GBA Snow Land (8)", "Tour Merry Mountain (5)", "U Ice Ice Outpost (45)"],
+        "versionU": "Zelda"
     },
     "1147": {
         "name": "DL_Keith",
         "description": "A bat from the Legend of Zelda series.",
         "aliases": ["Bat", "Swoop"],
-        "usages": ["U Hyrule Circuit"],
+        "usages": ["U Hyrule Circuit (2)"],
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {},
-        "param_4": {}
+        "param_0": {
+            "default": 1800.0,
+            "samples": [1800.0, 2400.0]
+        },
+        "param_1": {
+            "default": 60.0,
+            "samples": [60.0]
+        },
+        "param_2": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_3": {
+            "default": 3.0,
+            "samples": [3.0, 4.0]
+        },
+        "param_4": {
+            "default": 150.0,
+            "samples": [150.0]
+        }
     },
     "1148": {
         "name": "DL_Dekubaba",
         "description": "A plant from the Legend of Zelda series. Acts like a regular Piranha Plant.",
         "aliases": ["Piranha Plant"],
-        "usages": ["U Hyrule Circuit"],
+        "usages": ["U Hyrule Circuit (4)"],
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 2300.0,
+            "samples": [2300.0, 4900.0]
+        },
+        "param_1": {
+            "default": 2600.0,
+            "samples": [2600.0]
+        },
+        "param_2": {
+            "default": 2500.0,
+            "samples": [2500.0]
+        }
     },
     "1149": {
         "name": "DL_MCAirship",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "1150": {
         "name": "DL_ShyguyPickaxR",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (3)"]
     },
     "1151": {
         "name": "DL_YcHelicopter",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_1": {
+            "default": 1400.0,
+            "samples": [1400.0]
+        },
+        "usages": ["GCN Yoshi Circuit (1)"]
     },
     "1152": {
         "name": "DL_IceHelicopter",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Ice Ice Outpost (1)"]
     },
     "1153": {
         "name": "DL_WoPulleyShyguy",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (7)"]
     },
     "1154": {
         "name": "DL_Reset",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 250.0, 400.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 243.0, 254.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)"]
     },
     "1156": {
         "name": "DL_NkClown",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (3)"]
     },
     "1157": {
         "name": "DL_NkClownW",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 20.0,
+            "samples": [20.0]
+        },
+        "param_1": {
+            "default": 20.0,
+            "samples": [20.0]
+        },
+        "param_2": {
+            "default": 900.0,
+            "samples": [900.0]
+        },
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "1158": {
         "name": "DL_AnimalTotakeke",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1159": {
         "name": "DL_AnimalRisa",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1160": {
         "name": "DL_AnimalFuta",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1161": {
         "name": "DL_AnimalAsami",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1162": {
         "name": "DL_AnimalKinuyo",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1163": {
         "name": "DL_AnimalTanukichi",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1164": {
         "name": "DL_MovingItemBoxDLC",
         "description": "",
         "versionU": "Animal",
-        "param_1": {}
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["GCN Baby Park (12)"]
     },
     "1165": {
         "name": "DL_MechaKoopa",
         "description": "",
-        "usages": ["GBA Ribbon Road"],
-        "versionU": "Animal",
+        "usages": ["GBA Ribbon Road (2)"],
+        "versionU": "Animal"
     },
     "1166": {
         "name": "DL_Wanwan",
         "description": "A chain chomp on a chain.",
         "aliases": ["Chain Chomp"],
-        "usages": ["GBA Cheese Land"],
+        "usages": ["GBA Cheese Land (2)"],
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "1167": {
         "name": "DL_WdMovingCoin",
         "description": "",
         "versionU": "Animal",
-        "param_1": {}
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "usages": ["U Wild Woods (13)"]
     },
     "1168": {
         "name": "DL_AnimalKaizo",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "1169": {
         "name": "DL_AnimalSnowman",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Winter) (6)"]
     },
     "1170": {
         "name": "DL_WdBird",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 2.0,
+            "samples": [2.0]
+        },
+        "param_1": {
+            "default": 2.0,
+            "samples": [2.0]
+        },
+        "usages": ["U Wild Woods (1)"]
     },
     "1171": {
         "name": "DL_SurpriseBox",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0]
+        },
+        "usages": ["GBA Ribbon Road (2)"]
     },
     "1172": {
         "name": "DL_RibbonToad",
         "description": "A toy toad.",
         "aliases": ["Spectator"],
-        "usages": ["GBA Ribbon Road"],
-        "versionU": "Animal",
+        "usages": ["GBA Ribbon Road (8)"],
+        "versionU": "Animal"
     },
     "1173": {
         "name": "DL_ItemBoxMetro",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Super Bell Subway (4)"]
     },
     "1174": {
         "name": "DL_WdBarrel",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (1)"]
     },
     "1175": {
         "name": "DL_WdBarrelR",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (1)"]
     },
     "2084": {
         "name": "DL_Triforce",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "2085": {
         "name": "DL_HySmoke",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "2086": {
         "name": "DL_RainbowMountainA",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (11)"]
     },
     "2087": {
         "name": "DL_RainbowMountainB",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (11)"]
     },
     "2088": {
         "name": "DL_HyTorch",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (30)"]
     },
     "2089": {
         "name": "DL_McStartLogo",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "2090": {
         "name": "DL_YoshiWaterCurrent",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "param_1": {
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "usages": ["GCN Yoshi Circuit (1)"]
     },
     "2091": {
         "name": "DL_DrTorch",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Dragon Driftway (24)"]
     },
     "2092": {
         "name": "DL_HySalute",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {}
+        "param_0": {
+            "default": 608.0,
+            "samples": [608.0, 658.0, 678.0]
+        },
+        "usages": ["U Hyrule Circuit (3)"]
     },
     "2093": {
         "name": "DL_HyHouseSmoke",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (3)"]
     },
     "2094": {
         "name": "DL_WdChimneySmoke",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (4)"]
     },
     "2096": {
         "name": "DL_NkThunder",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "2097": {
         "name": "DL_BbStartLogoA",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (2)"]
     },
     "2098": {
         "name": "DL_BbStartLogoB",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (2)"]
     },
     "2099": {
         "name": "DL_AnimalFountain",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "2100": {
         "name": "DL_AnimalSmoke",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (3)"]
     },
     "3024": {
         "name": "DL_WarioTram",
         "description": "A minekart that gives a spinboost when hit.",
         "aliases": ["Minekart"],
-        "usages": ["U Wario's Goldmine"],
+        "usages": ["Wii Wario's Gold Mine (6)"],
         "versionU": "Zelda",
-        "param_0": {}
+        "param_0": {
+            "default": 1000.0,
+            "samples": [1000.0]
+        }
     },
     "3025": {
         "name": "DL_WarioTramB",
         "description": "A scenery minekart variant.",
         "aliases": ["Minekart"],
-        "usages": ["U Wario's Goldmine"],
-        "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (7)"],
+        "versionU": "Zelda"
     },
     "3026": {
         "name": "DL_Metro",
         "description": "A subway train with a variable number of wagons.",
-        "aliases": [ "Train", "Subway" ],
-        "usages": [ "U Super Bell Subway" ],
+        "aliases": ["Train", "Subway"],
+        "usages": ["U Super Bell Subway (6)"],
         "versionU": "Animal",
         "param_0": {
             "name": "Number of trains",
             "description": "Number of wagons. The locomotive has a boost panel at the front.",
             "type": "int",
-            "default": 6,
-            "minValue": 1
+            "default": 6.0,
+            "minValue": 1,
+            "samples": [4.0, 5.0, 6.0]
         },
         "param_1": {
-            "default": 5
+            "default": 4.0,
+            "samples": [4.0, 5.0]
         },
         "param_2": {
-            "default": 5
+            "default": 4.0,
+            "samples": [4.0, 5.0]
         },
         "param_3": {
-            "default": 6
+            "default": 5.0,
+            "samples": [5.0, 6.0]
         },
         "param_4": {
             "name": "First respawn delay",
             "description": "The duration after which the train respawns in its starting position. The train will respawn at path point 0 of its assigned rail path when the timer ends, even if it's still moving on its path. If 0, the train doesn't respawn. For path-loops this means it keeps going.",
             "type": "time",
-            "default": 0,
-            "minValue": 0
+            "default": 2040.0,
+            "minValue": 0,
+            "samples": [2040.0, 2130.0, 2700.0, 5640.0, 6300.0, 6510.0]
         },
         "param_5": {
             "name": "Consecutive respawn delay",
             "description": "Identical to the previous parameter, but instead for every respawn after the first.",
             "type": "time",
-            "default": 0,
-            "minValue": 0
+            "default": 7210.0,
+            "minValue": 0,
+            "samples": [7210.0, 7400.0]
         },
         "param_6": {
             "name": "Train color",
             "type": "enum",
-            "default": 1,
+            "default": 0.0,
             "enum": {
-                0: "Red",
-                1: "Blue"
-            }
+                "0": "Red",
+                "1": "Blue"
+            },
+            "samples": [0.0, 1.0]
         },
         "param_7": {
-            "default": 1
+            "default": 1.0,
+            "samples": [1.0, 2.0]
         }
     },
     "3027": {
         "name": "DL_AnimalTrain",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "4086": {
         "name": "DL_EbField",
         "description": "",
         "versionU": "Zelda",
-        "param_7": {"name": "ID"}
+        "param_7": {
+            "name": "ID",
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0]
+        },
+        "usages": ["U Excitebike Arena (5)"]
     },
     "4087": {
         "name": "DL_EbDirt",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {"name": "Pattern //"}
+        "param_0": {
+            "name": "Pattern //",
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        },
+        "usages": ["U Excitebike Arena (20)"]
     },
     "4088": {
         "name": "DL_LotusLeaf",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 270.0, 330.0, 600.0]
+        },
+        "param_1": {
+            "default": 900.0,
+            "samples": [900.0]
+        },
+        "usages": ["U Wild Woods (4)"]
     },
     "4089": {
         "name": "DL_AnimalBalloon",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 5.0,
+            "samples": [5.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "4090": {
         "name": "DL_EbDirtBig",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Excitebike Arena (2)"]
     },
     "4091": {
         "name": "DL_HySwitch",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (3)"]
     },
     "4092": {
         "name": "DL_HyJump",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "4095": {
         "name": "DL_Iceberg",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_1": {
+            "default": 3300.0,
+            "samples": [80.0, 3300.0, 8000.0]
+        },
+        "param_2": {
+            "default": 10.0,
+            "samples": [10.0, 120.0, 200.0]
+        },
+        "usages": ["U Ice Ice Outpost (3)"]
     },
     "4096": {
         "name": "DL_RainbowArrow",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 60.0]
+        },
+        "usages": ["3DS Rainbow Road (12)", "SNES Rainbow Road (16)", "Wii Rainbow Road (6)"]
     },
     "4097": {
         "name": "DL_MasterSword",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "4098": {
         "name": "DL_MCGoalLine",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "4099": {
         "name": "DL_SfcRRoad1",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (1)"]
     },
     "4100": {
         "name": "DL_SfcRRoad2",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (1)"]
     },
     "4101": {
         "name": "DL_SfcRRoad3",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (1)"]
     },
     "4102": {
         "name": "DL_SfcRRoad4",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (1)"]
     },
     "4103": {
         "name": "DL_MCDashSet",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "4104": {
         "name": "DL_RibbonRoad1",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Ribbon Road (1)"]
     },
     "4106": {
         "name": "DL_TicketGate",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "usages": ["U Super Bell Subway (4)"]
     },
     "4107": {
         "name": "DL_MetroTollBar",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Super Bell Subway (2)"]
     },
     "4108": {
         "name": "DL_MetroDash",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Super Bell Subway (2)"]
     },
     "4109": {
         "name": "DL_BbDash",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (9)"]
     },
     "4110": {
         "name": "DL_FallenLeaf",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (6)"]
     },
     "4111": {
         "name": "DL_AnimalShell",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (4)", "U Animal Crossing (Spring) (4)", "U Animal Crossing (Summer) (5)", "U Animal Crossing (Winter) (4)"]
     },
     "4112": {
         "name": "DL_RibbonBox",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0]
+        },
+        "usages": ["GBA Ribbon Road (2)"]
     },
     "4113": {
         "name": "DL_RibbonRoad2",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Ribbon Road (1)"]
     },
     "4114": {
         "name": "DL_AnimalApple",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (3)", "U Animal Crossing (Summer) (3)", "U Animal Crossing (Winter) (3)"]
     },
     "4115": {
         "name": "DL_AnimalOrange",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (3)", "U Animal Crossing (Summer) (3)", "U Animal Crossing (Winter) (3)"]
     },
     "4116": {
         "name": "DL_AnimalLemon",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (2)", "U Animal Crossing (Summer) (2)", "U Animal Crossing (Winter) (2)"]
     },
     "5280": {
         "name": "DL_TreeTri",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (30)"]
     },
     "5281": {
         "name": "DL_TreeApple",
         "description": "",
-        "usages": ["U Animal Crossing (Summer)"],
+        "usages": ["U Animal Crossing (Summer) (10)"],
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 60.0, 150.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 70.0, 140.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 50.0, 130.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 80.0, 160.0, 310.0]
+        }
     },
     "5282": {
         "name": "DL_SpinTurboBar_DR",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Dragon Driftway (5)"]
     },
     "5283": {
         "name": "DL_SpinTurboBar_MC",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (6)"]
     },
     "5284": {
         "name": "DL_WgExcavator",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (2)"]
     },
     "5285": {
         "name": "DL_WgGear",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (1)"]
     },
     "5286": {
         "name": "DL_WgGearBig",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (3)"]
     },
     "5287": {
         "name": "DL_FlagStartIce",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Ice Ice Outpost (1)"]
     },
     "5289": {
         "name": "DL_EbGridGate",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Excitebike Arena (1)"]
     },
     "5290": {
         "name": "DL_TreeOrange",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 60.0, 70.0, 160.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 50.0, 60.0, 90.0, 130.0, 150.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 50.0, 60.0, 70.0, 140.0, 145.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 140.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Summer) (11)"]
     },
     "5291": {
         "name": "DL_TreeLemon",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 50.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0]
+        },
+        "usages": ["U Animal Crossing (Summer) (12)"]
     },
     "5292": {
         "name": "DL_TreeSphYoshi",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (9)"]
     },
     "5293": {
         "name": "DL_FlagTriangle6",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Excitebike Arena (5)"]
     },
     "5294": {
         "name": "DL_WgFlagSquare",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Wii Wario's Gold Mine (3)"]
     },
     "5295": {
         "name": "DL_TreeAnimal",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 40.0, 45.0, 50.0, 60.0, 70.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 90.0, 130.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 40.0, 45.0, 50.0, 60.0, 70.0, 140.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0, 40.0, 45.0, 50.0, 60.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Summer) (18)"]
     },
     "5296": {
         "name": "DL_FlagStadiumEB",
         "versionU": "Zelda",
         "description": "",
+        "usages": ["U Excitebike Arena (8)"]
     },
     "5297": {
         "name": "DL_TreePineA",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Dragon Driftway (16)"]
     },
     "5298": {
         "name": "DL_TreePineB",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Dragon Driftway (12)"]
     },
     "5299": {
         "name": "DL_FlagDragon",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["Sw Dragon Palace (24)", "U Dragon Driftway (4)"]
     },
     "5300": {
         "name": "DL_MCRotaryBoardA",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (5)"]
     },
     "5301": {
         "name": "DL_MCBldgParts",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (5)"]
     },
     "5302": {
         "name": "DL_MCCars",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (4)"]
     },
     "5303": {
         "name": "DL_MCTriangleBoard",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (2)"]
     },
     "5304": {
         "name": "DL_MCPipeRing",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (4)"]
     },
     "5305": {
         "name": "DL_MCJets",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "5306": {
         "name": "DL_HyFlagSquare",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (4)"]
     },
     "5307": {
         "name": "DL_IceFlagSquare",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Ice Ice Outpost (7)"]
     },
     "5308": {
         "name": "DL_YcYacht",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (13)"]
     },
     "5309": {
         "name": "DL_SpinTurboBar_IP",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Ice Ice Outpost (6)"]
     },
     "5310": {
         "name": "DL_WeathercockYoshi",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (1)"]
     },
     "5311": {
         "name": "DL_FlagStartYoshi",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (1)"]
     },
     "5312": {
         "name": "DL_FlagRopeYoshi",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (15)"]
     },
     "5313": {
         "name": "DL_MasterSwordBase",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "5314": {
         "name": "DL_MCRotaryBoardB",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (4)"]
     },
     "5315": {
         "name": "DL_MCRotaryBoardC",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (7)"]
     },
     "5316": {
         "name": "DL_WoElevator",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {},
-        "param_4": {},
-        "param_5": {}
+        "param_0": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_3": {
+            "default": 2.0,
+            "samples": [2.0]
+        },
+        "param_4": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_5": {
+            "default": 0.0,
+            "samples": [0.0, 600.0]
+        },
+        "usages": ["U Wild Woods (2)"]
     },
     "5317": {
         "name": "DL_WoWaterWheel",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (1)"]
     },
     "5318": {
         "name": "DL_BbAirship",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (1)"]
     },
     "5319": {
         "name": "DL_BbCars",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (1)"]
     },
     "5320": {
         "name": "DL_BbJets",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (2)"]
     },
     "5321": {
         "name": "DL_BpSwingride",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5322": {
         "name": "DL_BpPirate",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5323": {
         "name": "DL_BpParatroopa",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5324": {
         "name": "DL_BpWingA",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (6)"]
     },
     "5325": {
         "name": "DL_BpWingB",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (4)"]
     },
     "5326": {
         "name": "DL_BpGear",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (3)"]
     },
     "5327": {
         "name": "DL_CheeseBox",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "usages": ["GBA Cheese Land (21)"]
     },
     "5328": {
         "name": "DL_TreePalm",
         "description": "",
-        "versionU": "Animal",
+        "versionU": "Animal"
     },
     "5329": {
         "name": "DL_CoinStone",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 90.0,
+            "samples": [0.0, 20.0, 90.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 80.0]
+        },
+        "param_2": {
+            "default": 90.0,
+            "samples": [0.0, 20.0, 90.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 70.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (2)", "U Animal Crossing (Spring) (2)", "U Animal Crossing (Summer) (2)"]
     },
     "5330": {
         "name": "DL_BpKanransya",
         "description": "",
         "aliases": ["Ferris Wheel"],
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5331": {
         "name": "DL_BpCoaster",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5332": {
         "name": "DL_TreeAutumnApple",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 60.0, 150.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 70.0, 140.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 50.0, 130.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 80.0, 160.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (10)"]
     },
     "5333": {
         "name": "DL_TreeAutumnLemon",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 50.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (12)"]
     },
     "5334": {
         "name": "DL_TreeAutumnOrange",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 60.0, 70.0, 160.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 50.0, 60.0, 90.0, 130.0, 150.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 50.0, 60.0, 70.0, 140.0, 145.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 140.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (11)"]
     },
     "5335": {
         "name": "DL_TreeWinter",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 40.0, 45.0, 50.0, 60.0, 70.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 90.0, 130.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 40.0, 45.0, 50.0, 60.0, 70.0, 140.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0, 40.0, 45.0, 50.0, 60.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Winter) (21)"]
     },
     "5336": {
         "name": "DL_TreeWinterApple",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 60.0, 150.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 70.0, 140.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 50.0, 130.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 80.0, 160.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Winter) (13)"]
     },
     "5337": {
         "name": "DL_TreeWinterLemon",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 50.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0]
+        },
+        "usages": ["U Animal Crossing (Winter) (12)"]
     },
     "5338": {
         "name": "DL_TreeWinterOrange",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 60.0, 70.0, 160.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 50.0, 60.0, 90.0, 130.0, 150.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 45.0, 50.0, 60.0, 70.0, 140.0, 145.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 140.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Winter) (12)"]
     },
     "5339": {
         "name": "DL_TreeSakura",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Spring) (12)"]
     },
     "5340": {
         "name": "DL_TreeBushAutumn",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (11)"]
     },
     "5341": {
         "name": "DL_TreeBushWinter",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Winter) (11)"]
     },
     "5342": {
         "name": "DL_TreeAutumn",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 40.0, 45.0, 50.0, 60.0, 70.0, 180.0, 300.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0, 45.0, 50.0, 60.0, 90.0, 130.0, 290.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 35.0, 40.0, 45.0, 50.0, 60.0, 70.0, 140.0, 290.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 30.0, 40.0, 45.0, 50.0, 60.0, 150.0, 310.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (18)"]
     },
     "5343": {
         "name": "DL_NkSearchLight",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (9)"]
     },
     "5344": {
         "name": "DL_StationAlarm",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Super Bell Subway (1)"]
     },
     "5345": {
         "name": "DL_FlagStartWoods",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (1)"]
     },
     "5346": {
         "name": "DL_TreeSakura2",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Spring) (14)"]
     },
     "5347": {
         "name": "DL_TreeSakura3",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Spring) (17)"]
     },
     "5348": {
         "name": "DL_AnimalJump",
         "description": "",
-        "versionU": "Animal",
+        "versionU": "Animal"
     },
     "5349": {
         "name": "DL_NkGate",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5350": {
         "name": "DL_NkArrowArea_A",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5351": {
         "name": "DL_NkArrowArea_B",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5352": {
         "name": "DL_NkArrowArea_C",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5353": {
         "name": "DL_SpinTurboBar_Bb",
         "description": "",
         "versionU": "Animal",
+        "usages": ["SNES Bowser Castle 3 (2)", "Tour Vancouver Velocity (2)", "U Big Blue (6)"]
     },
     "5354": {
         "name": "DL_Bbguide",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (6)"]
     },
     "5355": {
         "name": "DL_BbAccelRing",
         "description": "",
         "aliases": ["Gate"],
         "versionU": "Animal",
+        "usages": ["U Big Blue (2)"]
     },
     "5356": {
         "name": "DL_BbCannon",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (3)"]
     },
     "5357": {
         "name": "DL_BbBuildA",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (4)"]
     },
     "5358": {
         "name": "DL_BbCarsB",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (3)"]
     },
     "5359": {
         "name": "DL_AnimalFlag",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "U Animal Crossing (Winter) (1)"]
     },
     "5360": {
         "name": "DL_FlagTriangle7",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Cheese Land (5)"]
     },
     "5361": {
         "name": "DL_NkElevator",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (3)"]
     },
     "5362": {
         "name": "DL_NkRotaryBoard_A",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5363": {
         "name": "DL_NkCars_A",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (3)"]
     },
     "5372": {
         "name": "DL_BpStartGate",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)"]
     },
     "5373": {
         "name": "DL_SpinTurboBar_Nk",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (3)"]
     },
     "5376": {
         "name": "DL_SpinTurboBar_Cl",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Cheese Land (4)"]
     },
     "5377": {
         "name": "DL_BbPipeRing",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (6)"]
     },
     "5378": {
         "name": "DL_BbRotaryBoardA",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (2)"]
     },
     "5379": {
         "name": "DL_BbBoardPart",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (9)"]
     },
     "5381": {
         "name": "DL_NkArrowArea_D",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5382": {
         "name": "DL_NkArrowArea_E",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "5383": {
         "name": "DL_CoinStoneSnow",
         "description": "",
         "versionU": "Animal",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 90.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 80.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 90.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 70.0]
+        },
+        "usages": ["U Animal Crossing (Winter) (2)"]
+    },
+    "5415": {
+        "name": "TS_PaperH",
+        "usages": ["U Hyrule Circuit (1)"],
+        "versionU": "Zelda"
+    },
+    "5416": {
+        "name": "TS_PaperYC",
+        "usages": ["GCN Yoshi Circuit (1)"],
+        "versionU": "Zelda"
+    },
+    "6011": {
+        "name": "MoonInfY",
+        "usages": ["SNES Rainbow Road (1)"],
+        "versionU": "Zelda"
     },
     "6016": {
         "name": "DL_RainbowLightA",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (11)"]
     },
     "6017": {
         "name": "DL_RainbowLightB",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (16)"]
     },
     "7041": {
         "name": "DL_VRSfcRainbow",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["SNES Rainbow Road (1)"]
     },
     "7042": {
         "name": "DL_VRMuteCity",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Mute City (1)"]
     },
     "7043": {
         "name": "DL_VRDragon",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Dragon Driftway (1)"]
     },
     "7044": {
         "name": "DL_VRExciteBike",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Excitebike Arena (1)"]
     },
     "7045": {
         "name": "DL_VRHyrule",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Hyrule Circuit (1)"]
     },
     "7046": {
         "name": "DL_VRIcePark",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Ice Ice Outpost (1)"]
     },
     "7047": {
         "name": "DL_VRBabyPark",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GCN Baby Park (1)", "Sw Urchin Underpass (6)"]
     },
     "7048": {
         "name": "DL_VRYoshiCircuit",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["GCN Yoshi Circuit (1)"]
     },
     "7049": {
         "name": "DL_VRWoods",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Wild Woods (1)"]
     },
     "7050": {
         "name": "DL_VRNeoBowserCity",
         "description": "",
         "versionU": "Animal",
+        "usages": ["3DS Neo Bowser City (1)"]
     },
     "7051": {
         "name": "DL_VRRibbon",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Ribbon Road (1)"]
     },
     "7052": {
         "name": "DL_VRAnimalSpring",
         "description": "",
-        "versionU": "Animal",
+        "versionU": "Animal"
     },
     "7053": {
         "name": "DL_VRAnimalSummer",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Summer) (1)"]
     },
     "7054": {
         "name": "DL_VRAnimalAutumn",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Autumn) (1)"]
     },
     "7055": {
         "name": "DL_VRAnimalWinter",
         "description": "",
-        "versionU": "Animal",
+        "versionU": "Animal"
     },
     "7056": {
         "name": "DL_VRCheeseLand",
         "description": "",
         "versionU": "Animal",
+        "usages": ["GBA Cheese Land (1)"]
     },
     "7057": {
         "name": "DL_VRBigBlue",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Big Blue (1)"]
+    },
+    "8009": {
+        "name": "ColCylinderStone",
+        "usages": ["3DS Rock Rock Mountain (4)", "GBA Ribbon Road (3)", "N64 Kalmari Desert (5)", "Wii Mushroom Gorge (1)"],
+        "versionU": "Animal"
     },
     "8027": {
         "name": "DL_EbCheerCol",
         "description": "",
         "versionU": "Zelda",
+        "usages": ["U Excitebike Arena (5)"]
     },
     "8028": {
         "name": "DL_EbApproachCol",
         "description": "",
         "versionU": "Zelda",
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "usages": ["U Excitebike Arena (23)"]
     },
     "8030": {
         "name": "DL_WanwanSearchArea",
         "description": "",
-        "versionU": "Zelda",
+        "versionU": "Animal",
+        "usages": ["GBA Cheese Land (3)", "Tour London Loop (3)", "Tour Rome Avanti (2)"]
     },
     "8031": {
         "name": "DL_WanwanAttackPoint",
         "description": "",
-        "versionU": "Zelda",
+        "versionU": "Animal",
+        "usages": ["GBA Cheese Land (3)", "Tour London Loop (3)", "Tour Rome Avanti (2)"]
     },
     "8032": {
         "name": "DL_AnimalVoiceAutumn",
         "description": "",
         "versionU": "Animal",
-        "param_0": {}
+        "param_0": {
+            "default": 53.0,
+            "samples": [53.0, 54.0, 55.0]
+        },
+        "usages": ["U Animal Crossing (Autumn) (13)"]
     },
     "8033": {
         "name": "DL_AnimalVoiceSummer",
         "description": "",
         "versionU": "Animal",
+        "usages": ["U Animal Crossing (Summer) (13)"]
     }
 }

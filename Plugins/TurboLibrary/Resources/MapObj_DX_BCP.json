@@ -1,17 +1,2990 @@
 {
+    "1192": {
+        "name": "Hanachan",
+        "usages": ["Wii Maple Treeway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "1194": {
+        "name": "HeyhoMobnmWhite",
+        "usages": ["Tour Ninja Hideaway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 0.2]
+        },
+        "param_1": {
+            "default": 7.0,
+            "samples": [7.0]
+        },
+        "param_2": {
+            "default": 6.0,
+            "samples": [6.0]
+        }
+    },
+    "1195": {
+        "name": "HeyhoMobnmOrange",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_1": {
+            "default": 7.0,
+            "samples": [7.0]
+        },
+        "param_2": {
+            "default": 6.0,
+            "samples": [6.0]
+        }
+    },
+    "1196": {
+        "name": "HeyhoMobnmBlack",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.4,
+            "samples": [0.4]
+        },
+        "param_1": {
+            "default": 7.0,
+            "samples": [7.0]
+        },
+        "param_2": {
+            "default": 6.0,
+            "samples": [6.0]
+        }
+    },
+    "1197": {
+        "name": "HeyhoMobnmAerialWhite",
+        "usages": ["Tour Ninja Hideaway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.3,
+            "samples": [0.3, 0.4]
+        }
+    },
+    "1198": {
+        "name": "HeyhoMobnmAerialOrange",
+        "usages": ["Tour Ninja Hideaway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.2,
+            "samples": [0.2, 0.7]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1199": {
+        "name": "HeyhoMobnmAerialBlack",
+        "usages": ["Tour Ninja Hideaway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.5,
+            "samples": [0.5, 0.6]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1200": {
+        "name": "PillarStone",
+        "usages": ["Tour Sydney Sprint (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "1201": {
+        "name": "Penguin",
+        "usages": ["GBA Snow Land (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 20.0, 50.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 90.0, 200.0, 270.0]
+        }
+    },
     "1202": {
         "name": "Battan",
         "description": "",
         "aliases": ["Whomp", "It makes me so mad!"],
-        "usages": ["Tour Berlin Byways"],
+        "usages": ["Tour Berlin Byways (2)"],
         "versionU": -1,
         "versionDX": "BCP_3",
-        "param_0": {"name": "Fall Distance"},
-        "param_1": {"name": "Flip (Degrees)"},
-        "param_2": {"name": "Fall State Time"},
+        "param_0": {
+            "name": "Fall Distance",
+            "default": 80.0,
+            "samples": [80.0]
+        },
+        "param_1": {
+            "name": "Flip (Degrees)"
+        },
+        "param_2": {
+            "name": "Fall State Time"
+        },
         "param_3": {
             "name": "Initial Smash Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 6.0]
         }
+    },
+    "1203": {
+        "name": "CmnSitToad",
+        "usages": ["DS Peach Gardens (9)", "Tour Berlin Byways (10)", "Tour Madrid Drive (13)", "Tour Sydney Sprint (9)", "Tour Vancouver Velocity (12)", "_Other (14)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "1204": {
+        "name": "CmnSitHeyho",
+        "usages": ["DS Peach Gardens (8)", "Tour Berlin Byways (12)", "Tour London Loop (10)", "Tour Los Angeles Laps (9)", "Tour Sydney Sprint (9)", "_Other (14)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "1205": {
+        "name": "CmnSitYoshi",
+        "usages": ["Tour Berlin Byways (16)", "Tour Madrid Drive (11)", "Tour Sydney Sprint (10)", "Tour Vancouver Velocity (13)", "Wii Daisy Circuit (13)", "_Other (17)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "1206": {
+        "name": "ShellFish",
+        "usages": ["GCN Daisy Crusier (2)", "Tour Piranha Plant Cove (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 5.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "1207": {
+        "name": "ItemBoxKd",
+        "usages": ["N64 Kalmari Desert (5)", "Tour Berlin Byways (8)", "Tour Rome Avanti (19)", "Wii Daisy Circuit (9)", "Wii Moonview Highway (14)", "_Other (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1208": {
+        "name": "ChoropooStop",
+        "usages": ["Tour Amsterdam Drift (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 3.0, 6.0]
+        }
+    },
+    "1209": {
+        "name": "CmnPenguin",
+        "usages": ["3DS Rosalina's Ice World (8)", "GBA Snow Land (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "1210": {
+        "name": "FloatKuribo",
+        "usages": ["GCN Daisy Crusier (3)", "Tour Madrid Drive (6)", "Tour Singapore Speedway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1212": {
+        "name": "Boots",
+        "usages": ["Tour Madrid Drive (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1213": {
+        "name": "HeyhoExplorerRed",
+        "usages": ["GBA Sunset Wilds (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "1214": {
+        "name": "HeyhoExplorerYellow",
+        "usages": ["GBA Sunset Wilds (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "1215": {
+        "name": "HeyhoExplorerLightBlue",
+        "usages": ["GBA Sunset Wilds (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "1216": {
+        "name": "Poo",
+        "usages": ["Tour Rome Avanti (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 8.0]
+        },
+        "param_1": {
+            "default": 8.0,
+            "samples": [8.0]
+        },
+        "param_2": {
+            "default": 4.0,
+            "samples": [4.0]
+        },
+        "param_3": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_4": {
+            "default": 2.0,
+            "samples": [2.0]
+        }
+    },
+    "1221": {
+        "name": "SnowBoardHeyhoWiidsBlue",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1222": {
+        "name": "SnowBoardHeyhoWiidsRed",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 90.0,
+            "samples": [90.0]
+        }
+    },
+    "1223": {
+        "name": "SnowBoardHeyhoWiidsGreen",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 90.0,
+            "samples": [90.0]
+        }
+    },
+    "1224": {
+        "name": "Wanwan",
+        "usages": ["Tour London Loop (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "1226": {
+        "name": "CmnSnowBoardHeyho",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1227": {
+        "name": "PackunFlowerPg",
+        "usages": ["DS Peach Gardens (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_1": {
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "param_2": {
+            "default": 180.0,
+            "samples": [180.0]
+        },
+        "param_3": {
+            "default": 20.0,
+            "samples": [20.0]
+        }
+    },
+    "1228": {
+        "name": "HeyhoMobyi",
+        "usages": ["Tour Yoshi's Island (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        }
+    },
+    "1229": {
+        "name": "AhodoriMobyi",
+        "usages": ["Tour Yoshi's Island (15)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1230": {
+        "name": "UnbabaMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1231": {
+        "name": "WanwanMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1232": {
+        "name": "FlowerHeyhoMobyi",
+        "usages": ["Tour Yoshi's Island (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1233": {
+        "name": "KarugamoMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1234": {
+        "name": "PackunFlowerFire",
+        "usages": ["DS Mario Circuit (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 0.7]
+        },
+        "param_1": {
+            "default": 120.0,
+            "samples": [120.0]
+        }
+    },
+    "1235": {
+        "name": "MorayMove",
+        "usages": ["GCN Daisy Crusier (1)", "Wii Koopa Cape (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "1236": {
+        "name": "Fuzzy",
+        "usages": ["Tour Rome Avanti (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 180.0]
+        }
+    },
+    "1237": {
+        "name": "KuriboFloatToy",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 53.0,
+            "samples": [53.0]
+        },
+        "param_1": {
+            "default": 1.3,
+            "samples": [1.3]
+        },
+        "param_2": {
+            "default": 2.0,
+            "samples": [2.0]
+        }
+    },
+    "1238": {
+        "name": "DuckToy",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 131.0,
+            "samples": [131.0]
+        },
+        "param_1": {
+            "default": 1.9,
+            "samples": [1.9]
+        },
+        "param_2": {
+            "default": 3.0,
+            "samples": [3.0]
+        }
+    },
+    "1239": {
+        "name": "MorayBite",
+        "usages": ["Tour Piranha Plant Cove (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1240": {
+        "name": "AnkouMobor",
+        "usages": ["Tour Piranha Plant Cove (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1241": {
+        "name": "TekutekuPackun",
+        "aliases": ["Paul"],
+        "usages": ["GBA Riverside Park (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 2.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_2": {
+            "default": 2.0,
+            "samples": [2.0, 6.0]
+        }
+    },
+    "1242": {
+        "name": "BushBoardBl",
+        "usages": ["GBA Boo Lake (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "1243": {
+        "name": "PackunFlowerNoDokan",
+        "usages": ["Tour Amsterdam Drift (3)", "Tour Madrid Drive (3)", "Tour Piranha Plant Cove (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1244": {
+        "name": "SnowBoardHeyhoWiidsGlide",
+        "usages": ["Wii DK Summit (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 10.0,
+            "samples": [10.0, 500.0]
+        },
+        "param_1": {
+            "default": 10.0,
+            "samples": [10.0]
+        },
+        "param_2": {
+            "default": 5.0,
+            "samples": [5.0]
+        },
+        "param_4": {
+            "default": 2500.0,
+            "samples": [2500.0, 3000.0]
+        }
+    },
+    "1245": {
+        "name": "CrabNoEffect",
+        "usages": ["Tour Bangkok Rush (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1246": {
+        "name": "PackunFlowerMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1247": {
+        "name": "PochiMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1248": {
+        "name": "HanachanSleep",
+        "usages": ["DS Mario Circuit (1)", "Tour Madrid Drive (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "1249": {
+        "name": "ItemBoxDc",
+        "usages": ["GCN Daisy Crusier (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 7.5,
+            "samples": [7.0, 7.2, 7.5]
+        },
+        "param_2": {
+            "default": 0.5,
+            "samples": [0.0, 0.2, 0.5]
+        }
+    },
+    "1250": {
+        "name": "WanwanMobr",
+        "usages": ["Tour Rome Avanti (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_7": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1251": {
+        "name": "DashMhApproachCol",
+        "usages": ["Tour Madrid Drive (1)", "Wii Moonview Highway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "1252": {
+        "name": "DossunWater",
+        "usages": ["Tour Piranha Plant Cove (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 60.0,
+            "samples": [60.0]
+        },
+        "param_1": {
+            "default": 120.0,
+            "samples": [120.0]
+        }
+    },
+    "1253": {
+        "name": "FireBallSfcbc",
+        "usages": ["SNES Bowser Castle 3 (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 260.0,
+            "samples": [100.0, 260.0, 400.0]
+        },
+        "param_1": {
+            "default": 260.0,
+            "samples": [100.0, 260.0, 300.0, 400.0, 600.0]
+        },
+        "param_2": {
+            "default": 250.0,
+            "samples": [250.0, 290.0]
+        }
+    },
+    "1254": {
+        "name": "DossunSfcbc",
+        "usages": ["SNES Bowser Castle 3 (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 120.0,
+            "samples": [60.0, 90.0, 120.0, 230.0]
+        },
+        "param_1": {
+            "default": 60.0,
+            "samples": [60.0, 90.0, 120.0]
+        },
+        "param_2": {
+            "default": 120.0,
+            "samples": [60.0, 90.0, 120.0]
+        },
+        "param_3": {
+            "default": 90.0,
+            "samples": [90.0, 180.0]
+        }
+    },
+    "1255": {
+        "name": "CoinNoShadow",
+        "usages": ["GCN DK Mountain (17)", "SNES Bowser Castle 3 (2)", "Tour Madrid Drive (3)", "Wii Rainbow Road (34)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1256": {
+        "name": "MorayMoveMobor",
+        "usages": ["Tour Piranha Plant Cove (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1257": {
+        "name": "Penguin3dsRp",
+        "usages": ["3DS Rosalina's Ice World (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "1258": {
+        "name": "CmnSitToadMobm",
+        "usages": ["Tour Madrid Drive (41)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "1259": {
+        "name": "CmnSitYoshiMobm",
+        "usages": ["Tour Madrid Drive (32)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2102": {
+        "name": "FountainMobs",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "2103": {
+        "name": "FountainIllumination",
+        "usages": ["Tour Singapore Speedway (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_7": {
+            "default": 2.0,
+            "samples": [1.0, 2.0, 3.0]
+        }
+    },
+    "2104": {
+        "name": "WsFireringBeforeSync",
+        "usages": ["GCN Waluigi Stadium (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "2105": {
+        "name": "WaterFallRp",
+        "usages": ["GBA Riverside Park (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "2106": {
+        "name": "DropletsMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "2107": {
+        "name": "StreetLightMobv",
+        "usages": ["Tour Vancouver Velocity (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "2108": {
+        "name": "TorchMobr1",
+        "usages": ["Tour Rome Avanti (19)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2109": {
+        "name": "TorchMobr2",
+        "usages": ["Tour Rome Avanti (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2110": {
+        "name": "TorchMobr3",
+        "usages": ["Tour Rome Avanti (11)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2111": {
+        "name": "TorchMobor1",
+        "usages": ["Tour Piranha Plant Cove (18)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2112": {
+        "name": "TorchMobor2",
+        "usages": ["Tour Piranha Plant Cove (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2113": {
+        "name": "TorchMobor3",
+        "usages": ["Tour Piranha Plant Cove (18)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2114": {
+        "name": "SeaLightMoboc",
+        "usages": ["Tour Piranha Plant Cove (8)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2115": {
+        "name": "VolFlameSfcbc",
+        "usages": ["SNES Bowser Castle 3 (15)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 120.0,
+            "samples": [30.0, 50.0, 90.0, 120.0, 160.0, 190.0, 500.0]
+        },
+        "param_1": {
+            "default": 250.0,
+            "samples": [250.0, 400.0, 600.0]
+        },
+        "param_2": {
+            "default": 350.0,
+            "samples": [190.0, 300.0, 350.0, 400.0, 500.0, 600.0, 700.0, 800.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "2116": {
+        "name": "TorchSfcbc1",
+        "usages": ["SNES Bowser Castle 3 (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2117": {
+        "name": "TorchSfcbc2",
+        "usages": ["SNES Bowser Castle 3 (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "2118": {
+        "name": "TorchSfcbc3",
+        "usages": ["SNES Bowser Castle 3 (36)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "3030": {
+        "name": "TrainN64",
+        "usages": ["N64 Kalmari Desert (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "3031": {
+        "name": "IronBall",
+        "usages": ["DS Waluigi Pinball (8)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 0.0,
+            "samples": [-28.0, -16.0, -6.1, -3.0, -2.75, 0.0, 0.1]
+        },
+        "param_1": {
+            "default": -1.0,
+            "samples": [-1.0, 0.0, 27.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 10.0, 20.0]
+        }
+    },
+    "3032": {
+        "name": "BoundPinball",
+        "usages": ["DS Waluigi Pinball (11)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "3033": {
+        "name": "CarWiicm",
+        "usages": ["Wii Coconut Mall (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 4.0]
+        },
+        "param_1": {
+            "default": 308.0,
+            "samples": [308.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_3": {
+            "default": 60.0,
+            "samples": [60.0]
+        }
+    },
+    "3034": {
+        "name": "TkJumboJet01",
+        "usages": ["Tour Tokyo Blur (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "3036": {
+        "name": "TrainMobs",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 21.0,
+            "samples": [21.0]
+        },
+        "param_1": {
+            "default": 13.0,
+            "samples": [13.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_3": {
+            "default": 2.0,
+            "samples": [2.0]
+        }
+    },
+    "3037": {
+        "name": "RockChoco",
+        "usages": ["N64 Choco Mountain (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 180.0]
+        },
+        "param_1": {
+            "default": 360.0,
+            "samples": [360.0]
+        }
+    },
+    "3038": {
+        "name": "TrainMobhc",
+        "usages": ["Tour Merry Mountain (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 8.8, 36.0, 48.0, 61.0, 73.0, 10000.0]
+        },
+        "param_1": {
+            "default": 52.0,
+            "samples": [52.0, 10000.0]
+        },
+        "param_2": {
+            "default": 30.0,
+            "samples": [0.0, 2.0, 30.0, 100.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 5.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 8.3, 34.0, 46.0, 59.0, 71.0, 10000.0]
+        },
+        "param_5": {
+            "default": 0.0,
+            "samples": [0.0, 8.0, 32.0, 44.0, 57.0, 69.0, 10000.0]
+        },
+        "param_6": {
+            "default": 0.0,
+            "samples": [0.0, 6.5, 25.0, 37.0, 50.0, 62.0, 10000.0]
+        }
+    },
+    "3039": {
+        "name": "WanwanRolling",
+        "usages": ["3DS Rainbow Road (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "3040": {
+        "name": "RopewayMobhc",
+        "usages": ["Tour Merry Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "3041": {
+        "name": "TramMoba",
+        "usages": ["Tour Amsterdam Drift (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 4.0,
+            "samples": [4.0]
+        }
+    },
+    "3042": {
+        "name": "AirShipMobsi",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "3043": {
+        "name": "TableGcdc",
+        "usages": ["GCN Daisy Crusier (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 7.1,
+            "samples": [7.1, 7.4, 7.7, 8.2]
+        },
+        "param_2": {
+            "default": 0.1,
+            "samples": [0.1, 0.4, 0.7, 1.2]
+        }
+    },
+    "3044": {
+        "name": "StopBus",
+        "usages": ["Tour New York Minute (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 3.0,
+            "samples": [3.0]
+        }
+    },
+    "3045": {
+        "name": "RockRm",
+        "usages": ["3DS Rock Rock Mountain (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 250.0]
+        },
+        "param_1": {
+            "default": 500.0,
+            "samples": [500.0]
+        }
+    },
+    "3046": {
+        "name": "CarWiicmMove",
+        "usages": ["Wii Coconut Mall (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 150.0]
+        }
+    },
+    "3047": {
+        "name": "SoccerBall",
+        "usages": ["Tour Madrid Drive (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 3.0, 5.0]
+        }
+    },
+    "3048": {
+        "name": "WanwanBounce",
+        "usages": ["DS Peach Gardens (7)", "Tour London Loop (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "3049": {
+        "name": "CarBomb",
+        "usages": ["Wii Moonview Highway (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "3050": {
+        "name": "TrainMoba",
+        "usages": ["Tour Amsterdam Drift (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 4.0,
+            "samples": [4.0]
+        }
+    },
+    "3051": {
+        "name": "RockMobat",
+        "usages": ["Tour Athens Dash (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 250.0]
+        },
+        "param_1": {
+            "default": 500.0,
+            "samples": [500.0]
+        }
+    },
+    "3052": {
+        "name": "RockDK",
+        "usages": ["GCN DK Mountain (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_1": {
+            "default": 500.0,
+            "samples": [500.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_4": {
+            "default": 5.0,
+            "samples": [0.0, 5.0]
+        }
+    },
+    "4121": {
+        "name": "DrawBridge",
+        "usages": ["Tour London Loop (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_1": {
+            "default": 20.0,
+            "samples": [20.0]
+        },
+        "param_2": {
+            "default": 12.5,
+            "samples": [12.5]
+        },
+        "param_3": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_4": {
+            "default": 8.0,
+            "samples": [8.0]
+        },
+        "param_6": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_7": {
+            "default": 8.0,
+            "samples": [8.0]
+        }
+    },
+    "4122": {
+        "name": "RoadMovingGcdm",
+        "usages": ["GCN DK Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "4123": {
+        "name": "FerryGmobs",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "4124": {
+        "name": "FerryMoba",
+        "usages": ["Tour Amsterdam Drift (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4125": {
+        "name": "CeilingNeedle",
+        "usages": ["Tour Ninja Hideaway (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 240.0,
+            "samples": [240.0]
+        }
+    },
+    "4126": {
+        "name": "BeltConveyor",
+        "usages": ["Tour Madrid Drive (1)", "Wii Coconut Mall (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 40.0,
+            "samples": [40.0, 1200.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 2.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 40.0, 41.0]
+        }
+    },
+    "4127": {
+        "name": "BeltConveyorMobsi1",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 2.0,
+            "samples": [2.0]
+        }
+    },
+    "4128": {
+        "name": "BeltConveyorMobsi2",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 2.0,
+            "samples": [2.0]
+        }
+    },
+    "4129": {
+        "name": "BoatHouse",
+        "usages": ["Tour Amsterdam Drift (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4130": {
+        "name": "BoatMobbkA",
+        "usages": ["Tour Bangkok Rush (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.8, 2.0, 2.2, 2.3]
+        }
+    },
+    "4131": {
+        "name": "BoatMobbkB",
+        "usages": ["Tour Bangkok Rush (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4132": {
+        "name": "BoatMobbkBOar",
+        "usages": ["Tour Bangkok Rush (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.4,
+            "samples": [0.4]
+        }
+    },
+    "4133": {
+        "name": "BoatMobbkC",
+        "usages": ["Tour Bangkok Rush (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.2,
+            "samples": [1.2, 2.6]
+        }
+    },
+    "4134": {
+        "name": "BoatMobbkD",
+        "usages": ["Tour Bangkok Rush (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.6,
+            "samples": [1.6]
+        }
+    },
+    "4135": {
+        "name": "BoatWood",
+        "usages": ["Tour Amsterdam Drift (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4137": {
+        "name": "GlideBoard",
+        "usages": ["3DS Toad Circuit (1)", "Tour Berlin Byways (1)", "Tour Merry Mountain (1)", "Tour New York Minute (1)", "Tour Rome Avanti (1)", "_Other (0)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 4200.0,
+            "samples": [10.0, 300.0, 2300.0, 4200.0]
+        },
+        "param_1": {
+            "default": 36000.0,
+            "samples": [36000.0, 40000.0, 48000.0]
+        },
+        "param_2": {
+            "default": 300.0,
+            "samples": [300.0]
+        }
+    },
+    "4145": {
+        "name": "JumpFloor",
+        "usages": ["Tour Amsterdam Drift (2)", "Tour New York Minute (1)", "Tour Ninja Hideaway (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "4148": {
+        "name": "PipeRotating3dsrr",
+        "usages": ["3DS Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "4149": {
+        "name": "RRoadMoving3dsrr1",
+        "usages": ["3DS Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "4150": {
+        "name": "RRoadMoving3dsrr2",
+        "usages": ["3DS Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "4151": {
+        "name": "TrampolineKinokoRainbow",
+        "usages": ["3DS Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "4152": {
+        "name": "GlideStand",
+        "usages": ["DS Shroom Ridge (1)", "Tour Paris Promenade (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "4153": {
+        "name": "WindMillMoba",
+        "usages": ["Tour Amsterdam Drift (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4156": {
+        "name": "GateBarWiids",
+        "usages": ["Wii DK Summit (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4157": {
+        "name": "GlideCannonMobsi",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4158": {
+        "name": "GlideCannonMobsiBase",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4159": {
+        "name": "RoadAppearMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "4160": {
+        "name": "PillarMobat",
+        "usages": ["Tour Athens Dash (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 58.0,
+            "samples": [8.0, 58.0]
+        },
+        "param_1": {
+            "default": 3.0,
+            "samples": [3.0]
+        }
+    },
+    "4161": {
+        "name": "RRoadMovingDash1",
+        "usages": ["Wii Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "4162": {
+        "name": "PillarMobor",
+        "usages": ["Tour Piranha Plant Cove (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 1.5,
+            "samples": [1.5, 1.8, 80.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        }
+    },
+    "4163": {
+        "name": "RoadSponge1",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "4164": {
+        "name": "RoadSponge2",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "4165": {
+        "name": "PillarIce",
+        "usages": ["3DS Rosalina's Ice World (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "4166": {
+        "name": "RoadIceMelt",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 46.0,
+            "samples": [46.0]
+        }
+    },
+    "4167": {
+        "name": "FallenLeafMh",
+        "usages": ["Wii Maple Treeway (21)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "5417": {
+        "name": "Bamboo",
+        "usages": ["Tour Ninja Hideaway (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5420": {
+        "name": "TollGateBar",
+        "usages": ["Tour Tokyo Blur (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5421": {
+        "name": "NmWaterWheel",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5422": {
+        "name": "NmGearA",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5423": {
+        "name": "NmGearB",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5424": {
+        "name": "NmGearC",
+        "usages": ["Tour Ninja Hideaway (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5425": {
+        "name": "NmGearD",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5426": {
+        "name": "NmGearE",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5427": {
+        "name": "NmGearA2",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5428": {
+        "name": "NmGearD2",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5429": {
+        "name": "NmGearE2",
+        "usages": ["Tour Ninja Hideaway (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "5430": {
+        "name": "FlagSquareTC1",
+        "usages": ["Tour Amsterdam Drift (1)", "Tour Los Angeles Laps (8)", "Tour New York Minute (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5431": {
+        "name": "FlagSquareTC2",
+        "usages": ["Tour New York Minute (5)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5432": {
+        "name": "FlagSquareTC3",
+        "usages": ["Tour New York Minute (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5433": {
+        "name": "FlagSquareTC4",
+        "usages": ["Tour New York Minute (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5434": {
+        "name": "FlagNoboriTC1",
+        "usages": ["Tour Sydney Sprint (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5435": {
+        "name": "FlagNoboriTC2",
+        "usages": ["Tour Sydney Sprint (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5436": {
+        "name": "FlagSquareTC5",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5437": {
+        "name": "FlagSquareTC6",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5438": {
+        "name": "FlagSquareTC7",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5445": {
+        "name": "WindMillBackgroundMoba",
+        "usages": ["Tour Amsterdam Drift (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "5446": {
+        "name": "RopewayWiids",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "5450": {
+        "name": "CurveFloorKd",
+        "usages": ["N64 Kalmari Desert (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "5451": {
+        "name": "FlagTapestryTC1",
+        "usages": ["Tour Berlin Byways (35)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "5452": {
+        "name": "FlagTapestryTC2",
+        "usages": ["Tour Berlin Byways (35)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "5454": {
+        "name": "TollGateBarShort",
+        "usages": ["Wii Moonview Highway (16)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "5455": {
+        "name": "FanTunnel",
+        "usages": ["Wii Moonview Highway (16)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "5456": {
+        "name": "PlanetA",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5457": {
+        "name": "PlanetB",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5458": {
+        "name": "PlanetC",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5459": {
+        "name": "FlagNoboriMoba1",
+        "usages": ["Tour Amsterdam Drift (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "5460": {
+        "name": "FlagNoboriMoba2",
+        "usages": ["Tour Amsterdam Drift (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "5461": {
+        "name": "BarrelCannonWiids",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "5462": {
+        "name": "FlagNoboriMobsi",
+        "usages": ["Tour Singapore Speedway (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "5463": {
+        "name": "StarGateWiirr",
+        "usages": ["Wii Rainbow Road (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5464": {
+        "name": "WarpTubeRing",
+        "usages": ["Wii Rainbow Road (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5466": {
+        "name": "YachtGMobv",
+        "usages": ["Tour Vancouver Velocity (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 250.0,
+            "samples": [250.0]
+        },
+        "param_1": {
+            "default": 5.0,
+            "samples": [5.0]
+        },
+        "param_2": {
+            "default": 50.0,
+            "samples": [50.0]
+        },
+        "param_3": {
+            "default": 180.0,
+            "samples": [180.0]
+        },
+        "param_4": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_5": {
+            "default": 80.0,
+            "samples": [80.0]
+        }
+    },
+    "5467": {
+        "name": "YachtPMobv",
+        "usages": ["Tour Vancouver Velocity (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 252.0,
+            "samples": [252.0]
+        },
+        "param_1": {
+            "default": 5.5,
+            "samples": [5.5]
+        },
+        "param_2": {
+            "default": 10.0,
+            "samples": [10.0]
+        },
+        "param_3": {
+            "default": 200.0,
+            "samples": [200.0]
+        },
+        "param_4": {
+            "default": 2.8,
+            "samples": [2.8]
+        }
+    },
+    "5468": {
+        "name": "YachtRMobv",
+        "usages": ["Tour Vancouver Velocity (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 248.0,
+            "samples": [248.0]
+        },
+        "param_1": {
+            "default": 4.5,
+            "samples": [4.5]
+        },
+        "param_3": {
+            "default": 190.0,
+            "samples": [190.0]
+        },
+        "param_4": {
+            "default": 2.9,
+            "samples": [2.9]
+        }
+    },
+    "5469": {
+        "name": "FlagTapestryMobat",
+        "usages": ["Tour Athens Dash (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "5470": {
+        "name": "FlagMobat",
+        "usages": ["Tour Athens Dash (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "5471": {
+        "name": "AccelRingMobla",
+        "usages": ["Tour Los Angeles Laps (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "5472": {
+        "name": "BoatMobor",
+        "usages": ["Tour Piranha Plant Cove (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5473": {
+        "name": "AccelRingAirWiirr",
+        "usages": ["Wii Rainbow Road (12)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "5474": {
+        "name": "BarrelCannonGcdm",
+        "usages": ["GCN DK Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7060": {
+        "name": "VRCnsw15",
+        "usages": ["Tour Tokyo Blur (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7061": {
+        "name": "VRCnsw12",
+        "usages": ["3DS Toad Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7062": {
+        "name": "VRCnsw13",
+        "usages": ["N64 Choco Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7063": {
+        "name": "VRCnsw14",
+        "usages": ["Wii Coconut Mall (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7064": {
+        "name": "VRCnsw17",
+        "usages": ["GBA Sky Garden (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7065": {
+        "name": "VRCnsw18",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7066": {
+        "name": "VRCnsw11",
+        "usages": ["Tour Paris Promenade (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7067": {
+        "name": "VRCnsw16",
+        "usages": ["DS Shroom Ridge (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "7068": {
+        "name": "VRCnsw28",
+        "usages": ["Tour Sky-High Sundae (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7069": {
+        "name": "VRCnsw23",
+        "usages": ["N64 Kalmari Desert (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7070": {
+        "name": "VRCnsw22",
+        "usages": ["SNES Mario Circuit 3 (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7071": {
+        "name": "VRCnsw25",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7072": {
+        "name": "VRCnsw26",
+        "usages": ["GBA Snow Land (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7073": {
+        "name": "VRCnsw24",
+        "usages": ["DS Waluigi Pinball (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7074": {
+        "name": "VRCnsw27",
+        "usages": ["Wii Mushroom Gorge (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7075": {
+        "name": "VRCnsw21",
+        "usages": ["Tour New York Minute (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "7076": {
+        "name": "VRCnsw31",
+        "usages": ["Tour London Loop (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7077": {
+        "name": "VRCnsw32",
+        "usages": ["DS Peach Gardens (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7078": {
+        "name": "VRCnsw33",
+        "usages": ["GBA Boo Lake (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7079": {
+        "name": "VRCnsw34",
+        "usages": ["3DS Rock Rock Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7080": {
+        "name": "VRCnsw35",
+        "usages": ["Tour Berlin Byways (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7081": {
+        "name": "VRCnsw36",
+        "usages": ["GCN Waluigi Stadium (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7082": {
+        "name": "VRCnsw37",
+        "usages": ["Tour Merry Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7083": {
+        "name": "VRCnsw38",
+        "usages": ["3DS Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7084": {
+        "name": "VRCnsw48",
+        "usages": ["Tour Los Angeles Laps (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7085": {
+        "name": "VRCnsw41",
+        "usages": ["Tour Amsterdam Drift (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7086": {
+        "name": "VRCnsw42",
+        "usages": ["Wii DK Summit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7087": {
+        "name": "VRCnsw43",
+        "usages": ["DS Mario Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7088": {
+        "name": "VRCnsw44",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7089": {
+        "name": "VRCnsw45",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7090": {
+        "name": "VRCnsw46",
+        "usages": ["GCN Daisy Crusier (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7091": {
+        "name": "VRCnsw47",
+        "usages": ["GBA Riverside Park (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7092": {
+        "name": "VRCnsw51",
+        "usages": ["Tour Madrid Drive (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7093": {
+        "name": "VRCnsw52",
+        "usages": ["Wii Koopa Cape (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7094": {
+        "name": "VRCnsw53",
+        "usages": ["GBA Sunset Wilds (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7095": {
+        "name": "VRCnsw54",
+        "usages": ["Tour Rome Avanti (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7096": {
+        "name": "VRCnsw55",
+        "usages": ["Tour Bangkok Rush (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "7097": {
+        "name": "VRCnsw56",
+        "usages": ["GCN DK Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7098": {
+        "name": "VRCnsw57",
+        "usages": ["SNES Bowser Castle 3 (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7099": {
+        "name": "VRCnsw58",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7100": {
+        "name": "VRCnsw61",
+        "usages": ["Tour Vancouver Velocity (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7101": {
+        "name": "VRCnsw62",
+        "usages": ["Wii Maple Treeway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "7102": {
+        "name": "VRCnsw63",
+        "usages": ["Wii Moonview Highway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7103": {
+        "name": "VRCnsw64",
+        "usages": ["Tour Piranha Plant Cove (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7104": {
+        "name": "VRCnsw65",
+        "usages": ["Tour Athens Dash (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "7105": {
+        "name": "VRCnsw66",
+        "usages": ["Wii Daisy Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7106": {
+        "name": "VRCnsw67",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "7107": {
+        "name": "VRCnsw68",
+        "usages": ["Wii Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8016": {
+        "name": "ColSpinDash",
+        "usages": ["Tour Sky-High Sundae (61)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8039": {
+        "name": "Flipper",
+        "usages": ["DS Waluigi Pinball (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8041": {
+        "name": "RouteChangeArrow",
+        "usages": ["Tour London Loop (18)", "Tour Madrid Drive (17)", "Tour New York Minute (15)", "Tour Piranha Plant Cove (15)", "Tour Vancouver Velocity (16)", "_Other (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 500.0]
+        },
+        "param_5": {
+            "default": 0.0,
+            "samples": [0.0, 3000.0]
+        }
+    },
+    "8042": {
+        "name": "CrossingN64",
+        "usages": ["N64 Kalmari Desert (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8043": {
+        "name": "Pumpjack",
+        "usages": ["Tour Los Angeles Laps (9)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 2.0, 2.5]
+        },
+        "param_1": {
+            "default": 5.0,
+            "samples": [4.0, 5.0]
+        }
+    },
+    "8044": {
+        "name": "CarTaxi",
+        "usages": ["Tour New York Minute (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8045": {
+        "name": "WaterColumnManhole",
+        "usages": ["Tour New York Minute (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8046": {
+        "name": "KakiwariPackunFlower",
+        "usages": ["Tour Athens Dash (2)", "Tour Ninja Hideaway (2)", "Tour Paris Promenade (4)", "Wii Daisy Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8047": {
+        "name": "StartGateMobt",
+        "usages": ["Tour Tokyo Blur (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8050": {
+        "name": "FenceSilverArrow",
+        "usages": ["N64 Kalmari Desert (2)", "Tour Paris Promenade (2)", "Wii Coconut Mall (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8051": {
+        "name": "FenceSilver",
+        "usages": ["Tour Bangkok Rush (1)", "Wii Coconut Mall (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8055": {
+        "name": "ArrowBoardWood",
+        "usages": ["N64 Choco Mountain (1)", "Tour Bangkok Rush (1)", "Tour New York Minute (1)", "Tour Rome Avanti (1)", "Wii Mushroom Gorge (5)", "_Other (0)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8060": {
+        "name": "ArrowMetal",
+        "usages": ["DS Peach Gardens (6)", "GBA Snow Land (3)", "Tour Bangkok Rush (7)", "Tour Berlin Byways (5)", "Tour Paris Promenade (3)", "_Other (8)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8061": {
+        "name": "TrampolineKinokoRed",
+        "usages": ["GBA Sky Garden (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8062": {
+        "name": "TrampolineLeafGreen",
+        "usages": ["GBA Sky Garden (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8063": {
+        "name": "AirCurrent",
+        "usages": ["Tour Ninja Hideaway (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 22.0,
+            "samples": [22.0, 35.0, 60.0, 720.0]
+        },
+        "param_1": {
+            "default": 22.0,
+            "samples": [22.0, 35.0, 60.0, 720.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 6.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 9.0]
+        }
+    },
+    "8064": {
+        "name": "ArrowBoardMobnm",
+        "usages": ["Tour Ninja Hideaway (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8065": {
+        "name": "PropellerRingMobnm",
+        "usages": ["Tour Ninja Hideaway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8066": {
+        "name": "StartGateMobnm",
+        "usages": ["Tour Ninja Hideaway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8067": {
+        "name": "PropellerRing",
+        "usages": ["Tour Singapore Speedway (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 4.0,
+            "samples": [4.0]
+        },
+        "param_1": {
+            "default": 10.0,
+            "samples": [10.0]
+        }
+    },
+    "8068": {
+        "name": "KinopioBalloonYellow",
+        "usages": ["3DS Toad Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8069": {
+        "name": "KinopioBalloonRed",
+        "usages": ["3DS Toad Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8070": {
+        "name": "KinopioBalloonBlue",
+        "usages": ["3DS Toad Circuit (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8073": {
+        "name": "TrampolineKinokoBlue",
+        "usages": ["Wii Mushroom Gorge (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8074": {
+        "name": "TrampolineKinokoGreen",
+        "usages": ["Wii Mushroom Gorge (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 10.0,
+            "samples": [10.0]
+        }
+    },
+    "8076": {
+        "name": "Target",
+        "usages": ["Tour Merry Mountain (12)", "Tour Sydney Sprint (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 110.0, 120.0, 130.0, 141.0, 211.0, 221.0, 231.0, 240.0, 310.0, 321.0, 331.0, 340.0]
+        }
+    },
+    "8077": {
+        "name": "WalAnime",
+        "usages": ["DS Waluigi Pinball (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8078": {
+        "name": "SeaPlane",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8079": {
+        "name": "Carousel",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8080": {
+        "name": "PirateShip",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8081": {
+        "name": "IcecreamHelicopter",
+        "usages": ["Tour Sky-High Sundae (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8082": {
+        "name": "CeilingFan",
+        "usages": ["Tour Sky-High Sundae (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8083": {
+        "name": "NmTorch",
+        "usages": ["Tour Ninja Hideaway (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8084": {
+        "name": "FountainMobp",
+        "usages": ["Tour Paris Promenade (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8085": {
+        "name": "TreeHit05Col",
+        "usages": ["Tour Ninja Hideaway (7)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8086": {
+        "name": "Fountaincm",
+        "usages": ["Wii Coconut Mall (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8087": {
+        "name": "LightBeam",
+        "usages": ["DS Waluigi Pinball (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 90.0,
+            "samples": [90.0]
+        },
+        "param_1": {
+            "default": 600.0,
+            "samples": [600.0]
+        },
+        "param_2": {
+            "default": 150.0,
+            "samples": [60.0, 150.0, 240.0, 300.0, 390.0, 480.0]
+        }
+    },
+    "8088": {
+        "name": "KanransyaMobs",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8089": {
+        "name": "SlotRoll",
+        "usages": ["DS Waluigi Pinball (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8090": {
+        "name": "MobpGlideBoard",
+        "usages": ["Tour Paris Promenade (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8091": {
+        "name": "MobpGlideJump",
+        "usages": ["DS Peach Gardens (1)", "Tour Paris Promenade (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8092": {
+        "name": "TreeHit06Col",
+        "usages": ["Tour Ninja Hideaway (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8093": {
+        "name": "StartGate3dsrrm",
+        "usages": ["3DS Rock Rock Mountain (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8095": {
+        "name": "WallPackun",
+        "usages": ["GCN Waluigi Stadium (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "8096": {
+        "name": "Asteroid",
+        "usages": ["3DS Rainbow Road (8)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8102": {
+        "name": "MobpDash",
+        "usages": ["Tour Berlin Byways (4)", "Tour Paris Promenade (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_1"
+    },
+    "8103": {
+        "name": "AirCurrentKr",
+        "usages": ["DS Shroom Ridge (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_1",
+        "param_0": {
+            "default": 50.0,
+            "samples": [50.0]
+        },
+        "param_1": {
+            "default": 50.0,
+            "samples": [50.0]
+        },
+        "param_2": {
+            "default": 200.0,
+            "samples": [200.0]
+        },
+        "param_3": {
+            "default": 100.0,
+            "samples": [100.0]
+        }
+    },
+    "8106": {
+        "name": "AccelRingMobsi",
+        "usages": ["Tour Singapore Speedway (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "8107": {
+        "name": "Float",
+        "usages": ["Tour Singapore Speedway (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8109": {
+        "name": "TrampolineKinokoMg",
+        "usages": ["Wii Mushroom Gorge (14)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 6.25,
+            "samples": [0.0, 5.25, 6.25, 6.5, 6.75]
+        },
+        "param_1": {
+            "default": 6.25,
+            "samples": [0.0, 5.25, 6.25, 6.5, 6.75]
+        },
+        "param_2": {
+            "default": 5.0,
+            "samples": [0.0, 2.5, 5.0, 6.25]
+        },
+        "param_3": {
+            "default": 6.25,
+            "samples": [0.0, 5.25, 6.25, 6.5, 6.75]
+        },
+        "param_4": {
+            "default": 8.0,
+            "samples": [0.0, 5.0, 6.0, 8.0, 12.0, 12.5, 13.0]
+        },
+        "param_5": {
+            "default": 5.0,
+            "samples": [0.0, 3.0, 5.0, 5.25, 6.25]
+        },
+        "param_6": {
+            "default": 5.0,
+            "samples": [0.0, 3.0, 5.0, 6.25]
+        },
+        "param_7": {
+            "default": 5.0,
+            "samples": [0.0, 2.5, 4.0, 5.0, 6.25]
+        }
+    },
+    "8110": {
+        "name": "ColJugemRecover",
+        "usages": ["Tour Athens Dash (29)", "Tour Bangkok Rush (24)", "Tour London Loop (13)", "Tour Rome Avanti (17)", "Tour Singapore Speedway (21)", "_Other (9)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "8111": {
+        "name": "CarBusMobl",
+        "usages": ["Tour London Loop (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8112": {
+        "name": "MobsGlideBoard",
+        "usages": ["Tour Sydney Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8113": {
+        "name": "TreeSnowLand",
+        "usages": ["GBA Snow Land (14)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8114": {
+        "name": "ColCapsule",
+        "usages": ["N64 Kalmari Desert (4)", "Wii Mushroom Gorge (43)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8115": {
+        "name": "TrampolineKinokoRed2",
+        "usages": ["Wii Mushroom Gorge (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_1": {
+            "default": 6.0,
+            "samples": [6.0]
+        },
+        "param_2": {
+            "default": 6.0,
+            "samples": [6.0]
+        },
+        "param_4": {
+            "default": 13.0,
+            "samples": [13.0, 15.0]
+        },
+        "param_7": {
+            "default": 4.0,
+            "samples": [4.0, 6.0]
+        }
+    },
+    "8116": {
+        "name": "HotSpring",
+        "usages": ["Tour Yoshi's Island (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 4.0]
+        }
+    },
+    "8119": {
+        "name": "GateKoura",
+        "usages": ["Wii Koopa Cape (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8120": {
+        "name": "StartGateKd",
+        "usages": ["N64 Kalmari Desert (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_2"
+    },
+    "8121": {
+        "name": "RouteChangeArrowGreen",
+        "usages": ["N64 Kalmari Desert (5)", "Tour Bangkok Rush (10)"],
+        "versionU": -1,
+        "versionDX": "BCP_2",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 100.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.3]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 500.0]
+        },
+        "param_5": {
+            "default": 0.0,
+            "samples": [0.0, 2625.0]
+        }
+    },
+    "8122": {
+        "name": "KanransyaMobl",
+        "usages": ["Tour London Loop (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8123": {
+        "name": "WsCheerCol",
+        "usages": ["GCN Waluigi Stadium (10)", "Wii DK Summit (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8124": {
+        "name": "AirCurrentRm",
+        "usages": ["3DS Rock Rock Mountain (9)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 20.0,
+            "samples": [20.0, 25.0, 30.0, 40.0, 45.0, 50.0]
+        },
+        "param_1": {
+            "default": 25.0,
+            "samples": [10.0, 15.0, 25.0]
+        },
+        "param_4": {
+            "default": 100.0,
+            "samples": [0.0, 80.0, 100.0]
+        },
+        "param_5": {
+            "default": 20.0,
+            "samples": [0.0, 20.0]
+        }
+    },
+    "8125": {
+        "name": "RouteChangeArrowPath",
+        "usages": ["DS Peach Gardens (3)", "Tour Amsterdam Drift (7)", "Tour London Loop (3)", "Tour Madrid Drive (3)", "Tour Singapore Speedway (4)", "_Other (4)"],
+        "versionU": -1,
+        "versionDX": "BCP_3",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 1.2, 1.3, 1.4, 2.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 1.1, 1.2, 1.4]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 1.1, 1.2, 2.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 1.2, 1.4]
+        }
+    },
+    "8126": {
+        "name": "TreeHitCol",
+        "usages": ["3DS Rock Rock Mountain (39)", "Tour Bangkok Rush (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8127": {
+        "name": "FlowerRingMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8128": {
+        "name": "SwitchHatena",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8129": {
+        "name": "StartGateMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8130": {
+        "name": "WindMillMobyi",
+        "usages": ["Tour Yoshi's Island (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8131": {
+        "name": "FuzzyLine",
+        "usages": ["Tour Rome Avanti (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8132": {
+        "name": "BathBomb",
+        "usages": ["Tour Squeaky Clean Sprint (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8133": {
+        "name": "BathBombCurrent",
+        "usages": ["Tour Squeaky Clean Sprint (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 60.0,
+            "samples": [60.0]
+        },
+        "param_1": {
+            "default": 5.0,
+            "samples": [5.0]
+        }
+    },
+    "8134": {
+        "name": "HulaHoop",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 937.0,
+            "samples": [937.0]
+        },
+        "param_1": {
+            "default": 3.7,
+            "samples": [3.7]
+        },
+        "param_2": {
+            "default": 1.5,
+            "samples": [1.5]
+        }
+    },
+    "8135": {
+        "name": "BeachBall",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 29.0,
+            "samples": [29.0]
+        },
+        "param_1": {
+            "default": 1.1,
+            "samples": [1.1]
+        },
+        "param_2": {
+            "default": 5.0,
+            "samples": [5.0]
+        }
+    },
+    "8136": {
+        "name": "FanMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8140": {
+        "name": "TreeHit02Col",
+        "usages": ["DS Peach Gardens (38)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8141": {
+        "name": "FireBall",
+        "usages": ["DS Mario Circuit (8)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8142": {
+        "name": "Wanwan2Mobyi",
+        "usages": ["Tour Yoshi's Island (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8143": {
+        "name": "AirCurrentNoEffect",
+        "usages": ["Wii Koopa Cape (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 10.0,
+            "samples": [10.0, 25.0]
+        },
+        "param_1": {
+            "default": 10.0,
+            "samples": [10.0, 25.0]
+        },
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "8144": {
+        "name": "TreeHit03Col",
+        "usages": ["Tour Athens Dash (9)", "Tour London Loop (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8145": {
+        "name": "TreeHit04Col",
+        "usages": ["Wii Maple Treeway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_3"
+    },
+    "8146": {
+        "name": "KanransyaMobla",
+        "usages": ["Tour Los Angeles Laps (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8147": {
+        "name": "KanransyaMobb",
+        "usages": ["Tour Bangkok Rush (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8148": {
+        "name": "KanransyaMobsi",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8150": {
+        "name": "StartGateGcdc",
+        "usages": ["GCN Daisy Crusier (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8151": {
+        "name": "FlagRopeGcdc",
+        "usages": ["GCN Daisy Crusier (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8152": {
+        "name": "MobsiGlideBoard",
+        "usages": ["Tour Singapore Speedway (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4"
+    },
+    "8153": {
+        "name": "WaterCurrentBigJump",
+        "usages": ["Tour Amsterdam Drift (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 2400.0,
+            "samples": [2400.0]
+        },
+        "param_1": {
+            "default": 200.0,
+            "samples": [200.0]
+        }
+    },
+    "8154": {
+        "name": "AirCurrentObjLink",
+        "usages": ["Tour Singapore Speedway (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "8155": {
+        "name": "StartGateSw",
+        "usages": ["GBA Sunset Wilds (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8156": {
+        "name": "RouteChangeArrowPathGreen",
+        "usages": ["Tour Bangkok Rush (6)"],
+        "versionU": -1,
+        "versionDX": "BCP_4",
+        "param_0": {
+            "default": 1.1,
+            "samples": [0.0, 1.1, 1.2]
+        },
+        "param_1": {
+            "default": 1.1,
+            "samples": [0.0, 1.1, 1.2]
+        },
+        "param_2": {
+            "default": 1.1,
+            "samples": [0.0, 1.1, 1.2]
+        },
+        "param_3": {
+            "default": 1.1,
+            "samples": [0.0, 1.1, 1.2]
+        }
+    },
+    "8158": {
+        "name": "WaterCurrentDrain",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8159": {
+        "name": "TreeHit07Col",
+        "usages": ["Tour Vancouver Velocity (14)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8160": {
+        "name": "DokanSeCol",
+        "usages": ["Wii Koopa Cape (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8161": {
+        "name": "DashMh",
+        "usages": ["Tour Madrid Drive (3)", "Wii Moonview Highway (40)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_6": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "param_7": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "8162": {
+        "name": "FloatDc",
+        "usages": ["GCN Daisy Crusier (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0]
+        }
+    },
+    "8163": {
+        "name": "WaterCurrentToilet",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 100.0,
+            "samples": [100.0]
+        },
+        "param_1": {
+            "default": 30.0,
+            "samples": [30.0]
+        },
+        "param_2": {
+            "default": 60.0,
+            "samples": [60.0]
+        },
+        "param_3": {
+            "default": -1.0,
+            "samples": [-1.0]
+        }
+    },
+    "8165": {
+        "name": "AirCurrentFan",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_0": {
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "param_1": {
+            "default": 20.0,
+            "samples": [20.0]
+        }
+    },
+    "8166": {
+        "name": "StartGateMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8167": {
+        "name": "StartGateBalloonMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8168": {
+        "name": "BedMerryMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5"
+    },
+    "8169": {
+        "name": "HotSpringMobm",
+        "usages": ["Tour Madrid Drive (3)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_1": {
+            "default": 2.3,
+            "samples": [2.3]
+        }
+    },
+    "8170": {
+        "name": "TrampolineKinokoRedMobBath",
+        "usages": ["Tour Squeaky Clean Sprint (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_5",
+        "param_1": {
+            "default": 2.0,
+            "samples": [2.0]
+        },
+        "param_2": {
+            "default": 8.0,
+            "samples": [8.0]
+        }
+    },
+    "8171": {
+        "name": "SwingMobor",
+        "usages": ["Tour Piranha Plant Cove (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8172": {
+        "name": "AdjusterWiirr",
+        "usages": ["Wii Rainbow Road (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8173": {
+        "name": "StartGateRp",
+        "usages": ["3DS Rosalina's Ice World (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8174": {
+        "name": "AsteroidWiirr",
+        "usages": ["Wii Rainbow Road (23)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8175": {
+        "name": "GoalSeCol",
+        "usages": ["Tour Madrid Drive (1)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
+    },
+    "8176": {
+        "name": "AirCurrentNoJAEffect",
+        "usages": ["3DS Rosalina's Ice World (2)", "Wii Rainbow Road (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6",
+        "param_0": {
+            "default": 10.0,
+            "samples": [7.0, 10.0]
+        },
+        "param_1": {
+            "default": 10.0,
+            "samples": [5.0, 10.0]
+        },
+        "param_7": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "8177": {
+        "name": "ArrowStone",
+        "usages": ["Tour Piranha Plant Cove (2)"],
+        "versionU": -1,
+        "versionDX": "BCP_6"
     }
 }

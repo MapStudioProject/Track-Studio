@@ -3,452 +3,634 @@
         "name": "Choropoo",
         "description": "A mole that follows a path while burrowed, creating a trickable surface. Occasionally jumps up through a hole, hitting drivers.",
         "aliases": ["Monty Mole"],
-        "usages": ["Wii Moo Moo Meadows", "SNES Donut Plains 3"]
+        "usages": ["DS Peach Gardens (4)", "SNES Donut Plains 3 (4)", "Wii Moo Moo Meadows (6)"]
     },
     "1004": {
         "name": "Frogoon",
         "description": "",
-        "usages": ["3DS DK Jungle"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["3DS DK Jungle (2)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 120.0]
+        },
+        "param_1": {
+            "default": 60.0,
+            "samples": [60.0]
+        },
+        "param_2": {
+            "default": 60.0,
+            "samples": [60.0]
+        }
     },
     "1005": {
         "name": "PylonB",
         "description": "A blue traffic cone.",
         "aliases": ["Cone"],
-        "usages": []
+        "usages": ["SNES Battle Course 1 (24)", "SNES Mario Circuit 3 (2)", "Tour Rome Avanti (6)", "U Mount Wario (6)", "Wii Daisy Circuit (13)", "_Other (2)"]
     },
     "1006": {
         "name": "PackunMusic",
         "description": "",
         "aliases": ["Piranha Plant"],
-        "usages": ["3DS Music Park"],
+        "usages": ["3DS Music Park (4)"],
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 2700.0]
         },
         "param_1": {
             "name": "Life Time",
-            "type": "time"
+            "type": "time",
+            "default": 2700.0,
+            "samples": [2700.0]
         },
         "param_2": {
             "name": "Delay",
-            "type": "time"
+            "type": "time",
+            "default": 2700.0,
+            "samples": [2700.0]
         },
-        "param_3": {}
+        "param_3": {
+            "default": 13.0,
+            "samples": [13.0]
+        }
     },
     "1007": {
         "name": "KuriboBoard",
         "description": "A wooden board featuring a goomba. Can be dashed through with a mushroom.",
         "aliases": ["Goomba"],
-        "usages": ["3DS Piranha Plant Slide"],
-        "param_0": {}
+        "usages": ["3DS Piranha Plant Slide (2)"],
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        }
     },
     "1008": {
         "name": "DKBarrel",
         "description": "A barrel featuring a DK logo.",
-        "usages": ["3DS DK Jungle"]
+        "usages": ["3DS DK Jungle (8)", "GCN DK Mountain (16)"]
     },
     "1009": {
         "name": "PylonY",
         "description": "A yellow traffic cone. Unused in the base game.",
-        "aliases": ["cone"],
+        "aliases": ["cone"]
     },
     "1010": {
         "name": "DdQuicksand",
         "description": "",
-        "usages": ["GCN Dry Dry Desert"]
+        "usages": ["GCN Dry Dry Desert (2)"]
     },
     "1011": {
         "name": "Kuribo",
         "description": "A goomba, which can walk along a path.",
         "aliases": ["Goomba"],
-        "param_1": {"name": "Lap Point Search Range"}
+        "param_1": {
+            "name": "Lap Point Search Range",
+            "default": 0.0,
+            "samples": [0.0, 4.0]
+        },
+        "usages": ["3DS Piranha Plant Slide (4)", "DS Mario Circuit (2)", "Tour New York Minute (2)", "Wii Koopa Cape (3)", "Wii Mushroom Gorge (2)", "_Other (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        }
     },
     "1012": {
         "name": "Sanbo",
         "description": "A pokey that moves along a path, occasionally tilting to form a gate with a coin.",
         "aliases": ["Pokey", "Coin"],
-        "usages": ["GCN Dry Dry Desert"],
+        "usages": ["GCN Dry Dry Desert (3)"],
         "param_0": {
             "name": "Inital Delay",
             "description": "Delay until it forms the first coin gate.",
             "type": "time",
-            "default": 0,
+            "default": 240.0,
+            "samples": [240.0, 480.0, 720.0]
         },
         "param_1": {
             "name": "Wait Cycle",
             "description": "Delay between coin gates. Note that this value is not in frames. This value also affects its respawn timer.\nIf 0, the pokey does not respawn! When coin gates are not desired, use a very high initial delay instead.",
-            "default": 5,
+            "default": 5.0,
+            "samples": [5.0]
         }
     },
     "1013": {
         "name": "ItemBox",
-        "description": "A respawnable box that grants an item.",
+        "description": "A respawnable box that grants an item."
     },
     "1014": {
         "name": "Dossun",
         "description": "A thwomp that crashes down to crush drivers.",
         "aliases": ["Thwomp"],
-        "usages": ["U Thwomp Ruins"],
+        "usages": ["Tour Berlin Byways (2)", "Tour Madrid Drive (2)", "Tour Tokyo Blur (4)", "U Thwomp Ruins (5)"],
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 120.0,
+            "samples": [0.0, 82.0, 120.0, 130.0, 175.0, 240.0]
         },
         "param_1": {
             "name": "Slam Delay",
-            "type": "time"
+            "type": "time",
+            "default": 90.0,
+            "samples": [90.0, 120.0]
         },
-        "param_2": {}
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 120.0, 150.0]
+        }
     },
     "1015": {
         "name": "Crab",
         "description": "",
-        "usages": ["DS Cheep Cheep Beach"]
+        "usages": ["DS Cheep Cheep Beach (8)", "Tour Los Angeles Laps (3)", "Tour Yoshi's Island (2)"]
     },
     "1016": {
         "name": "SnowRock",
         "description": "A stationary freezie that can be dashed through with a mushroom.",
         "aliases": ["Freezie"],
-        "usages": ["GCN Sherbet Land"]
+        "usages": ["GCN Sherbet Land (9)"]
     },
     "1017": {
         "name": "BushBoard",
         "description": "A wooden board featuring a bush.",
-        "usages": ["3DS Piranha Plant Slide"]
+        "usages": ["3DS Piranha Plant Slide (3)"]
     },
     "1018": {
         "name": "Coin",
         "description": "A collectible coin that respawns. Drivers can collect at most 10, with each coin increasing the driver's max speed by a little.",
-        "param_0": {},
-        "param_3": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 400.0]
+        },
+        "usages": ["3DS Rainbow Road (69)", "Tour Amsterdam Drift (68)", "Tour Athens Dash (70)", "Tour Los Angeles Laps (85)", "Tour Madrid Drive (71)", "_Other (102)"],
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 6.0]
+        }
     },
     "1019": {
         "name": "Dokan1",
         "description": "",
         "aliases": ["Pipe"],
+        "usages": ["3DS Toad Circuit (8)", "GBA Sky Garden (8)", "SNES Mario Circuit 3 (15)", "U Mario Circuit (10)", "U Mario Kart Stadium (12)", "_Other (3)"]
     },
     "1021": {
         "name": "Basabasa",
         "description": "A set number of bats flying along a path.",
         "aliases": ["Swoop", "Bat", "Bird"],
-        "usages": ["U Mount Wario", "N64 Yoshi Valley", "Wii Wario's Goldmine"],
+        "usages": ["GCN Luigi's Mansion (6)", "Tour Athens Dash (2)", "Tour Vancouver Velocity (2)", "U Mount Wario (4)", "Wii Wario's Gold Mine (2)", "_Other (4)"],
         "param_0": {
             "name": "Initial Delay",
             "type": "time",
-            "default": 0
+            "default": 30.0,
+            "samples": [0.0, 30.0, 300.0, 500.0, 600.0, 1000.0, 1300.0, 1500.0, 3164.0]
         },
         "param_1": {
             "name": "Spawn Interval",
             "description": "Delay between the last bat despawning at the end of the path, and the first one respawning at the start of the path.",
-            "default": 0
+            "default": 30.0,
+            "samples": [0.0, 30.0, 60.0, 240.0]
         },
         "param_2": {
             "name": "Spawn Count",
             "description": "Number of bats",
-            "default": 1,
+            "default": 6.0,
             "minValue": 1,
+            "samples": [2.0, 3.0, 6.0, 7.0]
         },
         "param_3": {
             "name": "Start Distance",
-            "default": 3,
-            "samples": [3, 4]
+            "default": 3.0,
+            "samples": [2.0, 3.0, 4.0, 6.0, 7.0, 60.0]
         },
         "param_4": {
             "name": "Space Between",
             "description": "Distance between two consecutive bats (if using more than one)",
-            "default": 100
+            "default": 200.0,
+            "samples": [100.0, 120.0, 150.0, 200.0, 250.0, 270.0]
         }
     },
     "1022": {
         "name": "Barrel",
         "description": "A normal barrel, without a DK logo",
-        "usages": ["N64 Yoshi Valley"]
+        "usages": ["N64 Yoshi Valley (12)", "Tour London Loop (4)", "U Cloudtop Cruise (4)"]
     },
     "1023": {
         "name": "CrashBox",
         "description": "A breakable crate.",
         "aliases": ["barrel"],
-        "usages": ["U Toad Harbor"]
+        "usages": ["U Bone-Dry Dunes (1)", "U Toad Harbor (13)"]
     },
     "1024": {
         "name": "PylonR",
         "description": "A red traffic cone.",
-        "aliases": ["Cone"]
+        "aliases": ["Cone"],
+        "usages": ["GCN Sherbet Land (21)", "SNES Battle Course 1 (24)", "Sw Urchin Underpass (84)", "U Toad Harbor (7)", "Wii Daisy Circuit (11)", "_Other (14)"]
     },
     "1025": {
         "name": "Pukupuku",
         "description": "A swimming cheep cheep.",
         "aliases": ["Cheep Cheep"],
-        "usages": ["DS Cheep Cheep Beach", "U Dolphin Shoals"],
+        "usages": ["3DS Piranha Plant Slide (2)", "Tour Piranha Plant Cove (2)", "U Dolphin Shoals (5)", "U Sweet Sweet Canyon (5)", "Wii Koopa Cape (3)", "_Other (0)"],
         "param_0": {
             "name": "Inital Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 60.0, 180.0]
         },
-        "param_1": {},
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 30.0]
+        },
         "param_2": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 1.0,
+            "minValue": 1,
+            "samples": [1.0, 2.0, 3.0]
         },
-        "param_3": {"name": "Start Distance"},
-        "param_4": {"name": "Space Between"}
+        "param_3": {
+            "name": "Start Distance"
+        },
+        "param_4": {
+            "name": "Space Between",
+            "default": 250.0,
+            "samples": [0.0, 250.0, 300.0, 350.0, 500.0, 1500.0]
+        }
     },
     "1026": {
         "name": "TikiTak",
         "description": "A Tiki Goon from the Donkey Kong series.",
-        "usages": ["3DS DK Jungle"]
+        "usages": ["3DS DK Jungle (3)"]
     },
     "1027": {
         "name": "PackunFlower",
         "description": "A Piranha Plant with a pipe.",
         "aliases": ["Piranha Plant", "Pipe"],
-        "usages": ["3DS Piranha Plant Slide", ""],
+        "usages": ["3DS Piranha Plant Slide (2)", "Tour Paris Promenade (2)"],
         "param_0": {
             "name": "First Wait Frame",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 300.0]
         },
-        "param_1": {"name": "Angle (Degrees)"}
+        "param_1": {
+            "name": "Angle (Degrees)",
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 160.0]
+        }
     },
     "1028": {
         "name": "PuchiPackun",
         "description": "A snoozing Piranha Plant that jumps up when hit.",
         "aliases": ["Piranha Plant"],
-        "usages": ["N64 Royal Raceway"]
+        "usages": ["3DS Piranha Plant Slide (6)", "N64 Royal Raceway (12)", "SNES Mario Circuit 3 (6)", "Tour Bangkok Rush (10)", "Tour Madrid Drive (4)", "_Other (3)"]
     },
     "1029": {
         "name": "SkateHeyhoR",
         "description": "A red ice skating Shy Guy. Occasionally jumps.",
         "aliases": ["Shy Guy", "Ice"],
-        "usages": ["GCN Sherbet Land"]
+        "usages": ["GCN Sherbet Land (2)", "Tour Vancouver Velocity (1)"]
     },
     "1030": {
         "name": "Note",
         "description": "A bouncing note that jumps up and down based on the track's rhythm.",
         "aliases": ["Rhythm"],
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (3)"]
     },
     "1031": {
         "name": "SkateHeyhoB",
         "description": "A blue ice skating Shy Guy. Occasionally jumps.",
         "aliases": ["Shy Guy", "Ice"],
-        "usages": ["GCN Sherbet Land"],
+        "usages": ["GCN Sherbet Land (2)", "Tour Vancouver Velocity (2)"],
         "param_2": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 3.0,
+            "minValue": 1,
+            "samples": [0.0, 2.0, 3.0]
         },
-        "param_3": {},
-        "param_4": {}
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 3.0]
+        },
+        "param_4": {
+            "default": 150.0,
+            "samples": [0.0, 130.0, 150.0]
+        }
     },
     "1032": {
         "name": "SnowMan",
         "description": "",
-        "usages": ["GCN Sherbet Land"]
+        "usages": ["GBA Snow Land (7)", "GCN Sherbet Land (8)", "Tour Merry Mountain (1)"]
     },
     "1033": {
         "name": "MovingCoin",
         "description": "A coin that can move along a path.",
-        "param_1": {}
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 170.0]
+        },
+        "usages": ["DS Shroom Ridge (15)", "DS Waluigi Pinball (8)", "Tour Squeaky Clean Sprint (22)", "U Toad Harbor (8)", "Wii Moonview Highway (10)", "_Other (5)"]
     },
     "1034": {
         "name": "MovingItemBox",
         "description": "An item box that can move along a path.",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 170.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2770.0, 5300.0]
+        },
+        "usages": ["DS Shroom Ridge (19)", "GBA Snow Land (15)", "GCN DK Mountain (16)", "N64 Toad's Turnpike (27)", "Wii Koopa Cape (16)", "_Other (10)"]
     },
     "1035": {
         "name": "Oil",
         "description": "An oil slick that spins drivers out.",
         "aliases": ["Slick"],
-        "usages": ["GBA Mario Circuit"]
+        "usages": ["GBA Mario Circuit (2)", "SNES Mario Circuit 3 (2)"]
     },
     "1036": {
         "name": "PcBalloon",
         "description": "A hot air balloon. Comes in several varities.",
-        "usages": ["N64 Royal Raceway"],
+        "usages": ["N64 Royal Raceway (3)"],
         "param_0": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 2.0,
+            "minValue": 1,
+            "samples": [1.0, 2.0]
         },
         "param_1": {
             "name": "Recolor Start Index",
             "type": "int",
-            "default": 0,
-            "minValue": 0
+            "default": 0.0,
+            "minValue": 0,
+            "samples": [0.0, 2.0]
         }
     },
     "1037": {
         "name": "N64YoshiEgg",
         "description": "A giant spinning yoshi egg.",
-        "usages": ["N64 Yoshi Valley"]
+        "usages": ["N64 Yoshi Valley (2)"]
     },
     "1039": {
         "name": "Bird",
         "description": "A bird sitting on the road. It flies away when a driver comes close.",
-        "param_0": {"name": "Min Return Lap Point"},
-        "param_1": {"name": "Max Return Lap Point"}
+        "param_0": {
+            "name": "Min Return Lap Point",
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+        },
+        "param_1": {
+            "name": "Max Return Lap Point",
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+        },
+        "usages": ["3DS Wuhu Town (18)", "SNES Battle Course 1 (12)", "Sw Dragon Palace (12)", "Tour Bangkok Rush (3)", "Tour Los Angeles Laps (3)", "_Other (29)"]
     },
     "1040": {
         "name": "TowerKuribo",
         "description": "A stack of Goombas",
         "aliases": ["Goomba"],
-        "usages": ["U Mario Circuit"],
+        "usages": ["Tour Singapore Speedway (2)", "U Mario Circuit (2)"],
         "param_0": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 4.0,
+            "minValue": 1,
+            "samples": [2.0, 3.0, 4.0]
         },
-        "param_1": {}
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 4.0]
+        }
     },
     "1041": {
         "name": "Cow",
         "description": "A cow that jumps up when hit.",
         "aliases": ["Moo Moo"],
-        "usages": ["Wii Moo Moo Meadows"],
-        "param_0": {"name": "Unknown {3/4 seen} },"}
+        "usages": ["Wii Moo Moo Meadows (5)"],
+        "param_0": {
+            "name": "Unknown {3/4 seen} },",
+            "default": 3.0,
+            "samples": [3.0, 4.0]
+        }
     },
     "1042": {
         "name": "FishBone",
         "description": "",
-        "usages": ["U Twisted Mansion"],
-        "param_2": {},
-        "param_3": {},
-        "param_4": {}
+        "usages": ["GBA Boo Lake (6)", "Tour Piranha Plant Cove (1)", "U TwistedMansion (2)"],
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 2.0, 3.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [-80.0, 0.0, 1300.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 120.0, 500.0, 3500.0]
+        },
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 120.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 240.0]
+        }
     },
     "1043": {
         "name": "Teresa",
         "description": "",
         "aliases": ["Boo"],
-        "usages": ["U Twisted Mansion"],
-        "param_0": {},
+        "usages": ["U TwistedMansion (11)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 600.0, 700.0]
+        },
         "param_1": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 0.0,
+            "minValue": 1,
+            "samples": [0.0, 2.0, 3.0]
         },
-        "param_2": {}
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 355.0, 650.0]
+        }
     },
     "1044": {
         "name": "CmnToad",
         "description": "A spectator Toad. Comes in various colors.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["3DS Wuhu Town (60)", "SNES Battle Course 1 (36)", "Sw Sweet Sweet Kingdom (150)", "Tour Athens Dash (51)", "Wii Moo Moo Meadows (40)", "_Other (53)"]
     },
     "1055": {
         "name": "RelayCar",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [-120.0, -90.0, -60.0, -55.0, -48.5, -32.0, -30.0, 0.0, 26.0, 33.0, 35.0, 60.0]
+        },
+        "usages": ["3DS Toad Circuit (3)", "Tour Bangkok Rush (3)", "Tour London Loop (3)", "U Excitebike Arena (3)", "Wii Coconut Mall (3)", "_Other (11)"]
     },
     "1056": {
         "name": "Seagull",
         "description": "",
+        "usages": ["3DS Wuhu Town (6)", "DS Cheep Cheep Beach (2)", "GCN Yoshi Circuit (2)", "U Toad Harbor (2)", "Wii Daisy Circuit (3)", "_Other (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "1057": {
         "name": "ExTram",
         "description": "",
         "aliases": ["Car"],
-        "usages": ["U Toad Harbour"]
+        "usages": ["U Shy Guy Falls (3)"]
     },
     "1058": {
         "name": "GingerBread",
         "description": "Spectator gingerbread men.",
-        "usages": ["U Sweet Sweet Canyon"]
+        "usages": ["U Sweet Sweet Canyon (1)"]
     },
     "1059": {
         "name": "CakePylonB",
         "description": "A traffic cone in the form of an upside down ice cream cone.",
         "aliases": ["Cone"],
-        "usages": ["U Sweet Sweet Canyon"]
+        "usages": ["Sw Sweet Sweet Kingdom (24)", "U Sweet Sweet Canyon (2)"]
     },
     "1060": {
         "name": "CakePylonA",
         "description": "A traffic cone in the form of an upside down ice cream cone.",
         "aliases": ["Cone"],
-        "usages": ["U Sweet Sweet Canyon"]
+        "usages": ["Sw Sweet Sweet Kingdom (24)", "U Sweet Sweet Canyon (8)"]
     },
     "1063": {
         "name": "ShyguyWatchman",
         "description": "",
         "aliases": ["Heyho"],
-        "usages": ["U Shy Guy Falls"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["U Shy Guy Falls (13)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 29.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "1064": {
         "name": "ShyguyPickax",
         "description": "",
         "aliases": ["Heyho"],
-        "usages": ["U Shy Guy Falls"],
-        "param_0": {}
+        "usages": ["U Shy Guy Falls (17)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 24.0, 48.0, 49.0, 72.0]
+        }
     },
     "1066": {
         "name": "PackunFlower2",
         "description": "",
         "aliases": ["Piranha Plant"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 800.0, 2100.0, 3400.0, 4700.0, 6000.0, 7300.0]
+        },
+        "param_1": {
+            "default": 1180.0,
+            "samples": [0.0, 1180.0]
+        },
+        "param_2": {
+            "default": 6620.0,
+            "samples": [0.0, 6620.0]
+        },
+        "usages": ["GCN Yoshi Circuit (3)", "U Mario Circuit (6)"]
     },
     "1067": {
         "name": "HhStatue",
         "description": "An iron statue slamming down a hammer, squashing drivers.",
-        "usages": ["U Twisted Mansion"],
+        "usages": ["U TwistedMansion (2)"],
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 122.0]
         }
     },
     "1068": {
         "name": "CakeBalloon",
         "description": "",
-        "usages": ["U Sweet Sweet Canyon"]
+        "usages": ["Sw Sweet Sweet Kingdom (18)", "U Sweet Sweet Canyon (10)"]
     },
     "1070": {
         "name": "Karon",
         "description": "A Dry Bones that, when hit, scatters into various bones and bounces the driver back.",
         "aliases": ["Dry Bones"],
-        "usages": ["U Bone Dry Dunes"]
+        "usages": ["U Bone-Dry Dunes (2)"]
     },
     "1071": {
         "name": "PylonTechno",
         "description": "A traffic cone with a moving pattern.",
         "aliases": ["Cone"],
-        "usages": ["U Electrodrome"]
+        "usages": ["U Electrodrome (13)"]
     },
     "1072": {
         "name": "DokanTechno",
         "description": "A pipe with a moving pattern.",
         "aliases": ["Pipe"],
-        "usages": ["U Electrodrome"]
+        "usages": ["U Electrodrome (2)"]
     },
     "1073": {
         "name": "PackunCake",
         "description": "A Piranha Plant",
         "aliases": ["Piranha Plant"],
-        "usages": ["U Sweet Sweet Canyon"]
+        "usages": ["U Sweet Sweet Canyon (2)"]
     },
     "1074": {
         "name": "APMoveCBox",
         "description": "A breakable crate featuring various stickers.",
         "aliases": ["crate", "barrel"],
-        "usages": ["U Sunshine Airport"],
-        "param_1": {}
+        "usages": ["U Sunshine Airport (20)"],
+        "param_1": {
+            "default": 2.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        }
     },
     "1075": {
         "name": "Moray",
         "description": "A giant eel, on whose back drivers can perform tricks.",
         "aliases": ["Eel"],
-        "usages": ["U Dolphin Shoals"]
+        "usages": ["U Dolphin Shoals (1)"]
     },
     "1076": {
         "name": "DokanCake",
@@ -460,1483 +642,2141 @@
         "name": "MareM",
         "description": "A Noki spectator.",
         "aliases": ["Spectator", "Noki"],
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["U Water Park (24)", "Wii Coconut Mall (9)"]
     },
     "1078": {
         "name": "BarrelFlower",
         "description": "A barrel with flowers.",
+        "usages": ["U Toad Harbor (21)"]
     },
     "1079": {
         "name": "Helicopter",
         "description": "",
+        "usages": ["DS Waluigi Pinball (1)", "GCN Waluigi Stadium (1)", "N64 Toad's Turnpike (1)", "U Mario Kart Stadium (2)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "1081": {
         "name": "SnowBoardHeyho",
         "description": "",
         "aliases": ["Shy Guy"],
-        "usages": ["U Mount Wario"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_4": {}
+        "usages": ["U Mount Wario (3)"],
+        "param_0": {
+            "default": 1200.0,
+            "samples": [1200.0, 1800.0, 2400.0]
+        },
+        "param_1": {
+            "default": 10.0,
+            "samples": [10.0]
+        },
+        "param_2": {
+            "default": 3.0,
+            "samples": [3.0]
+        },
+        "param_4": {
+            "default": 6000.0,
+            "samples": [6000.0, 8000.0, 9000.0]
+        }
     },
     "1083": {
         "name": "CmnHeyho",
         "description": "",
         "aliases": ["Spectator", "Shy Guy"],
+        "usages": ["Tour Amsterdam Drift (23)", "Tour Athens Dash (31)", "Tour Berlin Byways (33)", "Tour Sydney Sprint (24)", "U Wild Woods (38)", "_Other (33)"]
     },
     "1084": {
         "name": "FireSnake",
         "description": "A Fire Snake that spawns from a pipe.",
-        "usages": ["Wii Grumble Volcano"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["Wii Grumble Volcano (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 70.0, 770.0, 5660.0]
+        },
+        "param_1": {
+            "default": 1500.0,
+            "samples": [300.0, 1500.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 240.0]
+        }
     },
     "1085": {
         "name": "CmnBirdNest",
         "description": "",
+        "usages": ["N64 Choco Mountain (1)", "N64 Kalmari Desert (1)", "N64 Yoshi Valley (2)", "U Shy Guy Falls (6)", "U Thwomp Ruins (5)", "_Other (3)"]
     },
     "1086": {
         "name": "MonteM",
         "description": "A spectator pianta.",
         "aliases": ["Spectator", "Pianta"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["3DS Wuhu Town (60)", "DS Cheep Cheep Beach (17)", "Tour Piranha Plant Cove (12)", "U Sunshine Airport (16)", "Wii Coconut Mall (12)", "_Other (1)"]
     },
     "1087": {
         "name": "CmnYoshi",
         "description": "A spectator Yoshi. Comes in various colors.",
         "aliases": ["Spectator"],
+        "usages": ["3DS Wuhu Town (90)", "N64 Yoshi Valley (41)", "SNES Battle Course 1 (36)", "Sw Sweet Sweet Kingdom (36)", "Tour Athens Dash (43)", "_Other (42)"]
     },
     "1088": {
         "name": "OcManta",
         "description": "A Manta Ray with goggles.",
         "aliases": ["Manta Ray"],
-        "usages": ["U Dolphin Shoals"]
+        "usages": ["U Dolphin Shoals (1)", "Wii Koopa Cape (1)"]
     },
     "1090": {
         "name": "OcLifton",
         "description": "",
         "aliases": ["Dolphin"],
-        "usages": ["U Dolphin Shoals"]
+        "usages": ["U Dolphin Shoals (4)"]
     },
     "1091": {
         "name": "SnorkelToad",
         "description": "",
         "aliases": ["Spectator"],
+        "usages": ["Tour Piranha Plant Cove (16)", "U Dolphin Shoals (9)", "Wii Koopa Cape (5)"]
     },
     "1092": {
         "name": "OcLightJellyfish",
         "description": "",
-        "usages": ["U Dolphin Shoals"]
+        "usages": ["GCN Sherbet Land (8)", "Tour Piranha Plant Cove (9)", "U Dolphin Shoals (11)"]
     },
     "1093": {
         "name": "CmnHawk",
         "description": "",
+        "usages": ["3DS Rock Rock Mountain (3)", "N64 Kalmari Desert (4)", "Sw Dragon Palace (12)", "U Shy Guy Falls (4)", "U Wild Woods (3)", "_Other (9)"]
     },
     "1094": {
         "name": "FcClown",
         "description": "A clow car with an electronic display.",
         "aliases": ["Koopa Clown Car"],
-        "usages": ["U Mario Circuit"]
+        "usages": ["U Mario Kart Stadium (2)"]
     },
     "1095": {
         "name": "PukupukuMecha",
         "description": "A mechanical Cheep Cheep.",
         "aliases": ["Cheep Cheep", "Robot"],
-        "usages": ["U Water Park"],
-        "param_2": {},
-        "param_4": {}
+        "usages": ["Tour Squeaky Clean Sprint (2)", "U Water Park (5)"],
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 150.0, 250.0, 600.0]
+        }
     },
     "1097": {
         "name": "CmnPatapataUD",
         "description": "Spectator paratroopa moving up and down.",
         "aliases": ["Spectator", "Paratroopa"],
+        "usages": ["3DS Neo Bowser City (15)", "GBA Sky Garden (23)", "Tour Singapore Speedway (8)", "Tour Sky-High Sundae (9)", "U Cloudtop Cruise (9)", "_Other (14)"]
     },
     "1098": {
         "name": "CmnPatapataLR",
         "description": "Spectator paratroopa moving left and right.",
         "aliases": ["Spectator", "Paratroopa"],
+        "usages": ["DS Waluigi Pinball (15)", "GBA Sky Garden (9)", "N64 Choco Mountain (8)", "Tour Yoshi's Island (16)", "U Cloudtop Cruise (11)", "_Other (9)"]
     },
     "1099": {
         "name": "CmnGroupToad",
         "description": "Three spectator toads.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["3DS Wuhu Town (60)", "SNES Battle Course 1 (12)", "Sw Battle Stadium (12)", "Tour Berlin Byways (16)", "Tour Singapore Speedway (16)", "_Other (34)"]
     },
     "1100": {
         "name": "NoteChild",
         "description": "A spectator note.",
         "aliases": ["Spectator"],
-        "usages": ["3DS Music Park"],
-        "param_0": {}
+        "usages": ["3DS Music Park (8)"],
+        "param_0": {
+            "default": 26.0,
+            "samples": [26.0, 78.0]
+        }
     },
     "1101": {
         "name": "PackunHone",
         "description": "A skeleton Piranha Plant.",
         "aliases": ["Piranha Plant", "Dry Bones"],
-        "usages": ["U Bone Dry Dunes"],
-        "param_0": {},
-        "param_1": {}
+        "usages": ["SNES Bowser Castle 3 (2)", "U Bone-Dry Dunes (3)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 300.0, 1000.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 40.0]
+        }
     },
     "1103": {
         "name": "KoopaClaw",
         "description": "A giant magma Bowser that slams the road, allowing drivers to perform tricks.",
         "aliases": ["Bowser"],
-        "usages": ["U Bowser's Castle"]
+        "usages": ["U Bowser's Castle (1)"]
     },
     "1104": {
         "name": "PackunTechno",
         "description": "",
         "aliases": ["Piranha Plant", "Rhythm"],
-        "usages": ["U Electrodrome"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "usages": ["U Electrodrome (3)"],
+        "param_0": {
+            "default": 2100.0,
+            "samples": [2100.0, 4200.0, 6300.0]
+        },
+        "param_1": {
+            "default": 2100.0,
+            "samples": [2100.0]
+        },
+        "param_2": {
+            "default": 6300.0,
+            "samples": [4200.0, 6300.0]
+        },
+        "param_3": {
+            "default": -9.0,
+            "samples": [-9.0]
+        }
     },
     "1105": {
         "name": "DokanHone",
         "description": "",
-        "aliases": ["Pipe"],
+        "aliases": ["Pipe"]
     },
     "1106": {
         "name": "PitToadB",
         "description": "A blue pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["U Big Blue (23)", "U Excitebike Arena (5)", "U Mario Kart Stadium (3)", "U Sunshine Airport (8)"]
     },
     "1107": {
         "name": "PitToadY",
         "description": "A yellow pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["Sw Battle Stadium (30)", "U Mario Kart Stadium (3)"]
     },
     "1108": {
         "name": "PitToadG",
         "description": "A green pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "usages": ["U Mario Kart Stadium (3)"]
     },
     "1109": {
         "name": "PitToadP",
         "description": "A pink pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["N64 Royal Raceway (4)", "U Mario Kart Stadium (3)"]
     },
     "1110": {
         "name": "PitToadR",
         "description": "A red pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["Sw Battle Stadium (30)", "U Excitebike Arena (5)", "U Mario Kart Stadium (2)"]
     },
     "1111": {
         "name": "PitToadW",
         "description": "A white pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["N64 Royal Raceway (3)", "U Mario Kart Stadium (3)"]
     },
     "1112": {
         "name": "DKBanana",
         "description": "A giant spinning banana statue.",
-        "usages": ["3DS DK Jungle"]
+        "usages": ["3DS DK Jungle (1)"]
     },
     "1114": {
         "name": "JungleBird",
         "description": "A parrot.",
         "aliases": ["Parrot"],
-        "usages": ["3DS DK Jungle"]
+        "usages": ["3DS DK Jungle (6)", "GBA Riverside Park (1)"]
     },
     "1115": {
         "name": "PitToadWro",
         "description": "A purple pit crew toad.",
         "aliases": ["Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["DS Wario Stadium (20)", "GCN Waluigi Stadium (7)"]
     },
     "1117": {
         "name": "ShyguyRope",
         "description": "",
         "aliases": ["Shy Guy"],
+        "usages": ["U Shy Guy Falls (3)"]
     },
     "1118": {
         "name": "CmnNokonoko",
         "description": "A spectator Koopa Troopa.",
         "aliases": ["Spectator", "Koopa Troopa"],
-        "param_0": {}
+        "param_0": {
+            "default": -11.0,
+            "samples": [-11.0]
+        },
+        "usages": ["U Electrodrome (16)"]
     },
     "1119": {
         "name": "CrWanwanB",
         "description": "A bouncing Chain Chomp. When it hits the ground, allows drivers to trick.",
         "aliases": ["Chain Chomp"],
-        "usages": ["N64 Rainbow Road"],
+        "usages": ["N64 Rainbow Road (3)"],
         "param_0": {
             "name": "Road Index {0/1} }",
-            "type": "int"
+            "type": "int",
+            "default": 1.0,
+            "samples": [0.0, 1.0]
         },
         "param_1": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 110.0]
         },
         "param_2": {
             "name": "Slam Delay",
-            "type": "time"
+            "type": "time",
+            "default": 220.0,
+            "samples": [220.0]
         }
     },
     "1120": {
         "name": "CmnBros",
         "description": "Randomly chooses a hammer, fire, or ice bro spectator to spawn.",
         "aliases": ["Spectator", "Hammer bro"],
+        "usages": ["3DS Neo Bowser City (18)", "U Bowser's Castle (10)"]
     },
     "1123": {
         "name": "TcHeyho",
         "description": "A spectator Shy Guy.",
         "aliases": ["Shy Guy", "Spectator"],
-        "param_0": {}
+        "param_0": {
+            "default": -11.0,
+            "samples": [-11.0, 0.0]
+        },
+        "usages": ["Tour Vancouver Velocity (3)", "U Electrodrome (16)"]
     },
     "1124": {
         "name": "SmToad",
         "description": "A spectator Toad.",
         "aliases": ["Spectator"],
+        "usages": ["U Mount Wario (326)", "U Toad Harbor (277)"]
     },
     "1125": {
         "name": "SmHeyho",
         "description": "A spectator Shy Guy",
         "aliases": ["Spectator", "Shy Guy"],
+        "usages": ["U Mount Wario (261)"]
     },
     "1126": {
         "name": "SmYoshi",
         "description": "A spectator Yoshi.",
         "aliases": ["Spectator"],
+        "usages": ["U Mount Wario (15)"]
     },
     "1127": {
         "name": "JumpPukupuku",
         "description": "A Cheep Cheep that jumps out of the water.",
         "aliases": ["Cheep Cheep"],
-        "usages": ["SNES Donut Plains 3"],
-        "param_0": {},
-        "param_2": {},
-        "param_4": {}
+        "usages": ["SNES Donut Plains 3 (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 350.0]
+        },
+        "param_2": {
+            "default": 2.0,
+            "samples": [2.0]
+        },
+        "param_4": {
+            "default": 130.0,
+            "samples": [130.0, 170.0, 250.0]
+        }
     },
     "1130": {
         "name": "CmnCow",
         "description": "Spectator Moo Moo.",
         "aliases": ["Spectator", "Moo Moo"],
-        "usages": ["Wii Moo Moo Meadows"]
+        "usages": ["Wii Moo Moo Meadows (93)"]
     },
     "1131": {
         "name": "SpaceToad",
         "description": "A spectator Toad with a space suit.",
         "aliases": ["Spectator"],
-        "usages": ["U Rainbow Road"],
-        "param_1": {}
+        "usages": ["3DS Rainbow Road (13)", "U Rainbow Road (22)"],
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "1132": {
         "name": "PackunTechno_NoAt",
         "description": "",
         "aliases": ["Piranha Plant"],
-        "usages": ["U Electrodrome"],
-        "param_3": {}
+        "usages": ["U Electrodrome (6)"],
+        "param_3": {
+            "default": -9.0,
+            "samples": [-9.0]
+        }
     },
     "1134": {
         "name": "CmnKaron",
         "description": "Spectator Dry Bones",
         "aliases": ["Spectator", "Dry Bones"],
+        "usages": ["3DS Neo Bowser City (18)", "U Bowser's Castle (8)"]
     },
     "1135": {
         "name": "JumpPukuClip",
         "description": "A Cheep Cheep that jumps out of the water.",
         "aliases": ["Cheep Cheep"],
-        "usages": ["DS Cheep Cheep Beach"],
-        "param_1": {},
+        "usages": ["DS Cheep Cheep Beach (4)"],
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
         "param_2": {
             "name": "Spawn Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
+            "default": 2.0,
+            "minValue": 1,
+            "samples": [2.0]
         },
-        "param_4": {"name": "Spawn Radius"}
+        "param_4": {
+            "name": "Spawn Radius",
+            "default": 200.0,
+            "samples": [200.0]
+        }
     },
     "2004": {
         "name": "ChimneySmoke",
         "description": "",
+        "usages": ["SNES Battle Course 1 (18)", "SNES Donut Plains 3 (1)", "U Bone-Dry Dunes (2)", "U Mario Circuit (3)", "Wii Moo Moo Meadows (2)", "_Other (0)"]
     },
     "2006": {
         "name": "Fountain",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "2007": {
         "name": "VolFlame",
         "description": "A lava column that rises out of the lava.",
         "aliases": ["Lava", "Magma"],
-        "usages": ["U Bowser's Castle", "Wii Grumble Volcano"],
+        "usages": ["U Bowser's Castle (8)", "Wii Grumble Volcano (3)"],
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 240.0, 360.0, 480.0, 600.0, 720.0, 4720.0, 4880.0, 5380.0]
         },
         "param_1": {
             "name": "Life Time",
-            "type": "time"
+            "type": "time",
+            "default": 600.0,
+            "samples": [360.0, 420.0, 600.0, 900.0, 1000.0]
         },
-        "param_2": {}
+        "param_2": {
+            "default": 240.0,
+            "samples": [60.0, 120.0, 160.0, 180.0, 240.0]
+        }
     },
     "2009": {
         "name": "VolBomb",
         "description": "A volcano rock that falls from the sky.",
         "aliases": ["Lava", "Magma", "Volcano"],
-        "usages": ["Wii Grumble Volcano"],
+        "usages": ["Wii Grumble Volcano (5)"],
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 330.0, 540.0, 1500.0, 4680.0]
         },
         "param_1": {
             "name": "Life Time",
-            "type": "time"
+            "type": "time",
+            "default": 1800.0,
+            "samples": [1800.0, 2220.0]
         }
     },
     "2010": {
         "name": "Flyingbug",
         "description": "",
+        "usages": ["Tour New York Minute (2)", "U TwistedMansion (10)"]
     },
     "2011": {
         "name": "ButterflyB",
         "description": "",
+        "usages": ["DS Peach Gardens (6)", "SNES Donut Plains 3 (8)", "Tour Madrid Drive (4)", "U Mario Circuit (5)", "Wii Mushroom Gorge (4)", "_Other (14)"]
     },
     "2012": {
         "name": "ButterflyA",
         "description": "",
+        "usages": ["3DS Rock Rock Mountain (3)", "DS Peach Gardens (7)", "SNES Donut Plains 3 (8)", "U Mario Circuit (6)", "Wii Mushroom Gorge (4)", "_Other (11)"]
     },
     "2013": {
         "name": "ButterflySp",
         "description": "",
+        "usages": ["GCN Yoshi Circuit (1)", "Tour Sydney Sprint (2)", "U Animal Crossing (Spring) (2)", "U Animal Crossing (Summer) (2)", "U Shy Guy Falls (10)", "_Other (2)"]
     },
     "2014": {
         "name": "WPFountain",
         "description": "",
+        "usages": ["U Water Park (1)"]
     },
     "2015": {
         "name": "WsFirebar",
         "description": "A fire bar with three ends.",
-        "usages": ["DS Wario Stadium"],
+        "usages": ["DS Wario Stadium (2)", "GCN Waluigi Stadium (2)", "U Bowser's Castle (2)"],
         "param_0": {
             "name": "Counter Clockwise",
-            "type": "bool"
+            "type": "bool",
+            "default": 0.0,
+            "samples": [0.0, 1.0]
         },
-        "param_1": {"name": "Initial Rotation"}
+        "param_1": {
+            "name": "Initial Rotation"
+        }
     },
     "2016": {
         "name": "WsFirering",
         "description": "A ring of fireballs.",
-        "usages": ["DS Wario Stadium"],
+        "usages": ["DS Wario Stadium (2)"],
         "param_0": {
             "name": "Counter Clockwise {0/1}",
-            "type": "bool"
+            "type": "bool",
+            "default": 0.0,
+            "samples": [0.0, 1.0]
         },
-        "param_1": {"name": "Initial Rotation"}
+        "param_1": {
+            "name": "Initial Rotation"
+        }
     },
     "2017": {
         "name": "CmnWaterCurrent",
         "description": "",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {},
-        "param_4": {}
+        "param_0": {
+            "default": 100.0,
+            "samples": [90.0, 100.0, 200.0, 280.0, 350.0, 500.0, 600.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 8.0, 10.0, 50.0, 80.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 1200.0, 2400.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1200.0]
+        },
+        "param_4": {
+            "default": 0.0,
+            "samples": [0.0, 600.0, 1200.0, 3600.0]
+        },
+        "usages": ["3DS Piranha Plant Slide (5)", "Tour Amsterdam Drift (9)"]
     },
     "2018": {
         "name": "Balloon",
         "description": "",
+        "usages": ["U Water Park (2)"]
     },
     "2021": {
         "name": "CmnCloud",
         "description": "",
+        "usages": ["U Sunshine Airport (6)"]
     },
     "2022": {
         "name": "Candle",
         "description": "",
+        "usages": ["GCN Luigi's Mansion (534)", "Tour Ninja Hideaway (30)", "U TwistedMansion (64)"]
     },
     "2023": {
         "name": "ClThunder",
         "description": "",
-        "param_0": {},
-        "param_1": {},
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 360.0, 540.0]
+        },
+        "param_1": {
+            "default": 540.0,
+            "samples": [540.0, 900.0]
+        },
         "param_7": {
             "name": "Model Index {Boost plate} }",
             "type": "int",
-            "default": 0,
-            "minValue": 0
-        }
+            "default": 1.0,
+            "minValue": 0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0]
+        },
+        "usages": ["U Cloudtop Cruise (9)"]
     },
     "2024": {
         "name": "DiTorchInside",
         "description": "",
-        "usages": ["U Thwomp Ruins"]
+        "usages": ["U Thwomp Ruins (22)"]
     },
     "2025": {
         "name": "BDTorch",
         "description": "",
-        "usages": ["U Bone Dry Dunes"]
+        "usages": ["U Bone-Dry Dunes (24)"]
     },
     "2026": {
         "name": "VolTorch",
         "description": "",
+        "usages": ["Wii Grumble Volcano (62)"]
     },
     "2027": {
         "name": "DiTorchOutside",
         "description": "",
+        "usages": ["SNES Donut Plains 3 (2)", "U Thwomp Ruins (27)"]
     },
     "2028": {
         "name": "SandFallSmoke",
         "description": "",
-        "param_3": {}
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 200.0]
+        },
+        "usages": ["U Bone-Dry Dunes (6)"]
     },
     "2030": {
         "name": "TCSearchLight",
         "description": "",
+        "usages": ["U Electrodrome (2)"]
     },
     "2031": {
         "name": "SeaLight",
         "description": "",
+        "usages": ["U Dolphin Shoals (12)", "U Water Park (10)"]
     },
     "2032": {
         "name": "PsSplashA",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (3)"]
     },
     "2033": {
         "name": "CakeSplash",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (3)"]
     },
     "2034": {
         "name": "CakeFountain",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (1)"]
     },
     "2035": {
         "name": "SunLight",
         "description": "",
+        "usages": ["U Thwomp Ruins (2)"]
     },
     "2036": {
         "name": "PowderSugar",
         "description": "",
+        "usages": ["Sw Sweet Sweet Kingdom (18)", "U Sweet Sweet Canyon (12)"]
     },
     "2037": {
         "name": "CakeBubble",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (5)"]
     },
     "2039": {
         "name": "FcSearchLight",
         "description": "",
+        "usages": ["U Mario Kart Stadium (8)"]
     },
     "2040": {
         "name": "OcManyFish",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (15)", "Tour Piranha Plant Cove (5)", "U Dolphin Shoals (3)", "Wii Koopa Cape (4)"]
     },
     "2041": {
         "name": "CakeSplashB",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (2)"]
     },
     "2042": {
         "name": "CakeFountainB",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (4)"]
     },
     "2043": {
         "name": "CakeBottleBubble",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (6)"]
     },
     "2045": {
         "name": "TCFountain",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "2046": {
         "name": "DiFluff",
         "description": "",
+        "usages": ["U Thwomp Ruins (74)"]
     },
     "2047": {
         "name": "DiWaterfall",
         "description": "",
+        "usages": ["U Thwomp Ruins (1)"]
     },
     "2048": {
         "name": "DdWaterCurent",
         "description": "",
+        "usages": ["GCN Dry Dry Desert (6)"]
     },
     "2050": {
         "name": "BDSunLight",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (1)"]
     },
     "2051": {
         "name": "VolTorchL",
         "description": "",
+        "usages": ["Wii Grumble Volcano (5)"]
     },
     "2052": {
         "name": "TCSplashSet1",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "2053": {
         "name": "TCSplashSet2",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "2054": {
         "name": "TCFireworks",
         "description": "",
+        "usages": ["GCN Sherbet Land (10)", "U Electrodrome (6)"]
     },
     "2055": {
         "name": "TTCSunLight",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)"]
     },
     "2056": {
         "name": "DkTorch",
         "description": "",
+        "usages": ["3DS DK Jungle (18)"]
     },
     "2057": {
         "name": "LaserBeam",
         "description": "",
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 2700.0,
+            "samples": [2700.0, 2820.0, 3060.0, 3180.0]
         },
-        "param_1": {},
-        "param_2": {}
+        "param_1": {
+            "default": 360.0,
+            "samples": [360.0]
+        },
+        "param_2": {
+            "default": 360.0,
+            "samples": [360.0]
+        },
+        "usages": ["U Bowser's Castle (4)"]
     },
     "2059": {
         "name": "BCTorch1",
         "description": "",
+        "usages": ["U Bowser's Castle (47)"]
     },
     "2060": {
         "name": "BCExplosion",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 2160.0,
+            "samples": [2160.0, 2200.0, 2280.0, 2340.0, 2400.0, 2460.0]
+        },
+        "param_1": {
+            "default": 250.0,
+            "samples": [250.0, 260.0, 270.0, 300.0, 310.0, 350.0]
+        },
+        "usages": ["U Bowser's Castle (6)"]
     },
     "2061": {
         "name": "BCSearchLight",
         "description": "",
+        "usages": ["U Bowser's Castle (7)"]
     },
     "2062": {
         "name": "FireworksFc",
         "description": "",
+        "usages": ["U Mario Kart Stadium (2)"]
     },
     "2063": {
         "name": "FireworksSl",
         "description": "",
+        "usages": ["GCN Sherbet Land (2)"]
     },
     "2064": {
         "name": "FireworksN64R",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0]
+        },
+        "usages": ["N64 Rainbow Road (6)"]
     },
     "2065": {
         "name": "TTCSunLightS",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (3)"]
     },
     "2066": {
         "name": "McSplash",
         "description": "",
+        "usages": ["U Mario Circuit (2)"]
     },
     "2067": {
         "name": "OcWaterCurrent",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 200.0,
+            "samples": [5.0, 20.0, 30.0, 45.0, 50.0, 60.0, 65.0, 90.0, 100.0, 200.0, 1000.0]
+        },
+        "param_1": {
+            "default": 20.0,
+            "samples": [0.0, 5.0, 15.0, 20.0, 35.0, 40.0, 50.0, 650.0]
+        },
+        "usages": ["Tour Piranha Plant Cove (5)", "U Dolphin Shoals (13)"]
     },
     "2068": {
         "name": "VolSmoke",
         "description": "",
+        "usages": ["Wii Grumble Volcano (1)"]
     },
     "2069": {
         "name": "FireworksN64Rs",
         "description": "",
+        "usages": ["N64 Rainbow Road (3)"]
     },
     "2070": {
         "name": "DdQuickSandSplash",
         "description": "",
+        "usages": ["GCN Dry Dry Desert (2)"]
     },
     "2071": {
         "name": "EntranceSunLight",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "2072": {
         "name": "LibrarySunLight",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "2073": {
         "name": "CorridorSunLight",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "2074": {
         "name": "AnnexeSunLight",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "2077": {
         "name": "DpManyFish",
         "description": "",
+        "usages": ["GBA Snow Land (1)", "SNES Donut Plains 3 (6)"]
     },
     "2078": {
         "name": "SlAurora",
         "description": "",
+        "usages": ["GCN Sherbet Land (2)"]
     },
     "2079": {
         "name": "FcSearchLightClip",
         "description": "",
+        "usages": ["U Electrodrome (7)"]
     },
     "2081": {
         "name": "FcSearchLightOutside",
         "description": "",
+        "usages": ["U Mario Kart Stadium (3)"]
     },
     "2082": {
         "name": "BCTorch2",
         "description": "",
+        "usages": ["U Bowser's Castle (3)"]
     },
     "2083": {
         "name": "DkSunLight",
         "description": "",
+        "usages": ["3DS DK Jungle (11)"]
     },
     "3002": {
         "name": "Rock1",
         "description": "",
         "param_0": {
             "name": "Initial Delay",
-            "type": "time"
+            "type": "time",
+            "default": 1000.0,
+            "samples": [1000.0]
         },
-        "param_1": {},
-        "param_2": {"name": "Launch Velocity"},
-        "param_3": {"name": "Launch Angle (Degrees)"}
+        "param_1": {
+            "default": 450.0,
+            "samples": [450.0]
+        },
+        "param_2": {
+            "name": "Launch Velocity",
+            "default": 800.0,
+            "samples": [800.0]
+        },
+        "param_3": {
+            "name": "Launch Angle (Degrees)",
+            "default": 45.0,
+            "samples": [45.0]
+        },
+        "usages": ["U Bowser's Castle (1)"]
     },
     "3004": {
         "name": "CarA",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "usages": ["DS Shroom Ridge (9)", "N64 Toad's Turnpike (36)", "Tour Berlin Byways (11)", "Wii Moonview Highway (7)"]
     },
     "3006": {
         "name": "TruckA",
         "description": "",
         "aliases": ["Car"],
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["DS Shroom Ridge (3)", "N64 Toad's Turnpike (36)", "Tour Berlin Byways (2)", "Wii Moonview Highway (3)"]
     },
     "3007": {
         "name": "DkAirship",
         "description": "",
+        "usages": ["3DS DK Jungle (2)"]
     },
     "3008": {
         "name": "Bus",
         "description": "",
         "aliases": ["Car"],
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["DS Shroom Ridge (1)", "N64 Toad's Turnpike (37)", "Tour Berlin Byways (2)"]
     },
     "3009": {
         "name": "Trolley",
         "description": "",
         "aliases": ["Car"],
+        "usages": ["U Toad Harbor (14)"]
     },
     "3011": {
         "name": "CarrierCar",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0]
+        },
+        "usages": ["N64 Toad's Turnpike (6)"]
     },
     "3012": {
         "name": "BDSandShip",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["U Bone-Dry Dunes (2)"]
     },
     "3013": {
         "name": "Submarine",
         "description": "",
         "aliases": ["Ship"],
+        "usages": ["U Water Park (2)"]
     },
     "3014": {
         "name": "TrolleyNoMove",
         "description": "",
         "aliases": ["Car"],
+        "usages": ["U Toad Harbor (2)"]
     },
     "3015": {
         "name": "APJetFly",
         "description": "",
         "aliases": ["Airplane"],
-        "usages": ["U Sunshine Airport"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {}
+        "usages": ["U Sunshine Airport (2)"],
+        "param_0": {
+            "default": 1800.0,
+            "samples": [300.0, 1800.0]
+        },
+        "param_1": {
+            "default": 1930.0,
+            "samples": [430.0, 1930.0]
+        },
+        "param_2": {
+            "default": 2060.0,
+            "samples": [560.0, 2060.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1010.0]
+        }
     },
     "3016": {
         "name": "DiWheel",
         "description": "",
-        "usages": ["U Thwomp Ruins"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["U Thwomp Ruins (4)"],
+        "param_0": {
+            "default": 3180.0,
+            "samples": [3180.0, 3600.0, 4020.0, 4440.0]
+        },
+        "param_1": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_2": {
+            "default": 1000.0,
+            "samples": [-190.0, 1000.0]
+        }
     },
     "3018": {
         "name": "Chairlift",
         "description": "",
-        "param_0": {},
-        "param_2": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        },
+        "usages": ["U Mount Wario (12)"]
     },
     "3020": {
         "name": "CarSurf",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "usages": ["DS Shroom Ridge (2)", "N64 Toad's Turnpike (6)", "Tour Berlin Byways (3)", "Wii Moonview Highway (3)"]
     },
     "3021": {
         "name": "N64RTrain",
         "description": "A flying train that throws coins",
         "aliases": ["Coin"],
-        "usages": ["N64 Rainbow Road"]
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "3022": {
         "name": "BDSandShipNoMove",
         "description": "",
         "aliases": ["Coin"],
-        "usages": ["A ship that throws coins."]
+        "usages": ["U Bone-Dry Dunes (1)"]
     },
     "3023": {
         "name": "GessoShuttle",
         "description": "",
         "aliases": ["Blooper", "Spaceship"],
-        "usages": ["U Rainbow Road"]
+        "usages": ["U Rainbow Road (2)"]
     },
     "4004": {
         "name": "ClockGearY",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["DS Tick-Tock Clock (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 2.0]
+        },
+        "param_1": {
+            "default": -0.008,
+            "samples": [-0.008, 0.008]
+        },
+        "param_2": {
+            "default": -0.008,
+            "samples": [-0.008, 0.008]
+        }
     },
     "4005": {
         "name": "ClockHandL",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["DS Tick-Tock Clock (6)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": -0.001,
+            "samples": [-0.001, 0.001]
+        }
     },
     "4006": {
         "name": "ClockGearZ",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {}
+        "usages": ["DS Tick-Tock Clock (2)"],
+        "param_0": {
+            "default": -0.006,
+            "samples": [-0.006, 0.006]
+        },
+        "param_1": {
+            "default": -0.006,
+            "samples": [-0.006, 0.006]
+        }
     },
     "4007": {
         "name": "Furiko",
         "description": "",
         "aliases": ["Clock"],
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {}
+        "usages": ["DS Tick-Tock Clock (2)"],
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        }
     },
     "4036": {
         "name": "CityBoat",
         "description": "",
+        "usages": ["U Toad Harbor (1)"]
     },
     "4038": {
         "name": "HorrorRoad",
         "description": "",
-        "usages": ["U Twisted Mansion"]
+        "usages": ["U TwistedMansion (1)"]
     },
     "4039": {
         "name": "ClockHandS",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["DS Tick-Tock Clock (6)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "param_2": {
+            "default": -0.001,
+            "samples": [-0.001, 0.001]
+        }
     },
     "4040": {
         "name": "ClockGearPole",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {}
+        "usages": ["DS Tick-Tock Clock (4)"],
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0]
+        }
     },
     "4042": {
         "name": "KaraPillar",
         "description": "A desert pillar that can fall after some period of time. It briefly shakes before it falls. Drivers hit by the pillar while it is falling are spun out.\nSome sand particles are spawned when the pillar finishes falling (GCN Dry Dry Desert's ptcl required).\nOnly one side is trickable/drivable, the other sides act as walls.\nThis object should not be scaled, as the pillar and the base are scaled from their own separate origins!",
         "aliases": ["Falling"],
-        "usages": ["GCN Dry Dry Desert"],
+        "usages": ["GCN Dry Dry Desert (28)"],
         "param_0": {
             "name": "Fall Delay",
-            "type": "time"
+            "type": "time",
+            "default": 0.0,
+            "samples": [0.0, 720.0, 1800.0, 2400.0, 3120.0, 3300.0, 4500.0, 5400.0]
         }
     },
     "4043": {
         "name": "MpBoard",
         "description": "",
         "aliases": ["Glider"],
-        "usages": ["3DS Music Park"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["3DS Music Park (2)"],
+        "param_0": {
+            "default": 420.0,
+            "samples": [60.0, 420.0]
+        },
+        "param_1": {
+            "default": 360.0,
+            "samples": [360.0]
+        },
+        "param_2": {
+            "default": 360.0,
+            "samples": [360.0]
+        }
     },
     "4044": {
         "name": "ExDash",
         "description": "",
+        "usages": ["U Shy Guy Falls (6)"]
     },
     "4048": {
         "name": "BDSandGeyser",
         "description": "",
-        "usages": ["U Bone Dry Dunes"],
+        "usages": ["U Bone-Dry Dunes (3)"],
         "param_0": {
             "name": "Initial Delay",
             "type": "time",
-            "default": 0
+            "default": 1000.0,
+            "samples": [1000.0, 2200.0, 3400.0]
         },
         "param_1": {
             "name": "Up Duration",
             "type": "time",
-            "default": 700
+            "default": 700.0,
+            "samples": [700.0]
         },
         "param_2": {
             "name": "Delay between rise",
             "type": "time",
-            "default": 2300
+            "default": 2300.0,
+            "samples": [2300.0]
         },
         "param_3": {
             "name": "Geyser Height",
-            "default": 400
+            "default": 400.0,
+            "samples": [400.0]
         }
     },
     "4050": {
         "name": "VolMovRoadPlus",
         "description": "",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {"name": "Shake speed"},
-        "param_3": {},
-        "param_4": {},
-        "param_5": {}
+        "param_0": {
+            "default": 55.0,
+            "samples": [55.0]
+        },
+        "param_1": {
+            "default": 25.0,
+            "samples": [25.0]
+        },
+        "param_2": {
+            "name": "Shake speed",
+            "default": 450.0,
+            "samples": [450.0]
+        },
+        "param_3": {
+            "default": 85.0,
+            "samples": [85.0]
+        },
+        "param_4": {
+            "default": 70.0,
+            "samples": [70.0]
+        },
+        "param_5": {
+            "default": 5.0,
+            "samples": [5.0]
+        },
+        "usages": ["Wii Grumble Volcano (1)"]
     },
     "4051": {
         "name": "VolMovRoad",
         "description": "",
-        "param_2": {"name": "Shake speed"},
-        "param_3": {},
-        "param_4": {},
-        "param_5": {}
+        "param_2": {
+            "name": "Shake speed",
+            "default": 420.0,
+            "samples": [420.0]
+        },
+        "param_3": {
+            "default": 85.0,
+            "samples": [85.0, 90.0]
+        },
+        "param_4": {
+            "default": 70.0,
+            "samples": [70.0]
+        },
+        "param_5": {
+            "default": 5.0,
+            "samples": [5.0]
+        },
+        "usages": ["Wii Grumble Volcano (2)"]
     },
     "4052": {
         "name": "VolcanoPiece",
         "description": "A sinking piece of road.",
-        "usages": ["Wii Grumble Volcano"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {},
+        "usages": ["Wii Grumble Volcano (16)"],
+        "param_0": {
+            "default": 103.0,
+            "samples": [38.0, 39.0, 41.0, 43.0, 54.0, 58.0, 61.0, 66.0, 68.0, 71.0, 72.0, 94.0, 99.0, 103.0, 107.0, 111.0]
+        },
+        "param_1": {
+            "default": 106.0,
+            "samples": [41.0, 42.0, 44.0, 46.0, 61.0, 65.0, 68.0, 73.0, 75.0, 78.0, 79.0, 106.0, 110.0, 115.0, 118.0, 122.0]
+        },
+        "param_2": {
+            "default": 118.0,
+            "samples": [44.0, 45.0, 48.0, 49.0, 68.0, 72.0, 75.0, 80.0, 82.0, 85.0, 86.0, 118.0, 122.0, 127.0, 130.0, 133.0]
+        },
+        "param_3": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
         "param_7": {
             "name": "Model Index",
             "type": "int",
-            "default": 0,
-            "minValue": 0
+            "default": 1.0,
+            "minValue": 0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0]
         }
     },
     "4055": {
         "name": "DiDomino",
         "description": "A brick structure that breaks when a wheel rolls into it.",
         "aliases": ["Wheel"],
-        "usages": ["U Thwomp Ruins"]
+        "usages": ["U Thwomp Ruins (1)"]
     },
     "4060": {
         "name": "DkScreamPillar",
         "description": "A screaming pillar whose breath affects gliders.",
         "aliases": ["Glider"],
-        "usages": ["3DS DK Jungle"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {},
-        "param_3": {},
-        "param_4": {}
+        "usages": ["3DS DK Jungle (3)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 200.0, 400.0]
+        },
+        "param_1": {
+            "default": 120.0,
+            "samples": [120.0]
+        },
+        "param_2": {
+            "default": 400.0,
+            "samples": [400.0]
+        },
+        "param_3": {
+            "default": 7.0,
+            "samples": [7.0]
+        },
+        "param_4": {
+            "default": 12.0,
+            "samples": [12.0]
+        }
     },
     "4061": {
         "name": "SmDash",
         "description": "",
+        "usages": ["U Mount Wario (8)"]
     },
     "4065": {
         "name": "ClockHandL2",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["DS Tick-Tock Clock (1)"],
+        "param_0": {
+            "default": 4000.0,
+            "samples": [4000.0]
+        },
+        "param_1": {
+            "default": 4150.0,
+            "samples": [4150.0]
+        },
+        "param_2": {
+            "default": 4600.0,
+            "samples": [4600.0]
+        }
     },
     "4066": {
         "name": "ClockHandS2",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "usages": ["DS Tick-Tock Clock (1)"],
+        "param_0": {
+            "default": 1250.0,
+            "samples": [1250.0]
+        },
+        "param_1": {
+            "default": 1400.0,
+            "samples": [1400.0]
+        },
+        "param_2": {
+            "default": 1850.0,
+            "samples": [1850.0]
+        }
     },
     "4068": {
         "name": "KoopaRoadR",
         "description": "A road that moves when the giant Bowser statue slams into it.",
-        "usages": ["U Bowser's Castle"]
+        "usages": ["U Bowser's Castle (1)"]
     },
     "4069": {
         "name": "KoopaRoadL",
         "description": "A road that moves when the giant Bowser statue slams into it.",
-        "usages": ["U Bowser's Castle"]
+        "usages": ["U Bowser's Castle (1)"]
     },
     "4070": {
         "name": "RRroadout",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "4071": {
         "name": "RRroadin",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "4072": {
         "name": "TtcBoard",
         "description": "",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 3000.0]
+        },
+        "param_1": {
+            "default": 3000.0,
+            "samples": [3000.0]
+        },
+        "param_2": {
+            "default": 3000.0,
+            "samples": [3000.0]
+        },
+        "usages": ["DS Tick-Tock Clock (2)"]
     },
     "4074": {
         "name": "SpikeBall",
         "description": "",
-        "usages": ["U Bowser's Castle"]
+        "usages": ["U Bowser's Castle (1)"]
     },
     "4075": {
         "name": "ClockGearArrow",
         "description": "",
-        "usages": ["DS Tick Tock Clock"],
-        "param_0": {}
+        "usages": ["DS Tick-Tock Clock (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
     },
     "4077": {
         "name": "N64RRoad1",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "4078": {
         "name": "N64RRoad2",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "4081": {
         "name": "DonutsRoadA",
         "description": "",
         "aliases": ["Bridge"],
-        "usages": ["SNES Donut Plains 3"]
+        "usages": ["SNES Donut Plains 3 (2)"]
     },
     "4082": {
         "name": "DonutsRoadB",
         "description": "",
         "aliases": ["Bridge"],
-        "usages": ["SNES Donut Plains 3"]
+        "usages": ["SNES Donut Plains 3 (2)"]
     },
     "4084": {
         "name": "BCCannon",
         "description": "",
-        "param_0": {},
-        "param_1": {},
-        "param_2": {}
+        "param_0": {
+            "default": 2190.0,
+            "samples": [2160.0, 2190.0, 2200.0, 2220.0, 2280.0, 2380.0]
+        },
+        "param_1": {
+            "default": 200.0,
+            "samples": [70.0, 200.0, 210.0, 260.0, 300.0, 350.0]
+        },
+        "param_2": {
+            "default": 3000.0,
+            "samples": [75.0, 80.0, 95.0, 100.0, 120.0, 130.0, 3000.0]
+        },
+        "usages": ["U Bowser's Castle (11)"]
     },
     "4085": {
         "name": "RRdash",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["U Rainbow Road (4)"]
     },
     "5002": {
         "name": "BumpingFlower",
         "description": "A flower that can be tricked off.",
-        "usages": ["3DS DK Jungle"]
+        "usages": ["3DS DK Jungle (1)"]
     },
     "5005": {
         "name": "WindMill",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (4)"]
     },
     "5014": {
         "name": "TreeAgb",
         "description": "",
+        "usages": ["GBA Mario Circuit (20)", "GCN Yoshi Circuit (8)"]
     },
     "5015": {
         "name": "TreeSnow",
         "description": "",
+        "usages": ["GCN Sherbet Land (152)", "U Mount Wario (96)"]
     },
     "5016": {
         "name": "TreeSph",
         "description": "",
         "aliases": ["Based"],
+        "usages": ["3DS Wuhu Town (60)", "GCN Yoshi Circuit (5)", "U Hyrule Circuit (6)", "U Mario Circuit (92)", "U Toad Harbor (36)", "_Other (1)"]
     },
     "5017": {
         "name": "Tree64A",
         "description": "",
+        "usages": ["N64 Royal Raceway (13)"]
     },
     "5019": {
         "name": "TreeTri",
-        "description": "",
+        "description": ""
     },
     "5020": {
         "name": "Tree64Deep",
         "description": "",
+        "usages": ["N64 Royal Raceway (8)"]
     },
     "5021": {
         "name": "WaterSurface",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (1)", "SNES Donut Plains 3 (2)", "Tour Los Angeles Laps (1)", "Tour Piranha Plant Cove (1)"]
     },
     "5022": {
         "name": "WaterBox",
         "description": "",
+        "usages": ["GCN Sherbet Land (4)", "Tour Rome Avanti (4)", "Tour Singapore Speedway (5)", "Tour Squeaky Clean Sprint (14)", "U Dolphin Shoals (10)", "_Other (16)"]
     },
     "5023": {
         "name": "FlagStartDossun",
         "description": "",
+        "usages": ["U Thwomp Ruins (1)"]
     },
     "5024": {
         "name": "FlagStartMario",
-        "description": "",
+        "description": ""
     },
     "5025": {
         "name": "FlagStartMooMoo",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (2)"]
     },
     "5026": {
         "name": "FlagStartAGB",
         "description": "",
+        "usages": ["GBA Mario Circuit (1)"]
     },
     "5027": {
         "name": "YachtG",
         "description": "",
+        "usages": ["Tour Los Angeles Laps (2)", "Tour Sydney Sprint (2)", "U Toad Harbor (7)"]
     },
     "5028": {
         "name": "YachtP",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (1)", "Tour Los Angeles Laps (2)", "Tour Sydney Sprint (2)", "U Toad Harbor (7)"]
     },
     "5029": {
         "name": "YachtR",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (4)", "Tour Los Angeles Laps (3)", "Tour Sydney Sprint (2)", "U Toad Harbor (9)"]
     },
     "5030": {
         "name": "YachtY",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (2)", "Tour Sydney Sprint (2)", "U Toad Harbor (8)"]
     },
     "5031": {
         "name": "HhDoor",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "5033": {
         "name": "HhChandelier",
         "description": "",
+        "usages": ["U TwistedMansion (3)"]
     },
     "5034": {
         "name": "HhMovingWall",
         "description": "",
+        "usages": ["U TwistedMansion (1)"]
     },
     "5041": {
         "name": "RotaryBoard",
         "description": "",
+        "usages": ["U Toad Harbor (8)"]
     },
     "5042": {
         "name": "FlagRope1",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (3)", "GCN Sherbet Land (10)", "Tour Sky-High Sundae (6)", "U Mario Circuit (16)", "U Toad Harbor (12)", "_Other (0)"]
     },
     "5044": {
         "name": "FlagTriangle1",
         "description": "",
+        "usages": ["DS Mario Circuit (5)", "N64 Royal Raceway (6)", "U Mario Circuit (10)", "U Mount Wario (6)", "U Toad Harbor (60)", "_Other (2)"]
     },
     "5047": {
         "name": "TreeCakeB",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (18)"]
     },
     "5049": {
         "name": "WindMillCake",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (3)"]
     },
     "5051": {
         "name": "MpTrumpet",
         "description": "",
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (3)"]
     },
     "5052": {
         "name": "MpTambourin",
         "description": "",
         "aliases": ["Instrument"],
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (2)"]
     },
     "5053": {
         "name": "MpSax",
         "description": "",
         "aliases": ["Instrument"],
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (6)"]
     },
     "5054": {
         "name": "MpSpeaker",
         "description": "",
         "aliases": ["Instrument"],
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (6)"]
     },
     "5056": {
         "name": "MpCymbal",
         "description": "",
         "aliases": ["Instrument"],
-        "usages": ["3DS Music Park"]
+        "usages": ["3DS Music Park (1)"]
     },
     "5057": {
         "name": "MpPiston",
         "description": "",
         "aliases": ["Instrument"],
-        "usages": ["3DS Music Park"],
-        "param_0": {}
+        "usages": ["3DS Music Park (18)"],
+        "param_0": {
+            "default": 39.0,
+            "samples": [39.0, 91.0]
+        }
     },
     "5058": {
         "name": "SearchLight",
         "description": "",
+        "usages": ["3DS Music Park (6)"]
     },
     "5059": {
         "name": "TollBar",
         "description": "",
+        "usages": ["U Toad Harbor (4)"]
     },
     "5060": {
         "name": "TreeCakeD",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (10)"]
     },
     "5062": {
         "name": "HhFan",
         "description": "",
+        "usages": ["U TwistedMansion (7)"]
     },
     "5063": {
         "name": "FlagTriangle2",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (6)", "U Mario Circuit (8)", "U Water Park (1)"]
     },
     "5064": {
         "name": "ExExcavator",
         "description": "",
+        "usages": ["U Shy Guy Falls (2)"]
     },
     "5070": {
         "name": "ClGun",
         "description": "",
+        "usages": ["U Cloudtop Cruise (1)"]
     },
     "5071": {
         "name": "ClBattleShip",
         "description": "",
+        "usages": ["U Cloudtop Cruise (1)"]
     },
     "5072": {
         "name": "Tree64Yoshi",
         "description": "",
+        "usages": ["N64 Yoshi Valley (68)"]
     },
     "5075": {
         "name": "BDSearchLight",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (1)"]
     },
     "5076": {
         "name": "BDFlagSquare1",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (2)"]
     },
     "5077": {
         "name": "BDWindmill",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (3)"]
     },
     "5078": {
         "name": "FlagTapestryDossun",
         "description": "",
+        "usages": ["U Thwomp Ruins (8)"]
     },
     "5079": {
         "name": "FlagTapestryPeach",
         "description": "",
+        "usages": ["U Mario Circuit (4)"]
     },
     "5080": {
         "name": "FlagTapestryMusic",
         "description": "",
+        "usages": ["3DS Music Park (18)"]
     },
     "5081": {
         "name": "FlagTriangle3",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (7)", "GCN Dry Dry Desert (8)", "SNES Mario Circuit 3 (3)", "U Cloudtop Cruise (3)", "U Sunshine Airport (6)", "_Other (1)"]
     },
     "5082": {
         "name": "TcMirrorBall",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": -7.0,
+            "samples": [-7.0]
+        },
+        "usages": ["U Electrodrome (1)"]
     },
     "5083": {
         "name": "Kanransya",
         "description": "Ferris Wheel",
         "aliases": ["Ferris Wheel"],
-        "usages": ["U Water Park"]
+        "usages": ["U Water Park (1)"]
     },
     "5084": {
         "name": "CoffeeCup",
         "description": "",
-        "usages": ["U Water Park"],
+        "usages": ["U Water Park (1)"],
         "param_0": {
             "name": "Cups in Circle",
-            "type": "int"
+            "type": "int",
+            "default": 5.0,
+            "samples": [5.0]
         }
     },
     "5085": {
         "name": "TreeSph_AddCol",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (2)", "3DS Wuhu Town (36)", "U Mario Circuit (20)"]
     },
     "5088": {
         "name": "TreeTriB",
         "description": "",
+        "usages": ["U TwistedMansion (22)"]
     },
     "5089": {
         "name": "TreeBush",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (10)", "GCN Yoshi Circuit (29)", "U Animal Crossing (Spring) (11)", "U Animal Crossing (Summer) (11)", "U Mario Circuit (26)", "_Other (2)"]
     },
     "5090": {
         "name": "TreeCityA",
         "description": "",
+        "usages": ["U Toad Harbor (50)"]
     },
     "5091": {
         "name": "APGuide",
         "description": "",
+        "usages": ["U Sunshine Airport (6)"]
     },
     "5093": {
         "name": "TreeCakeBB",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (18)"]
     },
     "5094": {
         "name": "TreeCakeBY",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (17)"]
     },
     "5095": {
         "name": "APCBelt",
         "description": "",
+        "usages": ["U Sunshine Airport (1)"]
     },
     "5096": {
         "name": "APSBelt",
         "description": "",
+        "usages": ["U Sunshine Airport (1)"]
     },
     "5097": {
         "name": "APTollBar",
         "description": "",
+        "usages": ["U Sunshine Airport (4)"]
     },
     "5098": {
         "name": "FlagTriangle4",
         "description": "",
+        "usages": ["U Water Park (3)"]
     },
     "5103": {
         "name": "WPTollBar",
         "description": "",
+        "usages": ["U Water Park (2)"]
     },
     "5104": {
         "name": "McGate",
         "description": "",
+        "usages": ["U Mario Circuit (2)"]
     },
     "5106": {
         "name": "DrumInside",
         "description": "",
+        "usages": ["DS Wario Stadium (3)", "U Mario Kart Stadium (5)"]
     },
     "5107": {
         "name": "FlagStadiumA",
         "description": "",
+        "usages": ["U Mario Kart Stadium (4)"]
     },
     "5108": {
         "name": "FlagStadiumB",
         "description": "",
+        "usages": ["U Mario Kart Stadium (5)"]
     },
     "5109": {
         "name": "FlagStadiumC",
         "description": "",
+        "usages": ["U Mario Kart Stadium (8)"]
     },
     "5110": {
         "name": "ClTrampoline",
         "description": "",
+        "usages": ["U Cloudtop Cruise (2)"]
     },
     "5111": {
         "name": "SmHelicopter",
         "description": "",
+        "usages": ["U Mount Wario (1)"]
     },
     "5112": {
         "name": "FcGallery",
         "description": "",
-        "param_7": {}
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "usages": ["U Mario Kart Stadium (1)"]
     },
     "5114": {
         "name": "AccelRing",
         "description": "A ring that gives a speed boost when driven through.",
         "aliases": ["Gate"],
-        "param_0": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "usages": ["U Mount Wario (7)"]
     },
     "5115": {
         "name": "RacingPole",
         "description": "",
+        "usages": ["U Mount Wario (10)"]
     },
     "5116": {
         "name": "TechnoStepGreen",
         "description": "",
-        "param_7": {}
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0]
+        },
+        "usages": ["U Electrodrome (5)"]
     },
     "5117": {
         "name": "TechnoStepRed",
         "description": "",
-        "param_7": {}
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0]
+        },
+        "usages": ["U Electrodrome (5)"]
     },
     "5118": {
         "name": "BarrelCannon",
         "description": "",
+        "usages": ["N64 Yoshi Valley (2)", "Wii Maple Treeway (1)"]
     },
     "5119": {
         "name": "OcRing",
         "description": "A ring that gives a speed boost when driven through.",
         "aliases": ["Gate"],
-        "usages": ["U Dolphin Shoals"]
+        "usages": ["U Dolphin Shoals (3)"]
     },
     "5120": {
         "name": "APPropeller",
         "description": "",
+        "usages": ["U Sunshine Airport (4)"]
     },
     "5121": {
         "name": "FlagSquareAP",
         "description": "",
+        "usages": ["U Sunshine Airport (8)"]
     },
     "5122": {
         "name": "FlagTriangle5",
         "description": "",
+        "usages": ["U Sunshine Airport (4)"]
     },
     "5124": {
         "name": "ClBattleShipS",
         "description": "",
+        "usages": ["GBA Sky Garden (4)", "U Cloudtop Cruise (3)"]
     },
     "5125": {
         "name": "FlagTapestryFc",
         "description": "",
+        "usages": ["U Mario Kart Stadium (5)"]
     },
     "5130": {
         "name": "CakeCannon",
         "description": "",
+        "usages": ["U Sweet Sweet Canyon (1)"]
     },
     "5131": {
         "name": "FlagTapestryWp",
         "description": "",
+        "usages": ["U Water Park (14)"]
     },
     "5132": {
         "name": "GuardrailRSpot",
         "description": "",
+        "usages": ["U Mario Circuit (8)"]
     },
     "5133": {
         "name": "ExExcavatorBig",
         "description": "",
+        "usages": ["U Shy Guy Falls (1)"]
     },
     "5134": {
         "name": "ClPropeller",
         "description": "",
+        "usages": ["U Cloudtop Cruise (13)"]
     },
     "5136": {
         "name": "BDRope",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (2)"]
     },
     "5137": {
         "name": "BDCloth",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (6)"]
     },
     "5138": {
         "name": "GearDecoA",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (12)"]
     },
     "5139": {
         "name": "GearDecoB",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (6)"]
     },
     "5140": {
         "name": "GearDecoC",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (7)"]
     },
     "5141": {
         "name": "TcStarSpeaker",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": -8.0,
+            "samples": [-8.0]
+        },
+        "usages": ["U Electrodrome (8)"]
     },
     "5142": {
         "name": "TcSpeaker",
         "description": "",
+        "usages": ["U Electrodrome (12)"]
     },
     "5145": {
         "name": "GearDecoD",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)"]
     },
     "5146": {
         "name": "GearDecoE",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)"]
     },
     "5147": {
         "name": "TcDisplay",
         "description": "",
+        "usages": ["U Electrodrome (3)"]
     },
     "5155": {
         "name": "GearDecoF",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (10)"]
     },
     "5156": {
         "name": "GearDecoG",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (12)"]
     },
     "5157": {
         "name": "ClockSpring",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (2)"]
     },
     "5161": {
         "name": "TcDisplayR",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "5162": {
         "name": "TcSoundRoadG",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 39.0,
+            "samples": [39.0]
+        },
+        "usages": ["U Electrodrome (1)"]
     },
     "5163": {
         "name": "TcSoundRoadR",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 40.0,
+            "samples": [40.0]
+        },
+        "usages": ["U Electrodrome (1)"]
     },
     "5165": {
         "name": "TreeSnow_AddCol",
         "description": "",
+        "usages": ["U Mount Wario (20)"]
     },
     "5166": {
         "name": "TreeCityACol",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (2)"]
     },
     "5167": {
         "name": "FlagStadiumWarioC",
         "description": "",
+        "usages": ["DS Wario Stadium (7)"]
     },
     "5168": {
         "name": "FlagStadiumWarioA",
         "description": "",
+        "usages": ["DS Wario Stadium (12)"]
     },
     "5169": {
         "name": "FlagStadiumWarioB",
         "description": "",
+        "usages": ["DS Wario Stadium (9)"]
     },
     "5170": {
         "name": "FlagTapestryWs",
         "description": "",
+        "usages": ["DS Wario Stadium (9)"]
     },
     "5171": {
         "name": "SlRopeL",
         "description": "",
+        "usages": ["GCN Sherbet Land (16)"]
     },
     "5172": {
         "name": "SlRopeM",
         "description": "",
+        "usages": ["GCN Sherbet Land (14)"]
     },
     "5173": {
         "name": "FlagTapestrySl",
         "description": "",
+        "usages": ["GCN Sherbet Land (44)"]
     },
     "5174": {
         "name": "GravityBox",
         "description": "",
+        "usages": ["3DS Rainbow Road (3)", "Sw Lunar Colony (6)", "U Big Blue (9)", "U Mute City (5)", "Wii Rainbow Road (12)", "_Other (2)"]
     },
     "5175": {
         "name": "FlagStartSnow",
         "description": "",
+        "usages": ["U Mount Wario (1)"]
     },
     "5176": {
         "name": "N64RAccelRing",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "usages": ["N64 Rainbow Road (7)"]
     },
     "5177": {
         "name": "N64RCheck",
         "description": "",
+        "usages": ["N64 Rainbow Road (2)"]
     },
     "5178": {
         "name": "N64RStart",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "5179": {
         "name": "SwanBoatR",
         "description": "",
+        "usages": ["N64 Royal Raceway (5)"]
     },
     "5180": {
         "name": "Tire",
@@ -1944,204 +2784,256 @@
         "param_7": {
             "name": "Tire Stack Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
-        }
+            "default": 1.0,
+            "minValue": 1,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        },
+        "usages": ["3DS Toad Circuit (2)", "GBA Mario Circuit (22)", "GCN Waluigi Stadium (16)", "GCN Yoshi Circuit (1)"]
     },
     "5181": {
         "name": "SwanBoatB",
         "description": "",
+        "usages": ["N64 Royal Raceway (3)"]
     },
     "5182": {
         "name": "WaterPlantA",
         "description": "",
+        "usages": ["3DS DK Jungle (5)", "GCN Dry Dry Desert (4)"]
     },
     "5183": {
         "name": "WaterPlantB",
         "description": "",
+        "usages": ["3DS DK Jungle (12)", "GCN Dry Dry Desert (13)"]
     },
     "5184": {
         "name": "FlagTapestryPs",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (4)"]
     },
     "5185": {
         "name": "WPBoatA",
         "description": "",
+        "usages": ["U Water Park (4)"]
     },
     "5186": {
         "name": "WPBoatB",
         "description": "",
+        "usages": ["U Water Park (3)"]
     },
     "5187": {
         "name": "WPBoatC",
         "description": "",
+        "usages": ["U Water Park (4)"]
     },
     "5188": {
         "name": "N64RAccelRingAir",
         "description": "A flying ring that gives a speed boost when driven through.",
         "aliases": ["Gate"],
-        "usages": ["N64 Rainbow Road"],
-        "param_0": {}
+        "usages": ["3DS Rainbow Road (11)", "N64 Rainbow Road (4)"],
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        }
     },
     "5189": {
         "name": "N64RStageSet",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "5190": {
         "name": "UltraArm",
         "description": "",
+        "usages": ["GBA Mario Circuit (1)"]
     },
     "5192": {
         "name": "ClockBell",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)"]
     },
     "5193": {
         "name": "Tree64Middle",
         "description": "",
+        "usages": ["N64 Royal Raceway (4)"]
     },
     "5194": {
         "name": "Tree64Light",
         "description": "",
+        "usages": ["N64 Royal Raceway (5)"]
     },
     "5195": {
         "name": "FlagPeachCircuit",
         "description": "",
+        "usages": ["N64 Royal Raceway (1)"]
     },
     "5196": {
         "name": "MilkTank",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (26)"]
     },
     "5198": {
         "name": "StrawRoll",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (25)"]
     },
     "5200": {
         "name": "ClockArm",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (6)"]
     },
     "5201": {
         "name": "ClockCylinder",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)"]
     },
     "5202": {
         "name": "BCGate",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "5203": {
         "name": "BCElevator",
         "description": "",
+        "usages": ["U Bowser's Castle (2)"]
     },
     "5204": {
         "name": "BCEngine",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "5205": {
         "name": "BCFlag",
         "description": "",
+        "usages": ["U Bowser's Castle (10)"]
     },
     "5207": {
         "name": "BCChain",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "5210": {
         "name": "TreeDD",
         "description": "",
+        "usages": ["GCN Dry Dry Desert (54)"]
     },
     "5217": {
         "name": "TreeDonuts",
         "description": "",
+        "usages": ["SNES Donut Plains 3 (118)"]
     },
     "5218": {
         "name": "Tree64DeepCol",
         "description": "",
+        "usages": ["N64 Royal Raceway (1)"]
     },
     "5219": {
         "name": "Tree64MiddleCol",
         "description": "",
+        "usages": ["N64 Royal Raceway (1)"]
     },
     "5220": {
         "name": "Tree64LightCol",
         "description": "",
+        "usages": ["N64 Royal Raceway (2)"]
     },
     "5221": {
         "name": "TreePukupuku",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (24)"]
     },
     "5222": {
         "name": "ConnectBoard",
         "description": "",
+        "usages": ["N64 Yoshi Valley (1)"]
     },
     "5223": {
         "name": "SlRedSpot",
         "description": "",
+        "usages": ["GCN Sherbet Land (20)"]
     },
     "5224": {
         "name": "BDFlagSquare2",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (2)"]
     },
     "5225": {
         "name": "FlagStartPukupuku",
         "description": "",
+        "usages": ["DS Cheep Cheep Beach (1)"]
     },
     "5227": {
         "name": "SpinTurboBar_BD",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (5)"]
     },
     "5228": {
         "name": "FlagSquare1",
         "description": "",
+        "usages": ["GBA Mario Circuit (6)"]
     },
     "5229": {
         "name": "WsGate",
         "description": "",
+        "usages": ["DS Wario Stadium (1)"]
     },
     "5230": {
         "name": "PeachBell",
         "description": "",
+        "usages": ["N64 Royal Raceway (5)"]
     },
     "5231": {
         "name": "SpinTurboBar_TC",
         "description": "",
+        "usages": ["GCN Waluigi Stadium (2)", "Tour Merry Mountain (6)", "U Electrodrome (5)"]
     },
     "5232": {
         "name": "SpinTurboBar_AP",
         "description": "",
+        "usages": ["U Sunshine Airport (4)", "Wii Koopa Cape (2)"]
     },
     "5234": {
         "name": "OceanWaterPlantA",
         "description": "",
+        "usages": ["U Dolphin Shoals (12)"]
     },
     "5235": {
         "name": "OceanWaterPlantB",
         "description": "",
+        "usages": ["U Dolphin Shoals (29)"]
     },
     "5236": {
         "name": "RRstationA",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "5237": {
         "name": "RRstationB",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "5238": {
         "name": "RRstationC",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "5239": {
         "name": "RRguide",
         "description": "",
+        "usages": ["U Rainbow Road (10)"]
     },
     "5240": {
         "name": "RRring",
         "description": "",
+        "usages": ["U Rainbow Road (3)"]
     },
     "5241": {
         "name": "RRseat",
         "description": "",
+        "usages": ["Sw Lunar Colony (36)", "U Rainbow Road (14)"]
     },
     "5242": {
         "name": "WindMillSmall",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (2)"]
     },
     "5244": {
         "name": "TireR",
@@ -2149,9 +3041,11 @@
         "param_7": {
             "name": "Tire Stack Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
-        }
+            "default": 1.0,
+            "minValue": 1,
+            "samples": [1.0, 2.0, 3.0]
+        },
+        "usages": ["3DS Toad Circuit (3)", "GBA Mario Circuit (5)", "GCN Waluigi Stadium (11)", "GCN Yoshi Circuit (1)"]
     },
     "5245": {
         "name": "TireW",
@@ -2159,139 +3053,202 @@
         "param_7": {
             "name": "Tire Stack Count",
             "type": "int",
-            "default": 1,
-            "minValue": 1
-        }
+            "default": 1.0,
+            "minValue": 1,
+            "samples": [1.0, 2.0, 3.0]
+        },
+        "usages": ["3DS Toad Circuit (5)", "GBA Mario Circuit (26)", "GCN Yoshi Circuit (3)"]
     },
     "5246": {
         "name": "PsFan",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (2)"]
     },
     "5247": {
         "name": "TcMoveLight",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "5248": {
         "name": "Weathercock",
         "description": "",
+        "usages": ["U Hyrule Circuit (1)", "U TwistedMansion (1)", "Wii Moo Moo Meadows (4)"]
     },
     "5249": {
         "name": "RRstartring",
         "description": "",
+        "usages": ["U Rainbow Road (2)"]
     },
     "5250": {
         "name": "TcChandelier",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "5251": {
         "name": "FlagMusicSwing",
         "description": "",
+        "usages": ["3DS Music Park (6)"]
     },
     "5252": {
         "name": "SherbetPlantA",
         "description": "",
+        "usages": ["GCN Sherbet Land (22)"]
     },
     "5253": {
         "name": "SherbetPlantB",
         "description": "",
+        "usages": ["GCN Sherbet Land (44)"]
     },
     "5254": {
         "name": "FlagTriangle3Y",
         "description": "",
+        "usages": ["GBA Mario Circuit (3)"]
     },
     "5255": {
         "name": "N64RStageSet2",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "5256": {
         "name": "N64RStar",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "5257": {
         "name": "TcChandelierS",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "5258": {
         "name": "TcChandelierM",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "5259": {
         "name": "WindMillB",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (4)"]
     },
     "5261": {
         "name": "SpinTurboBar_RR",
         "description": "",
+        "usages": ["U Rainbow Road (6)", "Wii Rainbow Road (2)"]
     },
     "5262": {
         "name": "CmnDashBoard",
-        "description": "",
+        "description": ""
     },
     "5263": {
         "name": "McJump",
         "description": "",
+        "usages": ["U Mario Circuit (1)"]
     },
     "5265": {
         "name": "MmJump",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (1)"]
     },
     "5266": {
         "name": "KhJump",
         "description": "",
+        "usages": ["N64 Toad's Turnpike (1)"]
     },
     "5267": {
         "name": "SmFan",
         "description": "",
+        "usages": ["U Mount Wario (6)"]
     },
     "5268": {
         "name": "BCParts",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "5269": {
         "name": "ClGuide",
         "description": "",
+        "usages": ["U Cloudtop Cruise (12)"]
     },
     "5270": {
         "name": "BCPiston",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "5271": {
         "name": "BCBattleShipS",
         "description": "",
+        "usages": ["GBA Sky Garden (4)", "U Bowser's Castle (1)"]
     },
     "5272": {
         "name": "SearchLightNoClip",
         "description": "",
+        "usages": ["3DS Music Park (2)"]
     },
     "5273": {
         "name": "RRbox",
         "description": "",
+        "usages": ["U Rainbow Road (8)"]
     },
     "5274": {
         "name": "McKart",
         "description": "",
+        "usages": ["U Mario Circuit (1)", "U Mario Kart Stadium (1)"]
     },
     "5275": {
         "name": "TreeSphB",
         "description": "",
+        "usages": ["U Water Park (34)", "Wii Moo Moo Meadows (70)"]
     },
     "5276": {
         "name": "CiJump",
         "description": "",
+        "usages": ["U Toad Harbor (1)"]
     },
     "5277": {
         "name": "TreeSphB_AddCol",
         "description": "",
+        "usages": ["U Water Park (9)", "Wii Moo Moo Meadows (6)"]
     },
     "5278": {
         "name": "Holography",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "5279": {
         "name": "ChairliftNoMove",
         "description": "",
-        "param_0": {},
-        "param_2": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_2": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "usages": ["U Mount Wario (4)"]
+    },
+    "5409": {
+        "name": "TS_PaperMC",
+        "usages": ["U Mario Circuit (1)"]
+    },
+    "5410": {
+        "name": "TS_PaperSM",
+        "usages": ["U Mount Wario (1)"]
+    },
+    "5411": {
+        "name": "TS_PaperT",
+        "usages": ["U Electrodrome (1)"]
+    },
+    "5412": {
+        "name": "TS_PaperFC",
+        "usages": ["U Mario Kart Stadium (1)"]
+    },
+    "5413": {
+        "name": "TS_PaperWP",
+        "usages": ["U Water Park (1)"]
+    },
+    "5414": {
+        "name": "TS_PaperPC",
+        "usages": ["N64 Royal Raceway (1)"]
     },
     "6002": {
         "name": "TestStart",
@@ -2299,9 +3256,11 @@
         "param_7": {
             "name": "Spawn Index",
             "type": "int",
-            "default": 0,
-            "minValue": 0
-        }
+            "default": 0.0,
+            "minValue": 0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0]
+        },
+        "usages": ["GCN Luigi's Mansion (42)", "Sw Battle Stadium (42)", "Sw Dragon Palace (48)", "Sw Urchin Underpass (18)", "Tour Rome Avanti (10)", "_Other (76)"]
     },
     "6003": {
         "name": "Start",
@@ -2309,197 +3268,240 @@
         "param_7": {
             "name": "Spawn Index",
             "type": "int",
-            "default": 0,
-            "minValue": 0
-        }
+            "default": 0.0,
+            "minValue": 0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0]
+        },
+        "usages": ["3DS Wuhu Town (54)", "GCN Luigi's Mansion (54)", "SNES Battle Course 1 (54)", "Sw Battle Stadium (54)", "Sw Urchin Underpass (54)", "_Other (103)"]
     },
     "6004": {
         "name": "Sun",
         "description": "",
+        "usages": ["U Cloudtop Cruise (1)", "U Thwomp Ruins (1)", "U Wild Woods (1)"]
     },
     "6005": {
         "name": "Moon",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)", "U Electrodrome (1)"]
     },
     "6006": {
         "name": "Sunset",
-        "description": "",
+        "description": ""
     },
     "6008": {
         "name": "SunInf",
         "description": "",
+        "usages": ["SNES Battle Course 1 (6)", "Sw Dragon Palace (6)", "Sw Lunar Colony (6)", "Sw Sweet Sweet Kingdom (6)", "Sw Urchin Underpass (6)", "_Other (43)"]
     },
     "6009": {
         "name": "SunInfY",
         "description": "",
+        "usages": ["3DS Wuhu Town (6)", "GCN Yoshi Circuit (1)", "Sw Battle Stadium (6)", "U Mario Circuit (2)", "U Toad Harbor (2)", "_Other (7)"]
     },
     "6010": {
         "name": "MoonInf",
         "description": "",
+        "usages": ["GBA Boo Lake (1)", "GCN Luigi's Mansion (6)", "GCN Sherbet Land (2)", "N64 Toad's Turnpike (2)", "Tour New York Minute (1)", "_Other (9)"]
     },
     "6011": {
         "name": "MoonInfY",
-        "description": "",
+        "description": ""
     },
     "6012": {
         "name": "SunsetInf",
         "description": "",
+        "usages": ["GBA Riverside Park (1)", "N64 Kalmari Desert (1)", "SNES Mario Circuit 3 (1)", "Tour Bangkok Rush (1)", "Tour Paris Promenade (1)", "_Other (4)"]
     },
     "6013": {
         "name": "SunsetInfY",
         "description": "",
+        "usages": ["N64 Yoshi Valley (2)", "U Dragon Driftway (1)"]
     },
     "6014": {
         "name": "Moon2Inf",
         "description": "",
+        "usages": ["Tour Merry Mountain (1)", "U Mario Kart Stadium (1)"]
     },
     "6015": {
         "name": "Moon2InfY",
-        "description": "",
+        "description": ""
     },
     "7005": {
         "name": "VR64Highway",
         "description": "",
+        "usages": ["N64 Toad's Turnpike (2)"]
     },
     "7006": {
         "name": "VRfair",
-        "description": "",
+        "description": ""
     },
     "7008": {
         "name": "VRagbMario",
         "description": "",
+        "usages": ["GBA Mario Circuit (1)"]
     },
     "7009": {
         "name": "VR64Peach",
         "description": "",
+        "usages": ["N64 Royal Raceway (1)"]
     },
     "7010": {
         "name": "VRHorror",
         "description": "",
+        "usages": ["GCN Luigi's Mansion (6)", "U TwistedMansion (1)"]
     },
     "7011": {
         "name": "VRCake",
         "description": "",
+        "usages": ["Tour Sky-High Sundae (1)", "U Sweet Sweet Canyon (1)"]
     },
     "7012": {
         "name": "VRcloudSea",
-        "description": "",
+        "description": ""
     },
     "7013": {
         "name": "VRWaterPark",
         "description": "",
+        "usages": ["3DS DK Jungle (1)", "Sw Battle Stadium (6)", "U Animal Crossing (Spring) (1)", "U Water Park (1)"]
     },
     "7014": {
         "name": "VRFirst",
         "description": "",
+        "usages": ["U Mario Kart Stadium (1)"]
     },
     "7015": {
         "name": "VRAirport",
         "description": "",
+        "usages": ["U Sunshine Airport (1)"]
     },
     "7016": {
         "name": "VRTechno",
         "description": "",
+        "usages": ["U Electrodrome (1)"]
     },
     "7017": {
         "name": "VRSnowMt",
         "description": "",
+        "usages": ["U Mount Wario (1)"]
     },
     "7018": {
         "name": "VRCloud",
         "description": "",
+        "usages": ["U Cloudtop Cruise (1)"]
     },
     "7019": {
         "name": "VRDesert",
         "description": "",
+        "usages": ["U Bone-Dry Dunes (1)", "Wii Wario's Gold Mine (1)"]
     },
     "7020": {
         "name": "VRExpert",
         "description": "",
+        "usages": ["Sw Dragon Palace (6)", "U Shy Guy Falls (1)"]
     },
     "7021": {
         "name": "VRCity",
         "description": "",
+        "usages": ["U Toad Harbor (2)"]
     },
     "7022": {
         "name": "VRDossun",
         "description": "",
+        "usages": ["U Thwomp Ruins (1)"]
     },
     "7023": {
         "name": "VRMario",
         "description": "",
+        "usages": ["U Mario Circuit (2)"]
     },
     "7024": {
         "name": "VR64Yoshi",
         "description": "",
+        "usages": ["N64 Yoshi Valley (2)"]
     },
     "7025": {
         "name": "VRMenu",
         "description": "",
+        "usages": ["Menu (1)"]
     },
     "7026": {
         "name": "VRStorm",
         "description": "",
+        "usages": ["Wii Grumble Volcano (1)"]
     },
     "7027": {
         "name": "VRGcDesert",
         "description": "",
+        "usages": ["GCN Dry Dry Desert (2)"]
     },
     "7028": {
         "name": "VRWiiMoo",
         "description": "",
+        "usages": ["Wii Moo Moo Meadows (2)"]
     },
     "7029": {
         "name": "VRCosmos",
         "description": "",
+        "usages": ["3DS Music Park (1)"]
     },
     "7030": {
         "name": "VRCustomizer",
-        "description": "",
+        "description": ""
     },
     "7031": {
         "name": "VRWarioStadium",
         "description": "",
+        "usages": ["DS Wario Stadium (1)"]
     },
     "7032": {
         "name": "VRG64Rainbow",
         "description": "",
+        "usages": ["N64 Rainbow Road (1)"]
     },
     "7033": {
         "name": "VRRainbowRoad",
         "description": "",
+        "usages": ["U Rainbow Road (1)"]
     },
     "7034": {
         "name": "VRClock",
         "description": "",
+        "usages": ["DS Tick-Tock Clock (1)", "U Super Bell Subway (1)"]
     },
     "7035": {
         "name": "VROcean",
         "description": "",
+        "usages": ["U Dolphin Shoals (1)"]
     },
     "7036": {
         "name": "VRSherbet",
         "description": "",
+        "usages": ["GCN Sherbet Land (2)", "U Animal Crossing (Winter) (1)"]
     },
     "7037": {
         "name": "VRDonuts",
         "description": "",
+        "usages": ["SNES Battle Course 1 (6)", "SNES Donut Plains 3 (2)"]
     },
     "7038": {
         "name": "VRPackunS",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (1)"]
     },
     "7039": {
         "name": "VRPukuB",
         "description": "",
+        "usages": ["3DS Wuhu Town (6)", "DS Cheep Cheep Beach (1)"]
     },
     "7040": {
         "name": "VRBowser",
         "description": "",
+        "usages": ["U Bowser's Castle (1)"]
     },
     "8001": {
         "name": "ColCylinder",
         "description": "",
+        "usages": ["3DS Piranha Plant Slide (1)", "3DS Rainbow Road (2)", "GBA Riverside Park (17)", "Tour Ninja Hideaway (5)"]
     },
     "8008": {
         "name": "StartEx",
@@ -2507,79 +3509,129 @@
         "param_0": {
             "name": "Spawn Index",
             "type": "int",
-            "default": 0,
-            "minValue": 0
-        }
+            "default": 1.0,
+            "minValue": 0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0]
+        },
+        "usages": ["GCN DK Mountain (12)", "Tour Ninja Hideaway (12)", "Tour Sky-High Sundae (12)", "Tour Squeaky Clean Sprint (12)", "Tour Sydney Sprint (12)", "_Other (4)"]
     },
     "8009": {
         "name": "ColCylinderStone",
-        "description": "",
+        "description": ""
     },
     "8010": {
         "name": "ColCylinderWood",
         "description": "",
+        "usages": ["N64 Kalmari Desert (30)", "Sw Urchin Underpass (24)", "Tour London Loop (3)", "U Toad Harbor (20)", "U TwistedMansion (12)", "_Other (0)"]
     },
     "8011": {
         "name": "ColCylinderMetal",
         "description": "",
+        "usages": ["Tour Bangkok Rush (6)", "Tour Sydney Sprint (10)", "U Rainbow Road (11)", "U Toad Harbor (10)", "Wii Mushroom Gorge (12)", "_Other (3)"]
     },
     "8014": {
         "name": "CmnWaterCurrent_NoMdl",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 40.0,
+            "samples": [5.0, 40.0]
+        },
+        "param_1": {
+            "default": 20.0,
+            "samples": [5.0, 20.0]
+        },
+        "usages": ["3DS Piranha Plant Slide (3)", "U Animal Crossing (Autumn) (1)", "U Animal Crossing (Spring) (1)", "U Animal Crossing (Summer) (1)", "Wii Coconut Mall (2)", "_Other (1)"],
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 450.0]
+        }
     },
     "8015": {
         "name": "CmnWaterCurrent_NoEff",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 120.0,
+            "samples": [20.0, 50.0, 60.0, 120.0]
+        },
+        "param_1": {
+            "default": 5.0,
+            "samples": [5.0, 10.0, 20.0, 25.0]
+        },
+        "usages": ["DS Peach Gardens (4)", "GCN Dry Dry Desert (6)", "U Dolphin Shoals (3)", "U TwistedMansion (1)"]
     },
     "8016": {
         "name": "ColSpinDash",
-        "description": "",
+        "description": ""
     },
     "8017": {
         "name": "ColCylinderGum",
         "description": "",
+        "usages": ["3DS Wuhu Town (12)", "U Sunshine Airport (12)"]
     },
     "8021": {
         "name": "RRsat",
         "description": "",
+        "usages": ["U Rainbow Road (3)"]
     },
     "8022": {
         "name": "N64RCoin",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0]
+        },
+        "param_1": {
+            "default": 2.0,
+            "samples": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0]
+        },
+        "usages": ["N64 Rainbow Road (45)"]
     },
     "8024": {
         "name": "ColLeafBox",
         "description": "",
+        "usages": ["3DS DK Jungle (6)"]
     },
     "8025": {
         "name": "NoteArea",
         "description": "",
-        "param_0": {}
+        "param_0": {
+            "default": 102.0,
+            "samples": [102.0]
+        },
+        "usages": ["3DS Music Park (1)"]
     },
     "8026": {
         "name": "ShortCutBox",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        },
+        "usages": ["DS Tick-Tock Clock (4)", "SNES Rainbow Road (2)", "U Cloudtop Cruise (2)", "U Ice Ice Outpost (6)", "U Thwomp Ruins (2)", "_Other (0)"]
     },
     "8029": {
         "name": "Adjuster200cc",
         "description": "",
-        "param_0": {},
-        "param_1": {}
+        "param_0": {
+            "default": 15.0,
+            "samples": [0.5, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 12.0, 13.0, 14.0, 15.0, 16.0, 18.0, 20.0, 24.0, 25.0, 28.0, 30.0, 35.0, 50.0]
+        },
+        "param_1": {
+            "default": 15.0,
+            "samples": [0.5, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 12.0, 13.0, 14.0, 15.0, 16.0, 18.0, 20.0, 24.0, 25.0, 28.0, 30.0, 50.0]
+        },
+        "usages": ["3DS Rock Rock Mountain (10)", "Tour Athens Dash (15)", "Tour Rome Avanti (13)", "Tour Sydney Sprint (11)", "Wii Coconut Mall (11)", "_Other (61)"]
     },
     "9006": {
         "name": "KaraPillarBase",
-        "description": "",
+        "description": ""
     },
     "9007": {
         "name": "ItemBoxFont",
-        "description": "",
+        "description": ""
     }
 }

@@ -1,10 +1,274 @@
 {
+    "1009": {
+        "name": "PylonY",
+        "usages": ["SNES Battle Course 1 (24)", "Wii Daisy Circuit (5)"],
+        "versionU": -1
+    },
     "1013": {
         "name": "ItemBox",
+        "usages": ["SNES Battle Course 1 (168)", "Sw Battle Stadium (158)", "Sw Dragon Palace (175)", "Sw Lunar Colony (178)", "Sw Urchin Underpass (166)", "_Other (102)"],
         "param_0": {
-            "name": "Is Double",
-            "type": "bool",
+            "name": "Box Type",
+            "description": "The type of item box. A value of '2' is only used in the Bob-Omb Blast Battle mode, and the Shine Thief mode in GCN Luigi's Mansion. These item boxes only become double item boxes once the timer hits below 01:00.000",
+            "type": "enum",
             "versionU": -1,
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0],
+            "enum": {
+                "0": "Single",
+                "1": "Double",
+                "2": "Double (<1 Minute left in Battle)"
+            },
+        }
+    },
+    "1178": {
+        "name": "TS_Bunker",
+        "usages": ["Sw Urchin Underpass (62)"],
+        "versionU": -1
+    },
+    "1179": {
+        "name": "TS_CmnJerry",
+        "usages": ["Sw Urchin Underpass (60)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1180": {
+        "name": "TS_PylonG",
+        "usages": ["GBA Sunset Wilds (5)", "SNES Battle Course 1 (24)"],
+        "versionU": -1
+    },
+    "1181": {
+        "name": "TS_Teresa",
+        "usages": ["GBA Boo Lake (5)", "GCN Luigi's Mansion (18)"],
+        "versionU": -1,
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 2.0, 4.0]
+        },
+        "param_2": {
+            "default": 0.0,
+            "samples": [0.0, 400.0, 800.0, 900.0]
+        }
+    },
+    "1182": {
+        "name": "TS_MoonToadA",
+        "usages": ["Sw Lunar Colony (78)"],
+        "versionU": -1,
+        "param_1": {
+            "default": 1.0,
+            "samples": [0.0, 1.0]
+        }
+    },
+    "1183": {
+        "name": "TS_MoonToadB",
+        "usages": ["Sw Lunar Colony (84)"],
+        "versionU": -1,
+        "param_1": {
+            "default": 1.0,
+            "samples": [0.0, 1.0, 2.0]
+        }
+    },
+    "1184": {
+        "name": "TS_Shouji",
+        "usages": ["Sw Dragon Palace (108)"],
+        "versionU": -1
+    },
+    "1186": {
+        "name": "TS_Shine",
+        "usages": ["3DS Wuhu Town (1)", "GCN Luigi's Mansion (1)", "SNES Battle Course 1 (1)", "Sw Battle Stadium (1)", "Sw Urchin Underpass (1)", "_Other (3)"],
+        "versionU": -1
+    },
+    "1187": {
+        "name": "TS_CmnNokonokoDojo",
+        "usages": ["Sw Dragon Palace (72)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0]
+        }
+    },
+    "1188": {
+        "name": "TS_Sparrow",
+        "usages": ["Sw Urchin Underpass (12)", "Tour Tokyo Blur (1)", "Wii Maple Treeway (1)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0]
+        },
+        "param_1": {
+            "default": 0.0,
+            "samples": [0.0, 2.0]
+        }
+    },
+    "1190": {
+        "name": "TS_HelicopterBS",
+        "usages": ["Sw Battle Stadium (6)"],
+        "versionU": -1
+    },
+    "1191": {
+        "name": "TS_ClownBS",
+        "usages": ["Sw Battle Stadium (12)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 1.0,
+            "samples": [1.0, 2.0]
+        }
+    },
+    "3028": {
+        "name": "TS_TruckDekaLine",
+        "usages": ["Sw Urchin Underpass (18)"],
+        "versionU": -1
+    },
+    "3029": {
+        "name": "TS_CarDekaLine",
+        "usages": ["Sw Urchin Underpass (18)"],
+        "versionU": -1
+    },
+    "4119": {
+        "name": "TS_WuhuAirship",
+        "usages": ["3DS Wuhu Town (6)"],
+        "versionU": -1
+    },
+    "4120": {
+        "name": "TS_FlagSquareB1",
+        "usages": ["SNES Battle Course 1 (48)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
+        }
+    },
+    "5390": {
+        "name": "TS_WuhuBell",
+        "usages": ["3DS Wuhu Town (6)"],
+        "versionU": -1
+    },
+    "5391": {
+        "name": "TS_FlagDojo",
+        "usages": ["Sw Dragon Palace (36)"],
+        "versionU": -1
+    },
+    "5393": {
+        "name": "TS_WoodBoard",
+        "usages": ["SNES Battle Course 1 (4)"],
+        "versionU": -1
+    },
+    "5394": {
+        "name": "TS_SweetsRibbonR",
+        "usages": ["Sw Sweet Sweet Kingdom (12)"],
+        "versionU": -1
+    },
+    "5395": {
+        "name": "TS_SweetsAirMeter",
+        "usages": ["Sw Sweet Sweet Kingdom (12)"],
+        "versionU": -1
+    },
+    "5396": {
+        "name": "TS_SpinTurboBar_BS",
+        "usages": ["3DS Rock Rock Mountain (3)", "Sw Battle Stadium (12)"],
+        "versionU": -1
+    },
+    "5399": {
+        "name": "TS_Candle",
+        "usages": ["GCN Luigi's Mansion (6)"],
+        "versionU": -1
+    },
+    "5400": {
+        "name": "TS_DragonG",
+        "usages": ["Sw Dragon Palace (6)"],
+        "versionU": -1
+    },
+    "5401": {
+        "name": "TS_DragonS",
+        "usages": ["Sw Dragon Palace (6)"],
+        "versionU": -1
+    },
+    "5402": {
+        "name": "TS_SweetsRibbonG",
+        "usages": ["Sw Sweet Sweet Kingdom (12)"],
+        "versionU": -1
+    },
+    "5403": {
+        "name": "TS_SweetsRibbonB",
+        "usages": ["Sw Sweet Sweet Kingdom (12)"],
+        "versionU": -1
+    },
+    "5404": {
+        "name": "TS_MoonRing",
+        "usages": ["Sw Lunar Colony (6)"],
+        "versionU": -1
+    },
+    "5406": {
+        "name": "TS_TruckDekaLineNM",
+        "usages": ["Sw Urchin Underpass (6)"],
+        "versionU": -1
+    },
+    "5407": {
+        "name": "TS_CarDekaLineNM",
+        "usages": ["Sw Urchin Underpass (6)"],
+        "versionU": -1
+    },
+    "5408": {
+        "name": "TS_SpinTurboBar_MO",
+        "usages": ["Sw Lunar Colony (12)"],
+        "versionU": -1
+    },
+    "6018": {
+        "name": "TeamStartBlue",
+        "usages": ["3DS Wuhu Town (30)", "GCN Luigi's Mansion (30)", "SNES Battle Course 1 (30)", "Sw Battle Stadium (30)", "Sw Urchin Underpass (30)", "_Other (3)"],
+        "versionU": -1,
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+        }
+    },
+    "6019": {
+        "name": "TeamStartRed",
+        "usages": ["3DS Wuhu Town (30)", "GCN Luigi's Mansion (30)", "SNES Battle Course 1 (30)", "Sw Battle Stadium (30)", "Sw Urchin Underpass (30)", "_Other (3)"],
+        "versionU": -1,
+        "param_7": {
+            "default": 1.0,
+            "samples": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
+        }
+    },
+    "7058": {
+        "name": "TS_VRSmall",
+        "usages": ["Sw Sweet Sweet Kingdom (6)"],
+        "versionU": -1
+    },
+    "7059": {
+        "name": "TS_VRMoon",
+        "usages": ["Sw Lunar Colony (6)"],
+        "versionU": -1
+    },
+    "8036": {
+        "name": "TS_Prison",
+        "usages": ["3DS Wuhu Town (2)", "GCN Luigi's Mansion (2)", "Sw Battle Stadium (2)", "Sw Dragon Palace (3)", "Sw Urchin Underpass (2)", "_Other (3)"],
+        "versionU": -1
+    },
+    "8037": {
+        "name": "TS_MoonGravity",
+        "usages": ["Sw Lunar Colony (150)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 8.0,
+            "samples": [8.0]
+        },
+        "param_1": {
+            "default": 8.0,
+            "samples": [8.0]
+        }
+    },
+    "8038": {
+        "name": "ShinePoint",
+        "usages": ["SNES Battle Course 1 (11)", "Sw Battle Stadium (8)", "Sw Lunar Colony (9)", "Sw Sweet Sweet Kingdom (7)", "Sw Urchin Underpass (11)", "_Other (3)"],
+        "versionU": -1,
+        "param_0": {
+            "default": 0.0,
+            "samples": [0.0, 1.0, 2.0, 3.0]
         }
     }
 }

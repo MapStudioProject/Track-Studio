@@ -117,12 +117,7 @@
     },
     "1013": {
         "name": "ItemBox",
-        "description": "A respawnable box that grants an item.",
-        "usages": ["SNES Battle Course 1 (168)", "Sw Battle Stadium (158)", "Sw Dragon Palace (175)", "Sw Lunar Colony (178)", "Sw Urchin Underpass (166)", "_Other (102)"],
-        "param_0": {
-            "default": 0.0,
-            "samples": [0.0, 1.0, 2.0]
-        }
+        "description": "A respawnable box that grants an item."
     },
     "1014": {
         "name": "Dossun",

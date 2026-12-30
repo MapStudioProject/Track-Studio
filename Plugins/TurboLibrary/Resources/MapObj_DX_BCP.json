@@ -432,6 +432,7 @@
     },
     "1241": {
         "name": "TekutekuPackun",
+        "aliases": ["Paul"],
         "usages": ["GBA Riverside Park (2)"],
         "versionU": -1,
         "versionDX": "BCP_4",

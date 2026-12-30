@@ -9,7 +9,7 @@
         "usages": ["SNES Battle Course 1 (168)", "Sw Battle Stadium (158)", "Sw Dragon Palace (175)", "Sw Lunar Colony (178)", "Sw Urchin Underpass (166)", "_Other (102)"],
         "param_0": {
             "name": "Box Type",
-            "description": "The type of item box. A value of '2' is only used in the Bob-Omb Blast Battle mode, and the Shine Thief mode in GCN Luigi's Mansion. Its exact functionality is unknown.",
+            "description": "The type of item box. A value of '2' is only used in the Bob-Omb Blast Battle mode, and the Shine Thief mode in GCN Luigi's Mansion. These item boxes only become double item boxes once the timer hits below 01:00.000",
             "type": "enum",
             "versionU": -1,
             "default": 0.0,
@@ -17,7 +17,7 @@
             "enum": {
                 "0": "Single",
                 "1": "Double",
-                "2": "Battle(?)"
+                "2": "Double (<1 Minute left in Battle)"
             },
         }
     },

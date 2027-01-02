@@ -16,7 +16,6 @@ namespace Updater
             execDirectory = Path.GetDirectoryName(System.Reflection.Assembly.GetEntryAssembly().Location);
 
             bool force = args.Contains("-f");
-            args = ["-d", "-i", "-b"];
             foreach (string arg in args)
             {
                 switch (arg)
